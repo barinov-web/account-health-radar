@@ -1,0 +1,250 @@
+{
+ "key": "A1208_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1208",
+   "name": "Helorvik Sklepy sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Białystok",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-12-10",
+   "ARR, PLN": 3300,
+   "employees on payroll": 21,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 58.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 17,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-09"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 12.2,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 5); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 8.2,
+     "fact": "Renewal on 2026-12-10, in 10 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-10",
+   "days left": 10,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1208-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1208-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#85798",
+    "opened": "2026-08-26",
+    "closed": "2026-08-28",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": []
+   },
+   {
+    "id": "#85799",
+    "opened": "2026-09-28",
+    "closed": "2026-10-01",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 22 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#85801",
+    "opened": "2026-10-11",
+    "closed": "2026-10-15",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": [
+     {
+      "date": "2026-10-14",
+      "text": "Wracamy do zgłoszenia #85801, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#85800",
+    "opened": "2026-10-11",
+    "closed": "2026-10-14",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#85802",
+    "opened": "2026-10-22",
+    "closed": "2026-10-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Raport urlopów niewykorzystanych w firmie. Zestawienie niewykorzystanych dni dla 21 osób pokazuje wartości ujemne. Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Helorvik Sklepy is At-risk (health 58.9, a 17% chance of notice in the next 90 days): the 2026-09 ZUS declaration was rejected, logins have dropped, and renewal with a 9% price list change is on 2026-12-10.",
+  "situation": [
+   {
+    "text": "Renewal is on 2026-12-10, in 10 days, with a 9% price list change. The plan is Start, ARR is 3300 PLN, and the client has been with us since 2024-12-10.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The ZUS declaration for the 2026-09 payroll was rejected. The 2026-08 and 2026-10 declarations were accepted. All three runs were on time with 0 corrections after the run. The data does not show why the 2026-09 declaration was rejected.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Logins are down: 2 a week in the last 4 weeks, against 5 in the 12 weeks before. 0.5 of the 1 licensed user is active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "In October the client opened tickets about a missing e-ZLA (#85801, closed 2026-10-15, with a reminder on 2026-10-14 that it was still open) and about HR data changes not saving (#85800, closed 2026-10-14). In September they asked how to print payslips for the whole company (#85799, closed 2026-10-01).",
+    "sources": [
+     "#85801",
+     "#85800",
+     "#85799"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office. The HR and payroll lead (A1208-C1) and the owner (A1208-C2) are both listed as contacts. The latest ticket (#85802, closed 2026-10-25) was about a leave report showing negative values, which the client wanted checked before a meeting with management.",
+    "sources": [
+     "score",
+     "A1208-C1",
+     "A1208-C2",
+     "#85802"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#85801",
+    "quote": "Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji",
+    "meaning": "The employee presented an e-ZLA (electronic sick leave certificate), but the employee file has no information about it.",
+    "why_it_matters": "The client could not calculate sick pay. The ticket was closed on 2026-10-15 and had a reminder on 2026-10-14. Confirm the issue is fully resolved."
+   },
+   {
+    "source": "#85800",
+    "quote": "Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis",
+    "meaning": "After editing an employee's address and bank account number, the message confirms the save.",
+    "why_it_matters": "The ticket says the old data came back after a refresh. Payroll data was involved, so ask whether it has happened again."
+   },
+   {
+    "source": "#85802",
+    "quote": "Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "meaning": "Please check the report before the conversation with management.",
+    "why_it_matters": "The client plans to show product data to management. This may be linked to the renewal decision, but the data does not say so."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the ZUS declaration for the 2026-09 payroll, what was changed, and who handles ZUS filings on your side and at the accounting office?",
+   "Have the e-ZLA and the HR data saving problems come back since the tickets were closed, and who should we call on payroll days?",
+   "Who will decide on the 2026-12-10 renewal, and what do you need from us before then?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because a ZUS declaration was rejected (2026-09) and the October tickets touched payroll data (e-ZLA, data not saving). The runs themselves were on time with no corrections, so the call should focus on what went wrong with the filing, who to contact on payroll days, and a checked test run before the next payroll.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. Start with the ZUS rejection and the payroll contacts.",
+   "Do not suggest a reason for the ZUS rejection or the drop in logins. The data does not show either one, so ask the client."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11478,
+  "output_tokens": 2362,
+  "cost_usd": 0.0627069,
+  "latency_s": 16.700687624979764,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

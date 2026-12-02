@@ -1,0 +1,191 @@
+{
+ "batch": "B0117",
+ "ids": [
+  "M03203",
+  "M03201",
+  "M03205",
+  "M03202",
+  "M03206",
+  "M03209",
+  "M03207",
+  "M03210",
+  "M03211",
+  "M03212",
+  "M03208",
+  "M03217",
+  "M03214",
+  "M03215",
+  "M03216",
+  "M03218",
+  "M03220",
+  "M03221",
+  "M03222",
+  "M03223",
+  "M03219",
+  "M03224",
+  "M03227",
+  "M03225",
+  "M03230"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M03203",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03201",
+    "topics": [
+     "downsizing"
+    ]
+   },
+   {
+    "id": "M03205",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M03202",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M03206",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03209",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03207",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03210",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M03211",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M03212",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M03208",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M03217",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03214",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03215",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03216",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03218",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03220",
+    "topics": []
+   },
+   {
+    "id": "M03221",
+    "topics": []
+   },
+   {
+    "id": "M03222",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M03223",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03219",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03224",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03227",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03225",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03230",
+    "topics": [
+     "praise"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 10987,
+  "output_tokens": 1607,
+  "cost_usd": 0.00264122,
+  "latency_s": 7.491592667007353,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

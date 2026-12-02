@@ -1,0 +1,256 @@
+{
+ "key": "A0113_2026-05-11",
+ "facts": {
+  "date of the call": "2026-05-11",
+  "account": {
+   "id": "A0113",
+   "name": "Davantis Sklepy sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Bydgoszcz",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "e-files"
+   ],
+   "client since": "2020-08-25",
+   "ARR, PLN": 3000,
+   "employees on payroll": 18,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: ending the contract (1), full data export (1), moving payroll to an accounting office (1).",
+     "sources": [
+      "M00836",
+      "M00836",
+      "M00835"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 1.2,
+     "fact": "Renewal on 2026-08-25, in 106 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -0.7,
+     "fact": "Growth: employees +6% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-25",
+   "days left": 106,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Accounting office conversation",
+   "when to use": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+   "steps": [
+    "Ask which office and why (cost, time, a person who left).",
+    "Offer the accounting-office access, so the office can run payroll in the client's account.",
+    "If the decision is final, agree on the data export and the dates, and record the reason."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0113-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0113-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#44406",
+    "opened": "2026-03-01",
+    "closed": "2026-03-03",
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem lutego.",
+    "reminders": []
+   },
+   {
+    "id": "#44407",
+    "opened": "2026-05-01",
+    "closed": "2026-05-04",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 18 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00835",
+    "date": "2026-04-16",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "moving payroll to an accounting office"
+    ],
+    "text": "Planujemy przenieść płace z firmy do biura rachunkowego w maju."
+   },
+   {
+    "id": "M00836",
+    "date": "2026-05-10",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "ending the contract",
+     "full data export"
+    ],
+    "text": "Kiedy usuwacie nasze dane z serwerów po wypowiedzeniu umowy?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-25",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/002427",
+    "due": "2026-01-15",
+    "paid": "2026-01-24",
+    "amount, PLN": 252.0
+   },
+   {
+    "id": "FV/002429",
+    "due": "2026-03-15",
+    "paid": "2026-03-25",
+    "amount, PLN": 252.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "At-risk account: the owner wrote on 2026-04-16 that payroll moves to an accounting office in May, and on 2026-05-10 the HR and payroll lead asked when your data is deleted after the contract ends.",
+  "situation": [
+   {
+    "text": "The owner told us by e-mail on 2026-04-16 that they plan to move payroll to an accounting office in May. The data does not show which office or why.",
+    "sources": [
+     "M00835"
+    ]
+   },
+   {
+    "text": "On 2026-05-10 the HR and payroll lead asked when we delete their data from our servers after the contract is terminated. The score lists this message under ending the contract and full data export.",
+    "sources": [
+     "M00836",
+     "score"
+    ]
+   },
+   {
+    "text": "The health score is 69.5 (At-risk), with an 8% chance of notice in the next 90 days. Message topics cost the most points (24.0). Being served through an accounting office costs 6.0.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll ran on time in January, February, March and April 2026, with no corrections after the run and ZUS declarations accepted. Nothing in the product data shows a service problem. The May run is not in the data yet.",
+    "sources": [
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-08-25, with a 9% price list change. The plan is Start with PPK and e-files, and ARR is 3000 PLN. Two invoices were paid late: FV/002427 and FV/002429. Ticket #44407 (closed 2026-05-04) asked about uploading HR document scans for 18 people in one batch.",
+    "sources": [
+     "score",
+     "FV/002427",
+     "FV/002429",
+     "#44407"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00835",
+    "quote": "Planujemy przenieść płace z firmy do biura rachunkowego w maju.",
+    "meaning": "We plan to move payroll from the company to an accounting office in May.",
+    "why_it_matters": "It is the owner's own statement of the plan and the timing. May is the current month."
+   },
+   {
+    "source": "M00836",
+    "quote": "Kiedy usuwacie nasze dane z serwerów po wypowiedzeniu umowy?",
+    "meaning": "When do you delete our data from the servers after the contract is terminated?",
+    "why_it_matters": "The question assumes the contract will be terminated. The data does not show whether a notice has been given."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which accounting office will take over payroll, and from which payroll month?",
+   "What decided it: cost, time, or something else? Who is making the final decision?",
+   "Has the contract already been terminated, or is that still being decided? Which data do you need exported, and by what date?"
+  ],
+  "playbook_note": "The owner wrote that payroll moves to an accounting office in May, and the HR and payroll lead asked about data deletion after termination. This matches the playbook's trigger of a client planning to hand payroll to an accounting office. Because the owner made the plan, add a call with the decision-maker.",
+  "avoid": [
+   "Do not assume the contract is already terminated. The data shows a question about deletion, not a notice.",
+   "Do not open with the renewal date or the 9% price list change. The client has not raised them."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11320,
+  "output_tokens": 1160,
+  "cost_usd": 0.0500549,
+  "latency_s": 10.067106959002558,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

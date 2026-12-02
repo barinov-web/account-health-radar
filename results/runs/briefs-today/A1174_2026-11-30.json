@@ -1,0 +1,317 @@
+{
+ "key": "A1174_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1174",
+   "name": "Mirumon Opieka sp. z o.o.",
+   "size": "mid",
+   "sector": "Healthcare",
+   "city": "Bydgoszcz",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "leave",
+    "e-files"
+   ],
+   "client since": "2023-12-03",
+   "ARR, PLN": 6000,
+   "employees on payroll": 62,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-08"
+     ]
+    },
+    {
+     "label": "New contact person",
+     "points lost": 7.2,
+     "fact": "A new HR/payroll lead since 2026-08-16 (106 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A1174-C3"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.5,
+     "fact": "Renewal on 2026-12-03, in 3 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-03",
+   "days left": 3,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1174-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-08-16",
+    "until": null
+   },
+   {
+    "id": "A1174-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1174-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-08-16"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#84207",
+    "opened": "2026-08-11",
+    "closed": "2026-08-16",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": [
+     {
+      "date": "2026-08-14",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #84207: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#84208",
+    "opened": "2026-08-12",
+    "closed": "2026-08-16",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": [
+     {
+      "date": "2026-08-15",
+      "text": "Prosimy o odpowiedź na zgłoszenie #84208 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#84209",
+    "opened": "2026-09-08",
+    "closed": "2026-09-10",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 12% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#84210",
+    "opened": "2026-09-11",
+    "closed": "2026-09-13",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   },
+   {
+    "id": "#84211",
+    "opened": "2026-10-18",
+    "closed": "2026-10-20",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za październik, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#84212",
+    "opened": "2026-11-11",
+    "closed": "2026-11-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu października sumy w zestawieniu płac różnią się o 5 100 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M08612",
+    "date": "2026-08-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu. Jak wyeksportować zestawienie godzin nadliczbowych do arkusza kalkulacyjnego dla kierowników działów?"
+   },
+   {
+    "id": "M08613",
+    "date": "2026-08-18",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "invoices"
+    ],
+    "text": "System przypomina o zaległej płatności, choć przelew mamy już w banku."
+   },
+   {
+    "id": "M08614",
+    "date": "2026-08-26",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać."
+   },
+   {
+    "id": "M08617",
+    "date": "2026-09-08",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Od kiedy system uwzględnia zmiany w przepisach o stażu pracy?",
+    "NPS score (0-10)": 8
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/024945",
+    "due": "2026-08-15",
+    "paid": "2026-08-17",
+    "amount, PLN": 526.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Mirumon Opieka is At-risk (health 72.6) and renews on 2026-12-03 with a 9% price list change, after an October payroll difference of 5 100 zł and a new payroll lead since 2026-08-16.",
+  "situation": [
+   {
+    "text": "Renewal is on 2026-12-03, in 3 days, with a 9% price list change. The health score is 72.6 (At-risk), with a 6% chance of notice in the next 90 days. The account is on the Pro plan with 4 licensed users, and ARR is 6000 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The latest ticket, #84212 (opened 2026-11-11, closed 2026-11-13), says the October payroll totals differ by 5 100 zł from the client's own calculations, and that the client does not know which item is wrong. The October run was on time, with 0 corrections after the run and the ZUS declaration accepted. The data does not show the cause or whether the difference was resolved.",
+    "sources": [
+     "#84212",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "ZUS: the August declaration was rejected, and September and October were accepted. In ticket #84209 (2026-09-08) the client reported that the contribution summary differed from what ZUS accepted by 12% in the sickness contribution part.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#84209"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead changed on 2026-08-16. The previous lead left, and the new contact is A1174-C3. On 2026-08-26 the client wrote that the deputy had not yet used the program and should be introduced to it. The score notes a hand-over or training on record. The data does not show who was trained or what it covered.",
+    "sources": [
+     "A1174-C3",
+     "A1174-C1",
+     "M08612",
+     "M08614",
+     "score"
+    ]
+   },
+   {
+    "text": "In August the client sent reminders on two open tickets. On #84207 (PIT-11 note) the reminder of 2026-08-14 said there was still no first reaction from support. On #84208 (PPK re-enrolment) the reminder of 2026-08-15 asked for an answer by the end of the day, otherwise the client would have to postpone the payout. Both tickets were closed on 2026-08-16.",
+    "sources": [
+     "#84207",
+     "#84208"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#84212",
+    "quote": "Po zamknięciu października sumy w zestawieniu płac różnią się o 5 100 zł od naszych własnych wyliczeń.",
+    "meaning": "After the October close, the totals in the payroll summary differ by 5 100 zł from the client's own calculations.",
+    "why_it_matters": "This is the most recent payroll problem, and it comes 3 days before renewal. The ticket does not show whether the client got an explanation."
+   },
+   {
+    "source": "M08614",
+    "quote": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "meaning": "The deputy has not used the program yet, so they should be introduced to it.",
+    "why_it_matters": "The client asked for training after the contact change. The data does not show whether it took place."
+   },
+   {
+    "source": "M08617",
+    "quote": "Od kiedy system uwzględnia zmiany w przepisach o stażu pracy?",
+    "meaning": "Since when does the system include the changes in the rules on length of service?",
+    "why_it_matters": "This is an open question about 2026 law changes. The data shows no answer to it."
+   }
+  ],
+  "questions_for_the_call": [
+   "Where do you stand on the 5 100 zł difference in the October payroll? Did you find which item it came from, and what is still open?",
+   "Who on your side runs payroll now, and who should we call on payroll days? Has the deputy been trained on the program?",
+   "What do you need to decide on the renewal on 2026-12-03, and is the 9% price list change part of that decision?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the data shows a ZUS declaration rejected in August, a contribution mismatch ticket in September, and a 5 100 zł payroll difference ticket in November. The new payroll lead also needs to know who to call on payroll days. The first step is to have a payroll specialist review the last two runs and the tickets before the call.",
+  "avoid": [
+   "Do not name a cause for the 5 100 zł difference or the earlier ZUS issues. The data does not show why they happened.",
+   "Do not open with the 9% price list change or push the renewal before the client has said where the payroll difference stands."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12350,
+  "output_tokens": 2918,
+  "cost_usd": 0.07175490000000001,
+  "latency_s": 20.484635457978584,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

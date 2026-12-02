@@ -1,0 +1,191 @@
+{
+ "batch": "B0039",
+ "ids": [
+  "M01065",
+  "M01059",
+  "M01066",
+  "M01067",
+  "M01070",
+  "M01071",
+  "M01072",
+  "M01068",
+  "M01073",
+  "M01069",
+  "M01074",
+  "M01081",
+  "M01075",
+  "M01082",
+  "M01076",
+  "M01083",
+  "M01077",
+  "M01078",
+  "M01084",
+  "M01079",
+  "M01080",
+  "M01090",
+  "M01085",
+  "M01091",
+  "M01086"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M01065",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01059",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01066",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01067",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01070",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01071",
+    "topics": []
+   },
+   {
+    "id": "M01072",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M01068",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01073",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01069",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01074",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01081",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01075",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01082",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01076",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01083",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01077",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01078",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01084",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M01079",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01080",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01090",
+    "topics": []
+   },
+   {
+    "id": "M01085",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01091",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01086",
+    "topics": [
+     "expansion"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11018,
+  "output_tokens": 1418,
+  "cost_usd": 0.00255292,
+  "latency_s": 6.787793249997776,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "key": "A0205_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Tamidor Sklepy S.A.",
+   "size": "large",
+   "sector": "Retail",
+   "plan": "Enterprise",
+   "client since": "2019-06-21"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 1985,
+    "employees on payroll now": 2072,
+    "licensed users": 10,
+    "active users per week, first quarter": 5.4,
+    "active users per week, last quarter": 5.3
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "e-files"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "e-files"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 66,
+    "tickets on payroll days (25th to 5th)": 34,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 11
+     },
+     {
+      "type": "leave module",
+      "tickets": 10
+     },
+     {
+      "type": "payroll calculation",
+      "tickets": 9
+     }
+    ]
+   },
+   "NPS answers": [],
+   "Topics the client raised": [
+    {
+     "topic": "2026 law changes",
+     "messages": 1
+    },
+    {
+     "topic": "new contact person",
+     "messages": 1
+    },
+    {
+     "topic": "training",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Tamidor Sklepy finished without problems, and all 12 ZUS declarations were accepted. The number of employees on payroll grew from 1985 to 2072, and all three paid modules (PPK, leave and e-files) are in use. Support and user activity need some attention, in particular the number of how-to and leave module tickets.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably through the whole period. All 12 payroll runs, from November 2025 to October 2026, finished without problems, and all 12 ZUS declarations were accepted. This held while the number of employees on payroll grew from 1985 to 2072.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "All the modules you pay for are in active use. PPK, leave and e-files were all used in the last quarter, and none of them sits unused.",
+    "table_rows": [
+     "Modules"
+    ]
+   },
+   {
+    "text": "Support closed tickets at a steady pace. Of the 66 tickets in the period, the median time to close a ticket was 2.0 days.",
+    "table_rows": [
+     "Support"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Many support tickets are about everyday use of the service. The most common types were how-to questions (11 tickets), the leave module (10 tickets) and payroll calculation (9 tickets). You also raised training as a topic. Targeted training for the people who work in the system could reduce these tickets, especially for the leave module.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   },
+   {
+    "text": "A large share of tickets comes at the busiest time of the month: 34 of the 66 tickets were opened on payroll days (25th to 5th). Agreeing in advance how to prepare for this period may help questions get answered before they slow down the payroll run.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "Only about 5 of your 10 licensed users are active in a typical week. The figure was 5.4 in the first quarter and 5.3 in the last quarter, while the company grew to 2072 employees. It is worth checking whether the right people have access and know the tools they need.",
+    "table_rows": [
+     "People and users"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Hold the current standard: every payroll run finished without problems and every ZUS declaration accepted, as shown in the payroll data for the next quarter.",
+   "Hold a training session for the users who work with payroll and leave, and then check whether the how-to and leave module tickets decrease compared with this period (11 and 10 tickets).",
+   "Review who has access to the system and bring the weekly active users closer to the 10 licensed users, compared with 5.3 in the last quarter."
+  ],
+  "questions_for_the_client": [
+   "Who is the new contact person on your side, and should we involve anyone else in the regular reviews?",
+   "Which groups of employees would benefit most from training, and which topics (for example leave or payroll calculation) should come first?",
+   "Which 2026 law changes affect your payroll and HR work most, and what do you need from us to prepare for them?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9616,
+  "output_tokens": 1106,
+  "cost_usd": 0.0120254,
+  "latency_s": 9.05074150004657,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

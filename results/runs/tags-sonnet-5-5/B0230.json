@@ -1,0 +1,189 @@
+{
+ "batch": "B0230",
+ "ids": [
+  "M06289",
+  "M06290",
+  "M06291",
+  "M06292",
+  "M06293",
+  "M06294",
+  "M06295",
+  "M06296",
+  "M06297",
+  "M06299",
+  "M06298",
+  "M06301",
+  "M06302",
+  "M06303",
+  "M06304",
+  "M06305",
+  "M06300",
+  "M06306",
+  "M06308",
+  "M06307",
+  "M06309",
+  "M06310",
+  "M06311",
+  "M06319",
+  "M06315"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M06289",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M06290",
+    "topics": []
+   },
+   {
+    "id": "M06291",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M06292",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M06293",
+    "topics": []
+   },
+   {
+    "id": "M06294",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M06295",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06296",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M06297",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06299",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06298",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06301",
+    "topics": []
+   },
+   {
+    "id": "M06302",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M06303",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M06304",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M06305",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06300",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06306",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M06308",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M06307",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06309",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06310",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M06311",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M06319",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06315",
+    "topics": [
+     "training"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11284,
+  "output_tokens": 509,
+  "cost_usd": 0.042843200000000005,
+  "latency_s": 4.132444624963682,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

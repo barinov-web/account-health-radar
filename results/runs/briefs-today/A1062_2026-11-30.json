@@ -1,0 +1,235 @@
+{
+ "key": "A1062_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1062",
+   "name": "Tamarmar Market S.A.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2019-12-06",
+   "ARR, PLN": 4100,
+   "employees on payroll": 28,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 15.5,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 7); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.4,
+     "fact": "Renewal on 2026-12-06, in 6 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-06",
+   "days left": 6,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1062-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1062-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#79974",
+    "opened": "2026-09-08",
+    "closed": "2026-09-09",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu sierpnia sumy w zestawieniu płac różnią się o 3 200 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": []
+   },
+   {
+    "id": "#79975",
+    "opened": "2026-10-06",
+    "closed": "2026-10-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 29 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   },
+   {
+    "id": "#79976",
+    "opened": "2026-10-11",
+    "closed": "2026-10-13",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku września. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#79977",
+    "opened": "2026-10-27",
+    "closed": "2026-11-02",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": [
+     {
+      "date": "2026-10-31",
+      "text": "Czy możemy prosić o status zgłoszenia #79977? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 8. dnia miesiąca."
+     }
+    ]
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/022589",
+    "due": "2026-11-15",
+    "paid": "2026-11-20",
+    "amount, PLN": 360.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Tamarmar Market is At-risk (health 73.1) with renewal in 6 days on 2026-12-06 at a 9% price list change. Logins have dropped, and the data does not show why.",
+  "situation": [
+   {
+    "text": "Health score is 73.1, status At-risk, with a 6% chance of notice in the next 90 days. The biggest loss is logins: 3 a week in the last 4 weeks, against 7 in the 12 weeks before. 0.8 of 1 licensed user is active per week. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-06, with a 9% price list change. The client is on the Start plan with the leave module only, ARR 4100 PLN, and is served through an accounting office.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The last support ticket was a bug: after editing an employee's address and bank account number, old data came back after refresh (#79977). It was opened 2026-10-27 and closed 2026-11-02. A reminder on 2026-10-31 says the client had already asked twice for status and that payroll must be ready by the 8th day of the month. The data does not show whether the fix held.",
+    "sources": [
+     "#79977"
+    ]
+   },
+   {
+    "text": "Earlier tickets: a 3 200 zł difference between the payroll summary and the client's own figures after closing August (#79974), a request to upload contract scans for 29 people in one batch (#79975), and a question on setting up a new department with separate costs (#79976). All are closed and none was escalated.",
+    "sources": [
+     "#79974",
+     "#79975",
+     "#79976"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. Invoice FV/022589 for 360.0 PLN was due 2026-11-15 and paid 2026-11-20.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "FV/022589"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#79977",
+    "quote": "Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "meaning": "After editing an employee's address and account number, the system confirms the save, but the old data returns after refresh.",
+    "why_it_matters": "This is the most recent problem the client raised, and it touched payroll data. Check that it is fixed before the renewal."
+   },
+   {
+    "source": "#79974",
+    "quote": "Po zamknięciu sierpnia sumy w zestawieniu płac różnią się o 3 200 zł od naszych własnych wyliczeń.",
+    "meaning": "After closing August, the totals in the payroll summary differ by 3 200 zł from the client's own calculations.",
+    "why_it_matters": "The client checks payroll totals against their own figures. Ask whether this was resolved to their satisfaction."
+   },
+   {
+    "source": "#79975",
+    "quote": "Chcemy wgrać skany umów dla 29 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki.",
+    "meaning": "They want to upload contract scans for 29 people in one batch, but the system accepts only single files.",
+    "why_it_matters": "It shows a workflow need the product did not meet. It may bear on how much they use the system."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the October payroll go, and are the address and account number changes from the bug now saving correctly?",
+   "Has anything changed in how your team or the accounting office uses the system in recent weeks, for example who logs in and how often?",
+   "What are your plans for the renewal on 2026-12-06, and who will decide on it, given the 9% price list change?"
+  ],
+  "playbook_note": "The Check-in call fits because the account has several small signals and none dominates: lower logins, service through an accounting office, a renewal in 6 days, and a recent bug ticket. Payroll runs are on time. The playbook asks for a call to the main contact about the last payroll and any changes in the company, then a CRM note.",
+  "avoid": [
+   "Do not assume why logins fell or that the client plans to leave. The data does not show a reason, so ask.",
+   "Do not open with the 9% price list change or treat the call as a renewal negotiation. Start with the last payroll and the bug fix."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11196,
+  "output_tokens": 2767,
+  "cost_usd": 0.0656289,
+  "latency_s": 19.324175415968057,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

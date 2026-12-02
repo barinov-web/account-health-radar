@@ -1,0 +1,244 @@
+{
+ "key": "A0803_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0803",
+   "name": "Tamordor Gastro S.A.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Tarnów",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2021-11-08",
+   "ARR, PLN": 3600,
+   "employees on payroll": 19,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 68.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 14.4,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 12.2,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 5); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-11-08",
+   "days left": 343,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0803-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-07-14",
+    "until": null
+   },
+   {
+    "id": "A0803-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0803-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-07-14"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#70548",
+    "opened": "2026-10-02",
+    "closed": "2026-10-05",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#70549",
+    "opened": "2026-10-31",
+    "closed": "2026-11-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   },
+   {
+    "id": "#70550",
+    "opened": "2026-11-03",
+    "closed": "2026-11-07",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": [
+     {
+      "date": "2026-11-06",
+      "text": "Wracamy do zgłoszenia #70550, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05890",
+    "date": "2026-09-10",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M05887",
+    "date": "2026-11-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Prosimy o fakturę z innym terminem płatności, bo obecny nam nie pasuje."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Tamordor Gastro is At-risk (health 68.9) because of several small signals: 3 tickets on payroll days, fewer logins and no meetings in 12 months. Payroll itself ran on time.",
+  "situation": [
+   {
+    "text": "Health score is 68.9, status At-risk, with an 8% chance of notice in the next 90 days. Three reasons: 3 tickets on payroll days (25th to 5th) in the last 60 days, where normal for this client is 0.7; 2 logins a week in the last 4 weeks, against 5 in the 12 weeks before; no meetings held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Three tickets in a row since October. #70548 (2026-10-02): the session logs the user out after a few minutes and unsaved changes are lost. #70549 (2026-10-31): new departments from their HR system do not appear in the payroll module; they asked for daily synchronization. #70550 (2026-11-03): payslip e-mails are not sent for the last two months, although sending is on. A reminder on 2026-11-06 says #70550 was still open and asks for a first response. The ticket is marked closed on 2026-11-07. The data does not show how it was solved or whether the client confirmed it.",
+    "sources": [
+     "#70548",
+     "#70549",
+     "#70550"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "On 2026-11-11 the HR and payroll lead asked by e-mail for an invoice with a different payment date. The data does not show whether this was handled. The HR and payroll lead role changed on 2026-07-14 (A0803-C3 replaced A0803-C1). The owner is A0803-C2. The HR and payroll lead gave an NPS of 10 on 2026-09-10.",
+    "sources": [
+     "M05887",
+     "M05890",
+     "A0803-C3",
+     "A0803-C1",
+     "A0803-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#70550",
+    "quote": "System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona.",
+    "meaning": "The system does not send payslip e-mails to employees, even though sending is turned on.",
+    "why_it_matters": "It is the latest ticket and affects the last two months of payroll lists. The reminder says it had no first response on 2026-11-06. Confirm it works now."
+   },
+   {
+    "source": "M05887",
+    "quote": "Prosimy o fakturę z innym terminem płatności, bo obecny nam nie pasuje.",
+    "meaning": "Please issue an invoice with a different payment date, because the current one does not suit us.",
+    "why_it_matters": "It is the client's most recent message in the data. The data does not show an answer, so check the status before the call."
+   },
+   {
+    "source": "#70549",
+    "quote": "Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac.",
+    "meaning": "New departments from our HR system do not appear in the payroll module.",
+    "why_it_matters": "The client asked for daily synchronization. This may point to a need that is still open."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the October payroll go from your side, and are payslip e-mails now reaching employees?",
+   "What is changing in the company right now, for example new departments, the HR system or the team that works in the product?",
+   "What payment date would suit you for invoices, and who on your side should we agree this with?"
+  ],
+  "playbook_note": "A check-in call fits because the account shows several small signals and none dominates. Tickets on payroll days and logins are down, and there have been no meetings in 12 months. Payroll runs are clean, so there is no single acute problem.",
+  "avoid": [
+   "Do not open with renewal or the price list change. The data shows no renewal question from the client, and the call is a check-in.",
+   "Do not say the open issues are solved before you check the status of #70550 and the invoice request in the helpdesk and billing."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11231,
+  "output_tokens": 2483,
+  "cost_usd": 0.0629289,
+  "latency_s": 18.730437249992974,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

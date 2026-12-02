@@ -1,0 +1,191 @@
+{
+ "batch": "B0191",
+ "ids": [
+  "M05224",
+  "M05225",
+  "M05226",
+  "M05227",
+  "M05228",
+  "M05233",
+  "M05234",
+  "M05235",
+  "M05230",
+  "M05236",
+  "M05237",
+  "M05231",
+  "M05232",
+  "M05238",
+  "M05239",
+  "M05242",
+  "M05243",
+  "M05245",
+  "M05244",
+  "M05241",
+  "M05246",
+  "M05247",
+  "M05248",
+  "M05249",
+  "M05252"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M05224",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05225",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M05226",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05227",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M05228",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05233",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M05234",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05235",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M05230",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05236",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05237",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M05231",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M05232",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05238",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05239",
+    "topics": []
+   },
+   {
+    "id": "M05242",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05243",
+    "topics": []
+   },
+   {
+    "id": "M05245",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05244",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M05241",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05246",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M05247",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M05248",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M05249",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M05252",
+    "topics": [
+     "billing"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11210,
+  "output_tokens": 2443,
+  "cost_usd": 0.0031038199999999998,
+  "latency_s": 11.684566250012722,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

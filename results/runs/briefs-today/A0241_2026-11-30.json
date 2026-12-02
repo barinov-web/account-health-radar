@@ -1,0 +1,347 @@
+{
+ "key": "A0241_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0241",
+   "name": "Breninex Fabryka sp. k.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "city": "Katowice",
+   "plan": "Enterprise",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2021-02-15",
+   "ARR, PLN": 18500,
+   "employees on payroll": 284,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 27.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 74,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 24.0,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 16); 1 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Invoices overdue",
+     "points lost": 23.3,
+     "fact": "Invoice FV/005176 (due 2026-09-15) paid late: 44 days after the due date.",
+     "sources": [
+      "FV/005176"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 10.3,
+     "fact": "4 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.3.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-03-17.",
+     "sources": [
+      "M01753"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 7.7,
+     "fact": "Renewal on 2027-02-15, in 77 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-15",
+   "days left": 77,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0241-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0241-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#49865",
+    "opened": "2026-08-05",
+    "closed": "2026-08-09",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 281 osób.",
+    "reminders": [
+     {
+      "date": "2026-08-08",
+      "text": "Czy możemy prosić o status zgłoszenia #49865? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 6. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#49866",
+    "opened": "2026-08-21",
+    "closed": "2026-08-22",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#49867",
+    "opened": "2026-08-26",
+    "closed": "2026-08-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#49868",
+    "opened": "2026-08-31",
+    "closed": "2026-09-01",
+    "category": "bug",
+    "escalated": false,
+    "text": "Komunikat o błędzie przy otwarciu zestawienia. Przy wejściu w zestawienie kosztów pojawia się okno z kodem błędu i trzeba się wylogować. Zgłaszamy to po raz pierwszy.",
+    "reminders": []
+   },
+   {
+    "id": "#49869",
+    "opened": "2026-09-09",
+    "closed": "2026-09-10",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": []
+   },
+   {
+    "id": "#49870",
+    "opened": "2026-09-20",
+    "closed": "2026-09-21",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   },
+   {
+    "id": "#49871",
+    "opened": "2026-10-04",
+    "closed": "2026-10-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "ZUS zwrócił dokumenty z uwagami. W PUE ZUS widzimy komunikat o niezgodności składek w deklaracji za wrzesień. Różnica to 18 600 zł, nie wiemy, skąd się wzięła.",
+    "reminders": []
+   },
+   {
+    "id": "#49872",
+    "opened": "2026-11-01",
+    "closed": "2026-11-05",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#49873",
+    "opened": "2026-11-07",
+    "closed": "2026-11-09",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zmiana wysokości wpłaty PPK pracownika. Kilka osób złożyło oświadczenie o obniżeniu wpłaty do PPK. Prosimy o instrukcję, od kiedy zmiana zadziała w listach płac.",
+    "reminders": []
+   },
+   {
+    "id": "#49874",
+    "opened": "2026-11-14",
+    "closed": "2026-11-16",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#49875",
+    "opened": "2026-11-26",
+    "closed": "2026-11-27",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zmiana adresu pracownika w PIT-11. Pracownik zmienił adres zamieszkania w listopadzie, a w PIT-11 widnieje stary. Czy da się poprawić przed wysyłką?",
+    "reminders": []
+   },
+   {
+    "id": "#49876",
+    "opened": "2026-11-26",
+    "closed": null,
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za listopad. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01750",
+    "date": "2026-09-26",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Główna księgowa wspomniała, że odkąd używają programu, koniec miesiąca przestał być nerwowy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/005176",
+    "due": "2026-09-15",
+    "paid": "2026-10-29",
+    "amount, PLN": 1644.5
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Breninex Fabryka is At-risk (health 27.5, a 74% chance of notice in the next 90 days), mainly because invoice FV/005176 was paid 44 days after its due date and logins have dropped.",
+  "situation": [
+   {
+    "text": "Invoice FV/005176 (1644.5 PLN) was due 2026-09-15 and paid on 2026-10-29, which is 44 days after the due date. The data does not show why it was late.",
+    "sources": [
+     "FV/005176",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage fell: 6 logins a week in the last 4 weeks, against 16 in the 12 weeks before. Only 1 of 4 licensed users is active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: all four runs (2026-07 to 2026-10) were on time, with 0 corrections and ZUS declarations accepted. But there were 4 tickets on payroll days in the last 60 days, where the normal for this client is 1.3.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #49876 (JPK file for accounting has incomplete November salary data) opened 2026-11-26 is still open. The question about entering earlier employment periods for the seniority allowance was raised in #49867 on 2026-08-26 and again in #49874 on 2026-11-14.",
+    "sources": [
+     "#49876",
+     "#49867",
+     "#49874"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-02-15, in 77 days, with a 9% price list change. The last NPS answer was 5 out of 10 on 2026-03-17.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#49876",
+    "quote": "Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za listopad.",
+    "meaning": "The report sent to accounting has incomplete November salary data.",
+    "why_it_matters": "It is the only open ticket, and it touches the accounting side, where the invoice question also sits."
+   },
+   {
+    "source": "#49874",
+    "quote": "Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "meaning": "We don't know where to enter earlier employment periods so the long-service allowance is calculated correctly.",
+    "why_it_matters": "The same question appeared in #49867 in August, so the data does not show a lasting answer."
+   },
+   {
+    "source": "#49871",
+    "quote": "Różnica to 18 600 zł, nie wiemy, skąd się wzięła.",
+    "meaning": "The difference is 18 600 zł and the client does not know where it came from.",
+    "why_it_matters": "It is a ZUS contribution mismatch for September. The ticket was closed on 2026-10-05, and the September ZUS declaration is shown as accepted."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with invoice FV/005176 between the due date of 2026-09-15 and the payment on 2026-10-29: who handles invoices on your side, and did anything block the payment?",
+   "Who uses the system day to day now, and has anything changed in who works in it, given that 1 of 4 licensed users is active per week?",
+   "What is the plan for the 2027-02-15 renewal, and who will decide on it, including the 9% price list change?"
+  ],
+  "playbook_note": "Billing check fits because the clearest concrete problem in the data is the late payment of FV/005176, while payroll runs were on time and the data does not point to a price or tool issue. Use it to find the reason for the delay and fix what is on our side.",
+  "avoid": [
+   "Do not assume a reason for the late payment (budget, new accountant or other); ask for it.",
+   "Do not lead with the 9% price list change or the renewal before the invoice question is covered."
+  ]
+ },
+ "usage": {
+  "input_tokens": 28627,
+  "output_tokens": 3918,
+  "cost_usd": 0.09621350000000001,
+  "latency_s": 24.021936125005595,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

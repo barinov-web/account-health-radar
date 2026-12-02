@@ -1,0 +1,360 @@
+{
+ "key": "A0024_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0024",
+   "name": "Doripol Partners sp. z o.o.",
+   "size": "mid",
+   "sector": "Professional services",
+   "city": "Zielona Góra",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "leave",
+    "e-files"
+   ],
+   "client since": "2023-02-28",
+   "ARR, PLN": 7600,
+   "employees on payroll": 62,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 41.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 47,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points lost": 30.0,
+     "fact": "2 of the last 3 payroll runs had problems (2026-08: 4 corrections; 2026-09: 6 corrections).",
+     "sources": [
+      "payroll:2026-08",
+      "payroll:2026-09"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: ending the contract (1), full data export (1), payroll errors (1), slow support (1).",
+     "sources": [
+      "M00188",
+      "M00188",
+      "M00187",
+      "M00187"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 4.5,
+     "fact": "Renewal on 2027-02-28, in 90 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-28",
+   "days left": 90,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0024-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0024-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#41178",
+    "opened": "2026-08-08",
+    "closed": "2026-08-09",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zasiłek chorobowy wyliczony za krótko. Pracownik był na zwolnieniu przez kilkanaście dni, a w wypłacie jest zasiłek za mniejszą liczbę dni. Prosimy o weryfikację okresu zasiłkowego.",
+    "reminders": []
+   },
+   {
+    "id": "#41179",
+    "opened": "2026-08-09",
+    "closed": "2026-08-11",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 15% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#41180",
+    "opened": "2026-08-15",
+    "closed": "2026-08-20",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": [
+     {
+      "date": "2026-08-18",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za sierpień. Prosimy o pilną odpowiedź w sprawie #41180."
+     }
+    ]
+   },
+   {
+    "id": "#41181",
+    "opened": "2026-08-18",
+    "closed": "2026-08-21",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#41182",
+    "opened": "2026-09-09",
+    "closed": "2026-09-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za sierpień.",
+    "reminders": [
+     {
+      "date": "2026-09-12",
+      "text": "Wracamy do zgłoszenia #41182, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#41183",
+    "opened": "2026-09-10",
+    "closed": "2026-09-12",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 15% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#41184",
+    "opened": "2026-10-03",
+    "closed": "2026-10-06",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   },
+   {
+    "id": "#41185",
+    "opened": "2026-10-10",
+    "closed": "2026-10-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   },
+   {
+    "id": "#41186",
+    "opened": "2026-10-19",
+    "closed": "2026-10-23",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Wpłaty PPK po przekroczeniu limitu. Przy wysokich wynagrodzeniach nie wiemy, czy system uwzględnia limit podstawy składek. Prosimy o potwierdzenie ustawień.",
+    "reminders": [
+     {
+      "date": "2026-10-22",
+      "text": "Czy możemy prosić o status zgłoszenia #41186? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 2. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#41187",
+    "opened": "2026-10-21",
+    "closed": "2026-10-23",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie? Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#41188",
+    "opened": "2026-11-23",
+    "closed": "2026-11-24",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad, choć są w kartach pracowników.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00186",
+    "date": "2026-08-12",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Paski wypłaty zostały wysłane z błędnymi danymi."
+   },
+   {
+    "id": "M00187",
+    "date": "2026-09-23",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors",
+     "slow support"
+    ],
+    "text": "Paski wypłaty zostały wysłane z błędnymi danymi. Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą, bo dotąd cisza."
+   },
+   {
+    "id": "M00188",
+    "date": "2026-11-17",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "ending the contract",
+     "full data export"
+    ],
+    "text": "Kiedy usuwacie nasze dane z serwerów po wypowiedzeniu umowy?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 8,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 4,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 6,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Doripol Partners is At-risk (health 41.5, a 47% chance of notice in the next 90 days): payroll corrections in August and September, slow replies, and on 2026-11-17 a question about data deletion after contract termination.",
+  "situation": [
+   {
+    "text": "Health score is 41.5, status At-risk, with a 47% chance of notice in the next 90 days. Renewal is on 2027-02-28, with a 9% price list change. The biggest score losses come from payroll runs (30.0 points) and message topics (24.0 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll needed corrections after the runs for 2026-08 (4 corrections) and 2026-09 (6 corrections). The 2026-10 run had 0 corrections. All runs were on time and ZUS declarations were accepted. The data does not show why the corrections were needed.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Payroll calculation tickets: sick pay too short (#41178), old pay rates after a 15% raise (#41179, and the same text again in #41183), Sunday allowance missing (#41182), and a garnishment above the allowed amount (#41185). ZUS rejected a payer data change twice for an address field error (#41184, #41187).",
+    "sources": [
+     "#41178",
+     "#41179",
+     "#41183",
+     "#41182",
+     "#41185",
+     "#41184",
+     "#41187"
+    ]
+   },
+   {
+    "text": "The client chased replies on three tickets: #41180 (reminder on 2026-08-18), #41182 (reminder on 2026-09-12, asking for a first reply) and #41186 (reminder on 2026-10-22, saying they had already asked twice). On 2026-09-23 the HR and payroll lead wrote about payslips sent with wrong data and asked to talk to someone who will take over the case.",
+    "sources": [
+     "#41180",
+     "#41182",
+     "#41186",
+     "M00187"
+    ]
+   },
+   {
+    "text": "On 2026-11-17 the HR and payroll lead asked when we delete the client's data after contract termination. The topics were ending the contract and full data export. The data does not show whether notice was given. The latest ticket, #41188 (leave calendar not showing approved leave), was opened on 2026-11-23 and closed on 2026-11-24.",
+    "sources": [
+     "M00188",
+     "#41188"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00188",
+    "quote": "Kiedy usuwacie nasze dane z serwerów po wypowiedzeniu umowy?",
+    "meaning": "When do you delete our data from the servers after the contract is terminated?",
+    "why_it_matters": "It is the most recent message and it is about leaving. The data does not show whether notice was given or only a question about terms."
+   },
+   {
+    "source": "M00187",
+    "quote": "Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą, bo dotąd cisza.",
+    "meaning": "I would like to talk to someone who will actually handle our case, because so far there has been silence.",
+    "why_it_matters": "The client asked for a named owner of the payslip problem. This fits the call to agree who they contact on payroll days."
+   },
+   {
+    "source": "#41179",
+    "quote": "Od początku miesiąca podnieśliśmy stawki o 15% dla grupy pracowników",
+    "meaning": "From the start of the month we raised pay rates by 15% for a group of employees.",
+    "why_it_matters": "The same text appears in #41179 and #41183, so the rate change problem was reported twice. Ask what was fixed."
+   }
+  ],
+  "questions_for_the_call": [
+   "Your message on 2026-11-17 asked about data deletion after termination. What decision or plan is behind that question, and what is the timeline?",
+   "Which payroll problems from August to October are still open on your side, and what would you need checked before the next pay date?",
+   "Who on your side should we contact on payroll days, and who else needs to be part of the decision about the renewal on 2027-02-28?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-08 and 2026-09 runs needed corrections, payroll calculation tickets repeated, and the client chased replies on payroll days. The playbook adds a call with the decision-maker. The data lists an HR and payroll lead and a chief accountant, but does not show who decides on renewal, so use the call to find out.",
+  "avoid": [
+   "Do not treat the 2026-11-17 message as a notice of termination. The data does not show that, so ask what is planned.",
+   "Do not open with the 9% price list change or say the 2026-10 run with 0 corrections means the problems are solved. Open with the payroll issues and who owns them."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13160,
+  "output_tokens": 2692,
+  "cost_usd": 0.0727349,
+  "latency_s": 18.992079791030847,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

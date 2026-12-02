@@ -1,0 +1,250 @@
+{
+ "key": "A0446_2026-07-20",
+ "facts": {
+  "date of the call": "2026-07-20",
+  "account": {
+   "id": "A0446",
+   "name": "Ostipol Spedycja sp. z o.o.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Częstochowa",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "employee portal"
+   ],
+   "client since": "2020-12-20",
+   "ARR, PLN": 5900,
+   "employees on payroll": 45,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-06"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: fewer employees (1).",
+     "sources": [
+      "M03201"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-20",
+   "days left": 153,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0446-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0446-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#57337",
+    "opened": "2026-04-03",
+    "closed": "2026-04-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Zgłoszenie ZUS ZUA nie zostało przyjęte. Zgłoszenie nowego pracownika do ubezpieczeń wróciło ze statusem błędu. Prosimy o wskazanie, które dane trzeba poprawić.",
+    "reminders": []
+   },
+   {
+    "id": "#57338",
+    "opened": "2026-06-16",
+    "closed": "2026-06-18",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#57339",
+    "opened": "2026-07-10",
+    "closed": "2026-07-11",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 47 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#57340",
+    "opened": "2026-07-18",
+    "closed": null,
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03201",
+    "date": "2026-07-17",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "fewer employees"
+    ],
+    "text": "Firma się kurczy, więc w kolejnych miesiącach będzie nas wyraźnie mniej niż dziś."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/009494",
+    "due": "2026-04-15",
+    "paid": "2026-04-25",
+    "amount, PLN": 513.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ostipol Spedycja is At-risk with a health score of 73.3: ZUS filings were rejected twice in recent months, and the owner wrote on 2026-07-17 that the company is shrinking.",
+  "situation": [
+   {
+    "text": "ZUS is the main payroll problem. The ZUS declaration for the 2026-06 run was rejected, even though the run was on time with 0 corrections. Ticket #57339 (opened 2026-07-10, closed 2026-07-11) says the ZUS document set for 47 people failed validation and the message did not show the field. Ticket #57337 (2026-04-03) was an earlier ZUS ZUA rejection. The data does not show why the filings failed.",
+    "sources": [
+     "payroll:2026-06",
+     "#57339",
+     "#57337"
+    ]
+   },
+   {
+    "text": "On 2026-07-17 the owner wrote by e-mail that the company is shrinking and there will be clearly fewer employees in the coming months. The account has 45 employees on payroll, a Start plan, 1 licensed user and ARR of 5900 PLN.",
+    "sources": [
+     "M03201",
+     "A0446-C2"
+    ]
+   },
+   {
+    "text": "Ticket #57340 (PIT forms) is open, opened 2026-07-18. The annual form shows basic deductible costs, but some people have increased ones. The client asks for the settings to be checked. There are no reminders and it is not escalated. Ticket #57338 (users logged out after a few minutes during payroll work) was closed on 2026-06-18.",
+    "sources": [
+     "#57340",
+     "#57338"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-20, 153 days left, with a price list change of 9%. The score gives a 6% chance of notice in the next 90 days. Points lost: 14.7 for ZUS and imports, 12.0 for the topic of fewer employees.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead (A0446-C1) is the contact for the payroll topics. The owner (A0446-C2) wrote the message about the smaller headcount. One invoice, FV/009494 for 513.0 PLN, was due 2026-04-15 and paid 2026-04-25.",
+    "sources": [
+     "A0446-C1",
+     "A0446-C2",
+     "FV/009494"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03201",
+    "quote": "Firma się kurczy, więc w kolejnych miesiącach będzie nas wyraźnie mniej niż dziś.",
+    "meaning": "The company is shrinking, so in the coming months there will clearly be fewer of us than today.",
+    "why_it_matters": "It points to a smaller payroll and may affect the plan and the renewal. The data does not say how many people or when."
+   },
+   {
+    "source": "#57339",
+    "quote": "Komunikat jest niejasny i nie wskazuje pola.",
+    "meaning": "The message is unclear and does not point to the field.",
+    "why_it_matters": "The client could not tell what to fix before sending to ZUS. The data does not show the cause."
+   },
+   {
+    "source": "#57340",
+    "quote": "W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe",
+    "meaning": "In the annual form the deductible costs are set to the basic level.",
+    "why_it_matters": "This ticket is still open, and some people have increased costs. Check its status before the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the ZUS filings for June and for the documents sent on 2026-07-10, and what has been corrected since?",
+   "How many employees do you expect on payroll in the coming months, and from when?",
+   "Who should we call on payroll days, and which settings should we check first for the annual PIT form (ticket #57340)?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because ZUS filings were rejected: the 2026-06 declaration, plus tickets #57339 and #57337. Another ticket, #57340, is still open on PIT settings. The playbook steps (specialist review of the last two runs and the open tickets, a call with the payroll lead, a checked test run) address these directly.",
+  "avoid": [
+   "Do not state a cause for the ZUS rejections. The data does not show one.",
+   "Do not start with the price list change or the renewal. Begin with the open payroll and ZUS issues, and ask about the planned headcount."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11382,
+  "output_tokens": 2361,
+  "cost_usd": 0.024752,
+  "latency_s": 16.85696712502977,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "key": "A1031_2026-06-01",
+ "facts": {
+  "date of the call": "2026-06-01",
+  "account": {
+   "id": "A1031",
+   "name": "Kalilmon Budownictwo sp. k.",
+   "size": "mid",
+   "sector": "Construction",
+   "city": "Rzeszów",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2024-07-22",
+   "ARR, PLN": 10300,
+   "employees on payroll": 124,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 34.9,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 10); 0.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.7,
+     "fact": "Renewal on 2026-07-22, in 51 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -12.0,
+     "fact": "Growth: employees +20% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-22",
+   "days left": 51,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1031-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1031-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#78811",
+    "opened": "2026-02-01",
+    "closed": "2026-02-04",
+    "category": "user access",
+    "escalated": false,
+    "text": "Dodanie drugiego administratora konta. Chcemy, żeby drugą osobą z rolą administratora była nasza zastępczyni. Prosimy o instrukcję, jak nadać tę rolę.",
+    "reminders": []
+   },
+   {
+    "id": "#78812",
+    "opened": "2026-02-04",
+    "closed": "2026-02-05",
+    "category": "data import",
+    "escalated": false,
+    "text": "Złe kodowanie polskich znaków w pliku. Imiona i nazwiska z polskimi literami po imporcie mają krzaczki. Plik zapisujemy z naszego systemu ewidencji.",
+    "reminders": []
+   },
+   {
+    "id": "#78813",
+    "opened": "2026-02-05",
+    "closed": "2026-02-06",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#78814",
+    "opened": "2026-04-27",
+    "closed": "2026-04-30",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 117 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#78815",
+    "opened": "2026-05-02",
+    "closed": "2026-05-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 118 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#78816",
+    "opened": "2026-05-09",
+    "closed": "2026-05-10",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "ZUS zwrócił dokumenty z uwagami. W PUE ZUS widzimy komunikat o niezgodności składek w deklaracji za kwiecień. Różnica to 10 100 zł, nie wiemy, skąd się wzięła.",
+    "reminders": []
+   },
+   {
+    "id": "#78817",
+    "opened": "2026-05-10",
+    "closed": "2026-05-11",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 10 100 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#78818",
+    "opened": "2026-05-25",
+    "closed": "2026-05-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kalilmon Budownictwo is At-risk with a health score of 70.4, mainly because only 0.5 of 2 licensed users log in per week, while renewal is on 2026-07-22 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Product use is low: 2 logins a week in the last 4 weeks, against 10 in the 12 weeks before. On average 0.5 of 2 licensed users are active per week. This is the biggest loss in the score (34.9 points). The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-22, in 51 days, with a 9% price list change. The score gives a 7% chance of notice in the next 90 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client pays for PPK, e-files and the employee portal. The data does not show whether any of these modules is used.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: the runs for 2026-02, 2026-03 and 2026-04 were on time, with 0 corrections and accepted ZUS declarations. In April and May there were three ZUS or import tickets: #78814 (117 people failed validation before sending), #78816 (ZUS reported a 10 100 zł contribution difference for April) and #78817 (a cost file with 10 100 zł in one item was rejected for its amount format). All three are closed.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "#78814",
+     "#78816",
+     "#78817"
+    ]
+   },
+   {
+    "text": "The company is growing: employees +20% in 13 weeks, with 124 on payroll. Two how-to tickets came in May: bulk payslip download (#78815) and the seniority allowance (#78818). In February the client asked to add a second account administrator (#78811).",
+    "sources": [
+     "score",
+     "#78815",
+     "#78818",
+     "#78811"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#78818",
+    "quote": "Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia",
+    "meaning": "We do not know where to enter the periods of earlier employment.",
+    "why_it_matters": "Closed on 2026-05-28. It shows a feature gap in daily payroll work, which fits an adoption session."
+   },
+   {
+    "source": "#78815",
+    "quote": "Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 118 osób w pliku.",
+    "meaning": "We want to download the payslips of all 118 people in one file, in one step.",
+    "why_it_matters": "The client works with the whole headcount and asked where the option is. It is a candidate topic for the setup session."
+   },
+   {
+    "source": "#78816",
+    "quote": "Różnica to 10 100 zł, nie wiemy, skąd się wzięła.",
+    "meaning": "The difference is 10 100 zł and we do not know where it came from.",
+    "why_it_matters": "The ticket was closed on 2026-05-11, but the data does not show the cause. Check that the client has an answer."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on the team logs in to the product now, and which tasks do they do in it each month?",
+   "Which of PPK, e-files and the employee portal are in use today, and what is planned for the next 30 days?",
+   "How does the headcount growth change your payroll and HR work, and what do you need from the product for it before the renewal on 2026-07-22?"
+  ],
+  "playbook_note": "The Adoption plan fits because activity is low (0.5 of 2 licensed users active per week, logins down to 2 a week) and the client pays for three modules with no sign of use in the data. The May how-to tickets also point to features the client has not yet set up.",
+  "avoid": [
+   "Do not state a reason for the drop in logins. The data does not show one, so ask the client.",
+   "Do not open with the 9% price list change. Start with how the product is used, then cover the renewal."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11743,
+  "output_tokens": 2218,
+  "cost_usd": 0.0233581,
+  "latency_s": 15.460329541994724,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

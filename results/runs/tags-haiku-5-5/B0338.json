@@ -1,0 +1,190 @@
+{
+ "batch": "B0338",
+ "ids": [
+  "M09255",
+  "M09258",
+  "M09256",
+  "M09260",
+  "M09261",
+  "M09263",
+  "M09265",
+  "M09266",
+  "M09264",
+  "M09268",
+  "M09269",
+  "M09271",
+  "M09273",
+  "M09274",
+  "M09275",
+  "M09272",
+  "M09276",
+  "M09279",
+  "M09281",
+  "M09282",
+  "M09280",
+  "M09285",
+  "M09284",
+  "M09287",
+  "M09286"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M09255",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09258",
+    "topics": []
+   },
+   {
+    "id": "M09256",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09260",
+    "topics": []
+   },
+   {
+    "id": "M09261",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09263",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09265",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09266",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09264",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09268",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M09269",
+    "topics": [
+     "cancellation",
+     "billing"
+    ]
+   },
+   {
+    "id": "M09271",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09273",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09274",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09275",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09272",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M09276",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M09279",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09281",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09282",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09280",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09285",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09284",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09287",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M09286",
+    "topics": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11146,
+  "output_tokens": 1650,
+  "cost_usd": 0.00269452,
+  "latency_s": 8.128883833007421,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

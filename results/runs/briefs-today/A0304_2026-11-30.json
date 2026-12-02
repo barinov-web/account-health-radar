@@ -1,0 +1,259 @@
+{
+ "key": "A0304_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0304",
+   "name": "Galoran Clinic S.A.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2021-12-17",
+   "ARR, PLN": 2300,
+   "employees on payroll": 11,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 11,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 7.1,
+     "fact": "Renewal on 2026-12-17, in 17 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-17",
+   "days left": 17,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0304-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0304-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#52268",
+    "opened": "2026-10-03",
+    "closed": "2026-10-05",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#52269",
+    "opened": "2026-10-05",
+    "closed": "2026-10-10",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#52270",
+    "opened": "2026-10-14",
+    "closed": "2026-10-15",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 11 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#52271",
+    "opened": "2026-11-09",
+    "closed": "2026-11-10",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 11 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#52272",
+    "opened": "2026-11-25",
+    "closed": "2026-11-27",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 11 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02235",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 7
+   },
+   {
+    "id": "M02231",
+    "date": "2026-10-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Prosimy o szkolenie dla nowych użytkowników w naszej firmie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Galoran Clinic is At-risk (health 64.4), mainly because of 3 tickets on payroll days, and its renewal on 2026-12-17 comes with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Health score is 64.4 (At-risk), with an 11% chance of notice in the next 90 days. The biggest loss is tickets on payroll days: 3 in the last 60 days, where the normal for this client is 0. The tickets opened on 2026-10-03, 2026-10-05 and 2026-11-25 fall in the 25th to 5th window.",
+    "sources": [
+     "score",
+     "#52268",
+     "#52269",
+     "#52272"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-17, in 17 days, with a 9% price list change. The score also shows no meetings held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and ZUS declarations accepted. The ticket problem is not failed runs. One ZUS ticket (#52270, opened 2026-10-14, closed 2026-10-15) said the document set for 11 people failed validation before sending.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#52270"
+    ]
+   },
+   {
+    "text": "The two most recent tickets: #52271 (opened 2026-11-09, closed 2026-11-10) was an hours import from the entry recorder that stopped without a message, for 11 people. #52272 (opened 2026-11-25, closed 2026-11-27) asked how to download payslips for all 11 people in one file. None of the 5 tickets was escalated.",
+    "sources": [
+     "#52271",
+     "#52272"
+    ]
+   },
+   {
+    "text": "On 2026-10-11 the HR and payroll lead asked by e-mail for training for new users. The data does not show whether training took place. The account has 1 licensed user and 11 employees on payroll. The HR and payroll lead and the owner are both listed contacts.",
+    "sources": [
+     "M02231",
+     "A0304-C1",
+     "A0304-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#52270",
+    "quote": "Komunikat jest niejasny i nie wskazuje pola.",
+    "meaning": "The message is unclear and does not point to the field.",
+    "why_it_matters": "This is the client's own account of the ZUS validation error on 2026-10-14. It is a concrete payroll-day issue to review before the next pay date."
+   },
+   {
+    "source": "M02231",
+    "quote": "Prosimy o szkolenie dla nowych użytkowników w naszej firmie.",
+    "meaning": "We ask for training for new users in our company.",
+    "why_it_matters": "It is an open request from the payroll lead. It may link to the how-to tickets, but the data does not show why they asked or whether it was handled."
+   },
+   {
+    "source": "#52272",
+    "quote": "Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 11 osób w pliku.",
+    "meaning": "We want to download the payslips of all 11 people in one step, in one file.",
+    "why_it_matters": "It is the latest request, from just before the renewal, and a how-to gap that training could cover."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the ZUS document validation in October, and how did you get the documents sent in the end?",
+   "Who will run and check the next payroll, and who do you call on payroll days if something blocks you?",
+   "What is the status of the training for new users that you asked for on 2026-10-11, and who needs it?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the score's biggest loss is tickets on payroll days, and one ticket was a ZUS document set that failed validation. The recent runs themselves needed no corrections, so the focus is on the open tickets and the next pay date, not on repairing past runs.",
+  "avoid": [
+   "Do not describe the payroll runs as failing. The last three were on time, with 0 corrections and accepted ZUS declarations.",
+   "Do not start with the 9% price list change or make renewal promises before you know what the client needs for the next payroll."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11506,
+  "output_tokens": 2480,
+  "cost_usd": 0.0639989,
+  "latency_s": 17.613262917031534,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

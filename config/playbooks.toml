@@ -1,0 +1,36 @@
+# Playbook choice rules (src/ahr/playbooks.py). Each playbook gets a score from the health points lost on the
+# signals behind it (in v1 points, weights out of 100) plus the bonuses below; the highest score wins.
+# A bonus is added when the named topic appears in the account's messages. Changes go into CHANGELOG.md.
+
+[check_in]
+# a check-in instead of a playbook when no cause stands out and the account is not in deep trouble
+min_score = 4         # the best playbook must score at least this much
+max_health = 50       # ... unless the health score is below this (then the best playbook is used)
+
+[payroll_stabilisation]
+payday_tickets_share = 0.5   # share of the payday-ticket points that counts toward payroll trouble
+topic_bonus = 4              # payroll_error or zus_rejected in the messages
+
+[adoption_plan]
+modules_share = 0.5          # share of the unused-modules points
+usage_share = 0.5            # share of the login-drop points
+
+[new_contact_onboarding]
+usage_share = 0.5            # share of the login-drop points
+topic_bonus = 3              # contact_change in the messages
+
+[right_size]
+topic_bonus = 4              # downsizing in the messages
+
+[value_review]
+price_bonus = 5              # price in the messages
+competitor_bonus = 3         # competitor (another tool) in the messages
+overdue_share = 0.5          # share of the overdue-invoice points
+
+[support_recovery]
+payday_tickets_share = 0.5   # share of the payday-ticket points
+topic_bonus = 4              # support_delay in the messages
+
+[office_partnership]
+topic_bonus = 8              # outsourcing (moving payroll to an accounting office) in the messages
+not_run_bonus = 6            # at least one of the last payroll runs was not run in the system

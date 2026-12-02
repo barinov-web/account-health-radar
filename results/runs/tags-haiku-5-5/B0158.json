@@ -1,0 +1,185 @@
+{
+ "batch": "B0158",
+ "ids": [
+  "M04320",
+  "M04314",
+  "M04317",
+  "M04315",
+  "M04316",
+  "M04318",
+  "M04322",
+  "M04321",
+  "M04325",
+  "M04323",
+  "M04324",
+  "M04328",
+  "M04327",
+  "M04329",
+  "M04330",
+  "M04331",
+  "M04334",
+  "M04337",
+  "M04335",
+  "M04336",
+  "M04338",
+  "M04340",
+  "M04341",
+  "M04346",
+  "M04342"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04320",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04314",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04317",
+    "topics": []
+   },
+   {
+    "id": "M04315",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04316",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04318",
+    "topics": []
+   },
+   {
+    "id": "M04322",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04321",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04325",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04323",
+    "topics": []
+   },
+   {
+    "id": "M04324",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04328",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04327",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04329",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04330",
+    "topics": []
+   },
+   {
+    "id": "M04331",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04334",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04337",
+    "topics": []
+   },
+   {
+    "id": "M04335",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04336",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04338",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04340",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04341",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04346",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M04342",
+    "topics": [
+     "contact_change"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11163,
+  "output_tokens": 1778,
+  "cost_usd": 0.00276192,
+  "latency_s": 10.410246667044703,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,343 @@
+{
+ "key": "A1245_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1245",
+   "name": "Wenarrin Budownictwo S.A.",
+   "size": "large",
+   "sector": "Construction",
+   "city": "Zielona Góra",
+   "plan": "Enterprise",
+   "licensed users": 6,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-04-16",
+   "ARR, PLN": 113200,
+   "employees on payroll": 1684,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 4 reminders from the client in the last 60 days.",
+     "sources": [
+      "#87104"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-16",
+   "days left": 137,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1245-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1245-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#87073",
+    "opened": "2026-08-02",
+    "closed": "2026-08-03",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#87077",
+    "opened": "2026-08-16",
+    "closed": "2026-08-20",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": [
+     {
+      "date": "2026-08-19",
+      "text": "Prosimy o odpowiedź na zgłoszenie #87077 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#87079",
+    "opened": "2026-08-27",
+    "closed": "2026-09-09",
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": [
+     {
+      "date": "2026-08-30",
+      "text": "Prosimy o odpowiedź na zgłoszenie #87079 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#87082",
+    "opened": "2026-09-10",
+    "closed": "2026-09-11",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#87084",
+    "opened": "2026-09-23",
+    "closed": "2026-09-27",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": [
+     {
+      "date": "2026-09-26",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#87085",
+    "opened": "2026-09-30",
+    "closed": "2026-10-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#87087",
+    "opened": "2026-10-09",
+    "closed": "2026-10-14",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": [
+     {
+      "date": "2026-10-12",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#87088",
+    "opened": "2026-10-15",
+    "closed": "2026-10-25",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 120 200 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": [
+     {
+      "date": "2026-10-22",
+      "text": "Czy możemy prosić o status zgłoszenia #87088? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 3. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#87091",
+    "opened": "2026-10-21",
+    "closed": "2026-10-22",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#87096",
+    "opened": "2026-11-06",
+    "closed": "2026-11-10",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": [
+     {
+      "date": "2026-11-09",
+      "text": "Wracamy do zgłoszenia #87096, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#87100",
+    "opened": "2026-11-11",
+    "closed": "2026-11-13",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 1728 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#87101",
+    "opened": "2026-11-12",
+    "closed": "2026-11-17",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 1725 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": [
+     {
+      "date": "2026-11-15",
+      "text": "Prosimy o odpowiedź na zgłoszenie #87101 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09175",
+    "date": "2026-10-29",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "training"
+    ],
+    "text": "Czy ktoś z Państwa mógłby w rozmowie wideo wyjaśnić nam działanie modułu PPK?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Wenarrin Budownictwo S.A. is At-risk (health 72.8), mainly because of slow ticket handling and repeated reminders, while payroll runs themselves have been on time.",
+  "situation": [
+   {
+    "text": "Health score is 72.8, status At-risk, with a 6% chance of notice in the next 90 days. The biggest loss is slow tickets (24.0 points): 1 ticket open for more than 5 days (#87104) and 4 reminders from the client in the last 60 days. The data has no details of #87104, so ask the support lead what it is.",
+    "sources": [
+     "score",
+     "#87104"
+    ]
+   },
+   {
+    "text": "The client chases answers on several tickets. On #87088 (payroll tax advances differ from PIT-4R by 120 200 zł) the client wrote that they had already asked twice. The ticket was opened 2026-10-15 and closed 2026-10-25. On #87096 (overtime hours missing from payroll), the reminder dated 2026-11-09 asked for a first reply; the ticket closed 2026-11-10.",
+    "sources": [
+     "#87088",
+     "#87096"
+    ]
+   },
+   {
+    "text": "The pattern continues in November: #87101 (how to print payslips for the whole company) was opened 2026-11-12, got a reminder on 2026-11-15 and closed 2026-11-17. Earlier reminders on #87084 and #87087 asked to pass the case to a decision-maker.",
+    "sources": [
+     "#87101",
+     "#87084",
+     "#87087"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: the runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. No late invoices.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "On 2026-10-29 the chief accountant emailed asking for a video call to explain how the PPK module works. PPK is a paid module. The data does not show whether this was answered. Renewal is 2027-04-16 (137 days left), with a 9% price list change.",
+    "sources": [
+     "M09175",
+     "A1245-C2",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#87088",
+    "quote": "Pytaliśmy już dwa razy, a lista płac musi być gotowa do 3. dnia miesiąca.",
+    "meaning": "We have already asked twice, and the payroll must be ready by the 3rd day of the month.",
+    "why_it_matters": "It shows the client chased a status on a ticket that affects a payroll deadline."
+   },
+   {
+    "source": "#87096",
+    "quote": "Wracamy do zgłoszenia #87096, które nadal jest otwarte.",
+    "meaning": "We are coming back to ticket #87096, which is still open.",
+    "why_it_matters": "The client needed a reminder to get a first reply on a payroll calculation issue."
+   },
+   {
+    "source": "M09175",
+    "quote": "Czy ktoś z Państwa mógłby w rozmowie wideo wyjaśnić nam działanie modułu PPK?",
+    "meaning": "Could someone explain to us on a video call how the PPK module works?",
+    "why_it_matters": "It is an open training request on a paid module. The data does not show an answer."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which tickets do you have open with us right now, and which one is the most urgent for the next payroll run?",
+   "What happened with your request for a video explanation of the PPK module, and who on your side should join a session?",
+   "What would you need from us on ticket handling, such as one direct contact or a status by a set date, so you do not have to send reminders?"
+  ],
+  "playbook_note": "Support recovery fits because the score loss comes from slow tickets: 1 ticket open for more than 5 days and 4 client reminders in the last 60 days. Payroll runs and ZUS are fine, so the issue is response speed on tickets.",
+  "avoid": [
+   "Do not promise a fix date for #87104 before the support lead confirms its status and owner.",
+   "Do not open with the 9% price list change or the renewal; start with open tickets and the PPK training request."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13098,
+  "output_tokens": 2535,
+  "cost_usd": 0.07091689999999999,
+  "latency_s": 18.53860187495593,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

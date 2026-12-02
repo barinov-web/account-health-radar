@@ -1,0 +1,328 @@
+{
+ "key": "A1318_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1318",
+   "name": "Kalubor Handel sp. k.",
+   "size": "mid",
+   "sector": "Retail",
+   "city": "Szczecin",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2025-11-11",
+   "ARR, PLN": 7400,
+   "employees on payroll": 77,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 24.0,
+     "fact": "Invoice FV/027513 (due 2026-09-15) paid late: 51 days after the due date.",
+     "sources": [
+      "FV/027513"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 2.7,
+     "fact": "4 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-11-11",
+   "days left": 346,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1318-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1318-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88744",
+    "opened": "2026-08-20",
+    "closed": "2026-08-22",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 83 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   },
+   {
+    "id": "#88745",
+    "opened": "2026-08-24",
+    "closed": "2026-08-27",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 83 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#88746",
+    "opened": "2026-08-29",
+    "closed": "2026-09-01",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#88747",
+    "opened": "2026-09-07",
+    "closed": "2026-09-09",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   },
+   {
+    "id": "#88748",
+    "opened": "2026-09-17",
+    "closed": "2026-09-25",
+    "category": "bug",
+    "escalated": true,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#88749",
+    "opened": "2026-10-05",
+    "closed": "2026-10-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#88750",
+    "opened": "2026-10-15",
+    "closed": "2026-10-22",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": [
+     {
+      "date": "2026-10-20",
+      "text": "Prosimy o odpowiedź na zgłoszenie #88750 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#88751",
+    "opened": "2026-10-30",
+    "closed": "2026-11-04",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Wpłaty PPK po przekroczeniu limitu. Przy wysokich wynagrodzeniach nie wiemy, czy system uwzględnia limit podstawy składek. Prosimy o potwierdzenie ustawień.",
+    "reminders": []
+   },
+   {
+    "id": "#88752",
+    "opened": "2026-11-05",
+    "closed": "2026-11-06",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   },
+   {
+    "id": "#88753",
+    "opened": "2026-11-27",
+    "closed": "2026-11-28",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 6. dnia miesiąca.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09520",
+    "date": "2026-09-10",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M09518",
+    "date": "2026-09-16",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027512",
+    "due": "2026-08-15",
+    "paid": "2026-08-24",
+    "amount, PLN": 680.0
+   },
+   {
+    "id": "FV/027513",
+    "due": "2026-09-15",
+    "paid": "2026-11-05",
+    "amount, PLN": 673.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Kalubor Handel is At-risk (health 73.3) mainly because invoice FV/027513 was paid late, while payroll runs and the NPS answer of 10 look good.",
+  "situation": [
+   {
+    "text": "Payment is the main issue. Invoice FV/027513 (due 2026-09-15) was paid on 2026-11-05, 51 days after the due date. Invoice FV/027512 (due 2026-08-15) was paid on 2026-08-24. The data does not show why they were late.",
+    "sources": [
+     "FV/027513",
+     "FV/027512",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll delivery is clean. The four runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The spreadsheet export of the pay summary hung the browser in three tickets (#88746, #88748, #88749). #88748 was escalated. The data does not show what fixed it, or whether it still happens.",
+    "sources": [
+     "#88746",
+     "#88748",
+     "#88749"
+    ]
+   },
+   {
+    "text": "The latest ticket, #88753, was opened on 2026-11-27 and closed on 2026-11-28. The bank transfer export produced an empty file although the payroll list was approved, and the client needed help before the payout on the 6th. The score also notes 4 tickets on payroll days in the last 60 days, against a normal 2.",
+    "sources": [
+     "#88753",
+     "score"
+    ]
+   },
+   {
+    "text": "The relationship signals are positive. The HR and payroll lead gave an NPS of 10 on 2026-09-10. A call note from 2026-09-16 says this contact told two acquaintances from the industry about us. The chance of a notice in the next 90 days is 6%. Renewal is on 2027-11-11, with a price list change of 9%.",
+    "sources": [
+     "M09520",
+     "M09518",
+     "score",
+     "A1318-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#88753",
+    "quote": "Prosimy o pomoc przed wypłatą 6. dnia miesiąca.",
+    "meaning": "Please help us before the payout on the 6th day of the month.",
+    "why_it_matters": "The client works to a payout deadline. Confirm the empty bank transfer file is fixed before the next payroll."
+   },
+   {
+    "source": "#88748",
+    "quote": "Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć.",
+    "meaning": "When exporting the pay summary to a spreadsheet file, the page hangs and has to be refreshed.",
+    "why_it_matters": "The same problem was reported in #88746 and #88749 too. Ask whether it is solved."
+   },
+   {
+    "source": "M09518",
+    "quote": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży.",
+    "meaning": "The contact said they told two acquaintances from the industry about us.",
+    "why_it_matters": "This is a documented positive fact about the account, and it sits next to the late payments."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with invoice FV/027513 between the due date of 2026-09-15 and the payment on 2026-11-05? Was there a change in who approves or pays invoices?",
+   "Do invoices reach the right person and address on your side? Is anything needed on the invoice, such as a PO number, for it to be paid on time?",
+   "Is the spreadsheet export of the pay summary working now, and is the bank transfer file from #88753 fine for the payout on the 6th?"
+  ],
+  "playbook_note": "The playbook is Billing check. Two invoices were paid late (FV/027512 and FV/027513). Nothing in the tickets or messages mentions price or another tool. The first step is to ask finance why the payment was late.",
+  "avoid": [
+   "Do not guess why the invoices were late. The data does not show a reason, so ask.",
+   "Do not start with the 9% price list change or with the referral. Understand the payment issue first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12535,
+  "output_tokens": 2539,
+  "cost_usd": 0.0687049,
+  "latency_s": 18.689498874999117,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

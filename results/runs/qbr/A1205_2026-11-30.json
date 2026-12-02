@@ -1,0 +1,134 @@
+{
+ "key": "A1205_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Nerolia Fabryka S.A.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "plan": "Enterprise",
+   "client since": "2024-12-16"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 1366,
+    "employees on payroll now": 1417,
+    "licensed users": 10,
+    "active users per week, first quarter": 5.5,
+    "active users per week, last quarter": 5.5
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 58,
+    "tickets on payroll days (25th to 5th)": 31,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 14
+     },
+     {
+      "type": "data import",
+      "tickets": 8
+     },
+     {
+      "type": "ZUS / eZUS",
+      "tickets": 7
+     }
+    ]
+   },
+   "NPS answers": [],
+   "Topics the client raised": [
+    {
+     "topic": "positive feedback",
+     "messages": 3
+    },
+    {
+     "topic": "training",
+     "messages": 2
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Nerolia Fabryka finished without problems, and all 12 ZUS declarations were accepted. All four modules you pay for were in use in the last quarter, and we supported a payroll that grew from 1366 to 1417 employees. Areas to improve are support load on payroll days, recurring import and ZUS questions, and use of the 10 licensed seats.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably all year: 12 payroll runs for the pay months from 2025-11 to 2026-10 finished without problems, and 12 ZUS declarations were accepted. This held while the number of employees on payroll rose from 1366 to 1417.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "You are using what you pay for. PPK, leave, e-files and the employee portal were all in use in the last quarter, and no paid module sat idle.",
+    "table_rows": [
+     "Modules"
+    ]
+   },
+   {
+    "text": "Support closed tickets in a median of 2.0 days across 58 tickets. In your messages to us, you gave 3 pieces of positive feedback.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Support requests cluster around payroll days. 31 of 58 tickets came between the 25th and the 5th, when time matters most. The most common types were how-to questions (14 tickets), data import (8) and ZUS / eZUS (7). Better guidance on these topics could reduce tickets in the busiest days.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "Platform use has stayed flat. There are 10 licensed users, and an average of 5.5 were active per week in both the first and the last quarter. You also raised training in 2 messages. A training session could help more of your team use the platform.",
+    "table_rows": [
+     "People and users",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Keep every payroll run finished without problems and every ZUS declaration accepted in the next quarter.",
+   "Reduce the number of tickets on payroll days (25th to 5th), starting with how-to questions and data import, compared with the 31 in this period.",
+   "Hold a training session for your payroll and HR team, and raise the average of active users per week above 5.5."
+  ],
+  "questions_for_the_client": [
+   "Which how-to topics and import steps would you most like covered in training or a short guide?",
+   "Who on your team should have access to the platform but does not use it regularly today, among the 10 licensed users?",
+   "What changes are planned for next year (headcount, new sites, new payroll rules) that we should prepare for?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9610,
+  "output_tokens": 956,
+  "cost_usd": 0.0105248,
+  "latency_s": 7.5750688330153935,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

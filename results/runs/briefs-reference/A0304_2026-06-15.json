@@ -1,0 +1,260 @@
+{
+ "key": "A0304_2026-06-15",
+ "facts": {
+  "date of the call": "2026-06-15",
+  "account": {
+   "id": "A0304",
+   "name": "Galoran Clinic S.A.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2021-12-17",
+   "ARR, PLN": 2300,
+   "employees on payroll": 11,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 84.1,
+   "status": "Neutral",
+   "chance of a notice in the next 90 days, %": 2,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-03-09.",
+     "sources": [
+      "M02234"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 1.5,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 6); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-17",
+   "days left": 185,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0304-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0304-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#52262",
+    "opened": "2026-02-27",
+    "closed": "2026-03-04",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Drugi PIT-11 dla zleceniobiorcy. System wygenerował dla jednej osoby dwa formularze, bo miała umowę o pracę i zlecenie. Czy tak ma być?",
+    "reminders": [
+     {
+      "date": "2026-03-02",
+      "text": "Zgłoszenie #52262 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#52263",
+    "opened": "2026-03-29",
+    "closed": "2026-03-30",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku marca. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#52264",
+    "opened": "2026-04-23",
+    "closed": "2026-04-29",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": [
+     {
+      "date": "2026-04-26",
+      "text": "Prosimy o odpowiedź na zgłoszenie #52264 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#52265",
+    "opened": "2026-05-09",
+    "closed": "2026-05-11",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#52266",
+    "opened": "2026-05-10",
+    "closed": "2026-05-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02234",
+    "date": "2026-03-09",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 3
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Galoran Clinic is stable (health 84.1, Neutral, a 2% chance of notice in the next 90 days). The main drag is the 3 out of 10 NPS answer on 2026-03-09, and two product problems followed in May.",
+  "situation": [
+   {
+    "text": "The score loses most of its points on NPS (14.4 points lost). The HR and payroll lead answered 3 out of 10 on 2026-03-09 and left no comment. The data does not show why.",
+    "sources": [
+     "score",
+     "M02234",
+     "A0304-C1"
+    ]
+   },
+   {
+    "text": "Two tickets in May hit payroll output. #52265 (opened 2026-05-09, closed 2026-05-11): payslip e-mails were not sent for the last two months. #52266 (opened 2026-05-10, closed 2026-05-13): overtime hours of shift and part-time staff did not reach the payroll list, though the working-time report showed them correctly.",
+    "sources": [
+     "#52265",
+     "#52266"
+    ]
+   },
+   {
+    "text": "Earlier tickets also had open questions. On #52262 (PIT-11, opened 2026-02-27) the client sent a reminder on 2026-03-02 asking who was handling it. On #52264 (manager access, opened 2026-04-23) the client sent a reminder on 2026-04-26. Managers saw data for the whole company. All five tickets are closed and none was escalated.",
+    "sources": [
+     "#52262",
+     "#52264",
+     "#52263"
+    ]
+   },
+   {
+    "text": "Payroll itself ran cleanly. The runs for 2026-02, 2026-03, 2026-04 and 2026-05 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   },
+   {
+    "text": "Use is slightly down: 4 logins a week in the last 4 weeks (6 in the 12 weeks before), with 0.8 of 1 licensed user active per week. The renewal is on 2026-12-17, with a price list change of 9%. The plan is Start with the PPK and leave modules, and ARR is 2300 PLN.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#52266",
+    "quote": "Godziny ponadwymiarowe nie weszły na listę płac.",
+    "meaning": "Overtime hours did not get onto the payroll list.",
+    "why_it_matters": "This is a payroll calculation issue from May. Check that it has not come back in later runs."
+   },
+   {
+    "source": "#52265",
+    "quote": "System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona.",
+    "meaning": "The system does not send employees payslip e-mails, even though sending is switched on.",
+    "why_it_matters": "It affected the last two months of payslips. Confirm that employees now receive them."
+   },
+   {
+    "source": "#52264",
+    "quote": "Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu.",
+    "meaning": "Department managers should see only the leave and working time of their own team.",
+    "why_it_matters": "This is a data access request tied to the leave module the client pays for. Check that the setup now matches what they asked for."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and are payslip e-mails and overtime hours now reaching the list and the employees correctly?",
+   "Is anything changing in the company in the coming months, such as headcount, working-time rules or who uses the system?",
+   "Who will decide on the renewal on 2026-12-17, and what do they need from us before then?"
+  ],
+  "playbook_note": "A check-in call fits because the account has several small signals and none dominates: a low NPS answer from March, tickets in May, and slightly lower logins. Payroll runs are clean, and the chance of notice is 2%.",
+  "avoid": [
+   "Do not state or suggest a reason for the 3 out of 10 NPS answer. The data does not show one, so ask instead.",
+   "Do not open with the 9% price list change or promise fixes for past tickets. Start with the last payroll and what the client has seen since May."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11502,
+  "output_tokens": 2468,
+  "cost_usd": 0.0638629,
+  "latency_s": 17.776638042007107,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

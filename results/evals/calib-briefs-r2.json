@@ -1,0 +1,369 @@
+{
+ "summary": {
+  "set": "calib",
+  "run": "calib-briefs-r2",
+  "briefs": 12,
+  "numbers": 421,
+  "numbers_found_in_data": 421,
+  "numbers_share": 1.0,
+  "quotes": 30,
+  "quotes_found_word_for_word": 30,
+  "quotes_share": 1.0,
+  "briefs_with_unknown_sources": 0,
+  "briefs_with_emotion_words": 0,
+  "briefs_passed_all_checks": 12,
+  "cost_usd_per_brief": 0.0645,
+  "median_seconds": 17.0,
+  "facts_changed_since_the_run": 0
+ },
+ "rows": [
+  {
+   "account_id": "A1022",
+   "date": "2025-07-07",
+   "band": "At-risk",
+   "health": 69.3,
+   "check": {
+    "numbers": 42,
+    "numbers_found": 42,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 11015,
+    "output_tokens": 2272,
+    "cost_usd": 0.0637457,
+    "latency_s": 17.038546291994862,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0035",
+   "date": "2025-08-25",
+   "band": "At-risk",
+   "health": 60.5,
+   "check": {
+    "numbers": 29,
+    "numbers_found": 29,
+    "numbers_missing": [],
+    "quotes": 2,
+    "quotes_found": 2,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 10859,
+    "output_tokens": 1998,
+    "cost_usd": 0.0603817,
+    "latency_s": 16.43996354198316,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0078",
+   "date": "2025-03-10",
+   "band": "At-risk",
+   "health": 50.6,
+   "check": {
+    "numbers": 22,
+    "numbers_found": 22,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 12335,
+    "output_tokens": 2701,
+    "cost_usd": 0.0733157,
+    "latency_s": 22.184651540999766,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0645",
+   "date": "2025-07-14",
+   "band": "At-risk",
+   "health": 58.0,
+   "check": {
+    "numbers": 42,
+    "numbers_found": 42,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 12703,
+    "output_tokens": 2260,
+    "cost_usd": 0.0671095,
+    "latency_s": 16.75795612501679,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0361",
+   "date": "2025-07-07",
+   "band": "At-risk",
+   "health": 64.0,
+   "check": {
+    "numbers": 34,
+    "numbers_found": 34,
+    "numbers_missing": [],
+    "quotes": 2,
+    "quotes_found": 2,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 10863,
+    "output_tokens": 2707,
+    "cost_usd": 0.06421950000000001,
+    "latency_s": 18.528214624966495,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0478",
+   "date": "2025-11-24",
+   "band": "At-risk",
+   "health": 66.0,
+   "check": {
+    "numbers": 44,
+    "numbers_found": 44,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 11435,
+    "output_tokens": 2385,
+    "cost_usd": 0.0632875,
+    "latency_s": 16.874705167021602,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0373",
+   "date": "2025-06-02",
+   "band": "At-risk",
+   "health": 61.1,
+   "check": {
+    "numbers": 29,
+    "numbers_found": 29,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 11778,
+    "output_tokens": 2270,
+    "cost_usd": 0.0635095,
+    "latency_s": 17.1192704999703,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A1243",
+   "date": "2025-12-08",
+   "band": "At-risk",
+   "health": 68.8,
+   "check": {
+    "numbers": 41,
+    "numbers_found": 41,
+    "numbers_missing": [],
+    "quotes": 2,
+    "quotes_found": 2,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 10631,
+    "output_tokens": 2013,
+    "cost_usd": 0.0563515,
+    "latency_s": 16.365252708957996,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0845",
+   "date": "2025-12-01",
+   "band": "At-risk",
+   "health": 0.0,
+   "check": {
+    "numbers": 41,
+    "numbers_found": 41,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 12818,
+    "output_tokens": 2531,
+    "cost_usd": 0.0702795,
+    "latency_s": 16.998051915958058,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A1015",
+   "date": "2025-07-07",
+   "band": "At-risk",
+   "health": 55.4,
+   "check": {
+    "numbers": 33,
+    "numbers_found": 33,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 12967,
+    "output_tokens": 2378,
+    "cost_usd": 0.0693455,
+    "latency_s": 16.444189292029478,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0579",
+   "date": "2025-10-06",
+   "band": "At-risk",
+   "health": 63.9,
+   "check": {
+    "numbers": 33,
+    "numbers_found": 33,
+    "numbers_missing": [],
+    "quotes": 3,
+    "quotes_found": 3,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 12990,
+    "output_tokens": 2523,
+    "cost_usd": 0.07088749999999999,
+    "latency_s": 18.495321957976557,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  },
+  {
+   "account_id": "A0801",
+   "date": "2025-12-15",
+   "band": "At-risk",
+   "health": 51.5,
+   "check": {
+    "numbers": 31,
+    "numbers_found": 31,
+    "numbers_missing": [],
+    "quotes": 0,
+    "quotes_found": 0,
+    "quotes_not_found": [],
+    "unknown_sources": [],
+    "emotion_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 10462,
+    "output_tokens": 1635,
+    "cost_usd": 0.0518955,
+    "latency_s": 12.936564375006128,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   },
+   "facts_drift": false
+  }
+ ]
+}

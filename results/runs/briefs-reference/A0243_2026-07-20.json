@@ -1,0 +1,246 @@
+{
+ "key": "A0243_2026-07-20",
+ "facts": {
+  "date of the call": "2026-07-20",
+  "account": {
+   "id": "A0243",
+   "name": "Kalenex Szkoły sp. z o.o.",
+   "size": "mid",
+   "sector": "Private education",
+   "city": "Zielona Góra",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-01-24",
+   "ARR, PLN": 9400,
+   "employees on payroll": 96,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": []
+  },
+  "renewal": {
+   "date": "2027-01-24",
+   "days left": 188,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0243-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0243-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#49933",
+    "opened": "2026-04-02",
+    "closed": "2026-04-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#49934",
+    "opened": "2026-04-05",
+    "closed": "2026-04-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#49935",
+    "opened": "2026-04-28",
+    "closed": "2026-04-30",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#49936",
+    "opened": "2026-06-25",
+    "closed": "2026-06-27",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#49937",
+    "opened": "2026-07-10",
+    "closed": "2026-07-11",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 5% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01767",
+    "date": "2026-05-18",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-07-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/005218",
+    "due": "2026-05-15",
+    "paid": "2026-05-20",
+    "amount, PLN": 806.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Kalenex Szkoły is healthy (health 100, a 1% chance of notice in the next 90 days). The call is a routine check-in, with one recent ZUS contribution ticket worth a follow-up.",
+  "situation": [
+   {
+    "text": "Score is 100 (Healthy) with no negative reasons listed. The four payroll runs from 2026-03 to 2026-06 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time.",
+    "sources": [
+     "score",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06"
+    ]
+   },
+   {
+    "text": "The latest ticket (#49937, ZUS / eZUS) was opened 2026-07-10 and closed 2026-07-11. The client reported that the contribution summary in the program differed from what ZUS accepted by 5% in the sickness contribution part. The data does not show the cause or the outcome of the analysis.",
+    "sources": [
+     "#49937"
+    ]
+   },
+   {
+    "text": "The client is changing how it works with payroll. In April it asked how to add a fixed function allowance, and in April it asked how to move to a settlement period longer than a month. In June it asked whether a labour cost report by department exists. All were how-to questions, closed within 2 days, none escalated.",
+    "sources": [
+     "#49933",
+     "#49934",
+     "#49935",
+     "#49936"
+    ]
+   },
+   {
+    "text": "The allowance question was sent twice with identical text (#49933 on 2026-04-02, #49934 on 2026-04-05). The data does not show why it was asked again.",
+    "sources": [
+     "#49933",
+     "#49934"
+    ]
+   },
+   {
+    "text": "On 2026-05-18 the CSM's call note recorded that the contact had told two acquaintances from the industry about us. One invoice (FV/005218, 806.0 PLN) due 2026-05-15 was paid 2026-05-20. Renewal is 2027-01-24 (188 days left) with a 9% price list change.",
+    "sources": [
+     "M01767",
+     "FV/005218",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#49937",
+    "quote": "Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 5% w części składki chorobowej.",
+    "meaning": "The contribution summary in the program does not match what ZUS accepted, by 5% in the sickness contribution part.",
+    "why_it_matters": "It is the most recent ticket and the only one about figures. The data does not show how it was resolved."
+   },
+   {
+    "source": "#49935",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than a month.",
+    "why_it_matters": "It is a change in how the client runs working time. It may affect upcoming payroll runs."
+   },
+   {
+    "source": "#49936",
+    "quote": "Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "meaning": "Is there a ready report, or do we have to build it ourselves?",
+    "why_it_matters": "The client needs labour costs by department. The data does not show whether the answer covered the need."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and was the 5% sickness contribution difference from the July ticket fully explained on your side?",
+   "Has the move to a longer settlement period been put in place, and what still needs to be set up in the program for it?",
+   "What changes are planned in the company in the coming months, such as new allowances, new departments or reporting needs?"
+  ],
+  "playbook_note": "The Check-in call playbook is for several small signals with none dominant. Here there is a recent ZUS ticket, a repeated how-to question, new questions about settlement periods and reports, and one invoice paid 5 days after the due date. None of these dominates, and the payroll runs and score are clean.",
+  "avoid": [
+   "Do not treat the account as at risk or open with the late invoice. It was paid 2026-05-20 and the score lists no reasons.",
+   "Do not state a cause for the ZUS contribution difference. The data does not show one."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11281,
+  "output_tokens": 2282,
+  "cost_usd": 0.0239519,
+  "latency_s": 16.119361333025154,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

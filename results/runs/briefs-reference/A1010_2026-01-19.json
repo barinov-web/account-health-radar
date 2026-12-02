@@ -1,0 +1,307 @@
+{
+ "key": "A1010_2026-01-19",
+ "facts": {
+  "date of the call": "2026-01-19",
+  "account": {
+   "id": "A1010",
+   "name": "Talilia Fabryka sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Katowice",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2021-06-20",
+   "ARR, PLN": 6700,
+   "employees on payroll": 69,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 2 escalated in the last 60 days; 3 reminders from the client in the last 60 days.",
+     "sources": [
+      "#77932",
+      "#77933"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M07388"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-06-20",
+   "days left": 152,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1010-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1010-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#77927",
+    "opened": "2025-09-28",
+    "closed": "2025-09-30",
+    "category": "bug",
+    "escalated": false,
+    "text": "Zła data na wydruku raportu. W nagłówku okresu na wydruku raportu kosztów wyświetla się data poprzedniego miesiąca. Dotyczy wszystkich wydruków z ostatnich dni.",
+    "reminders": []
+   },
+   {
+    "id": "#77928",
+    "opened": "2025-10-02",
+    "closed": "2025-10-05",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import zmiennych składników wynagrodzenia. Chcemy wczytać premie i dodatki z arkusza kalkulacyjnego, ale program odrzuca plik z komunikatem o niepoprawnych znakach.",
+    "reminders": []
+   },
+   {
+    "id": "#77929",
+    "opened": "2025-10-03",
+    "closed": "2025-10-04",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   },
+   {
+    "id": "#77930",
+    "opened": "2025-10-08",
+    "closed": "2025-10-11",
+    "category": "user access",
+    "escalated": false,
+    "text": "Blokada konta nieaktywnego użytkownika. Konto stażysty, którego umowa wygasła, nadal jest aktywne. Prosimy o instrukcję, jak je zablokować bez utraty historii działań.",
+    "reminders": []
+   },
+   {
+    "id": "#77931",
+    "opened": "2025-11-24",
+    "closed": "2025-11-27",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja z programem księgowym zatrzymana. Dekretacja list płac do programu księgowego przestała się przesyłać od 6. dnia miesiąca. Księgowość czeka na dane.",
+    "reminders": []
+   },
+   {
+    "id": "#77932",
+    "opened": "2025-12-19",
+    "closed": "2025-12-27",
+    "category": "bug",
+    "escalated": true,
+    "text": "Przycisk zatwierdzenia listy nie reaguje. Po kliknięciu zatwierdzenia listy płac nic się nie dzieje i nie ma komunikatu. Próbowaliśmy w dwóch przeglądarkach.",
+    "reminders": [
+     {
+      "date": "2025-12-24",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   },
+   {
+    "id": "#77933",
+    "opened": "2026-01-04",
+    "closed": null,
+    "category": "bug",
+    "escalated": true,
+    "text": "Zła data na wydruku raportu. W nagłówku okresu na wydruku raportu kosztów wyświetla się data poprzedniego miesiąca. Dotyczy wszystkich wydruków z ostatnich dni.",
+    "reminders": [
+     {
+      "date": "2026-01-07",
+      "text": "Prosimy o eskalację zgłoszenia #77933. Bez odpowiedzi nie możemy zatwierdzić listy płac."
+     }
+    ]
+   },
+   {
+    "id": "#77934",
+    "opened": "2026-01-08",
+    "closed": "2026-01-16",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Wynagrodzenie chorobowe policzone od złej podstawy. Przy zwolnieniu lekarskim system przyjął podstawę niższą niż średnia z ostatnich dwunastu miesięcy. Prosimy o wyjaśnienie i przeliczenie.",
+    "reminders": [
+     {
+      "date": "2026-01-12",
+      "text": "Zgłoszenie #77934 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07386",
+    "date": "2025-09-30",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Rozmówczyni zapytała, gdzie wysłano ostatni dokument do zapłaty, bo nie ma go w skrzynce."
+   },
+   {
+    "id": "M07388",
+    "date": "2026-01-12",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Zgłoszenie #40001 czeka na odpowiedź już od kilku dni."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run date": "2025-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-12-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Talilia Fabryka is At-risk (health 66.4) because support is slow: ticket #77933 is still open and escalated, and the client keeps chasing answers.",
+  "situation": [
+   {
+    "text": "Health score is 66.4, status At-risk, with a 10% chance of notice in the next 90 days. The biggest loss (24.0 points) comes from slow tickets: 1 ticket open for more than 5 days, 2 escalated in the last 60 days, 3 reminders from the client in the last 60 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #77933 (wrong date in the header of the cost report printout) was opened 2026-01-04 and is still open and escalated. On 2026-01-07 the client reminded us and wrote that without an answer they cannot approve the payroll. The same problem was reported in #77927 (opened 2025-09-28, closed 2025-09-30). The data does not show why it came back.",
+    "sources": [
+     "#77933",
+     "#77927"
+    ]
+   },
+   {
+    "text": "Two other recent tickets also had reminders. #77932 (approve button on the payroll list does not react) was opened 2025-12-19, escalated, reminded on 2025-12-24 and closed 2025-12-27. #77934 (sick pay calculated from the wrong base) was opened 2026-01-08, reminded on 2026-01-12 and closed 2026-01-16. On 2026-01-12 the HR and payroll lead also emailed that a ticket has been waiting for several days; she named #40001, which is not in our data.",
+    "sources": [
+     "#77932",
+     "#77934",
+     "M07388"
+    ]
+   },
+   {
+    "text": "The payroll runs themselves are fine: all four runs from period 2025-09 to 2025-12 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The problem is the support experience, not the payroll output.",
+    "sources": [
+     "payroll:2025-09",
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-06-20 and the price list change is 9%. Plan is Pro, ARR 6700 PLN, 4 licensed users with PPK and leave modules. Two contacts are on record: the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "A1010",
+     "A1010-C1",
+     "A1010-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#77933",
+    "quote": "Bez odpowiedzi nie możemy zatwierdzić listy płac.",
+    "meaning": "Without an answer we cannot approve the payroll list.",
+    "why_it_matters": "The open ticket is blocking the client's payroll approval, so it is the first thing to settle."
+   },
+   {
+    "source": "M07388",
+    "quote": "Zgłoszenie #40001 czeka na odpowiedź już od kilku dni.",
+    "meaning": "Ticket #40001 has been waiting for an answer for several days.",
+    "why_it_matters": "The HR and payroll lead raised slow support in writing. The ticket number does not match any ticket in our data, so check which ticket she means."
+   },
+   {
+    "source": "#77934",
+    "quote": "Prosimy o informację, kto się nim zajmuje.",
+    "meaning": "Please tell us who is handling it.",
+    "why_it_matters": "The client asked for a named owner, which is what the playbook step on owners and one direct contact addresses."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which tickets are open for you right now, and which one blocks you most before the next payroll run?",
+   "Ticket #40001 from your email of 2026-01-12 is not in our records. Can you tell me what it is about so I can find it?",
+   "Who on your side should be the single contact for support questions, and what do you need from us in terms of answers and dates?"
+  ],
+  "playbook_note": "Support recovery fits because tickets stay open for days (#77933 is still open), two were escalated, and the client has sent reminders on #77932, #77933 and #77934. Payroll runs and invoices are fine, so the problem is support response.",
+  "avoid": [
+   "Do not promise a fix date for #77933 before the support lead confirms the status and an owner.",
+   "Do not start with the renewal or the 9% price list change; the open tickets come first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12254,
+  "output_tokens": 2451,
+  "cost_usd": 0.06670090000000001,
+  "latency_s": 16.973637582967058,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

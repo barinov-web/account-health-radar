@@ -1,0 +1,300 @@
+{
+ "key": "A0066_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0066",
+   "name": "Wenitis Zakłady sp. k.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Kraków",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [],
+   "client since": "2023-09-30",
+   "ARR, PLN": 3200,
+   "employees on payroll": 21,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 63.7,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-09"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M00498"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-30",
+   "days left": 304,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0066-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0066-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#42720",
+    "opened": "2026-08-10",
+    "closed": "2026-08-12",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#42721",
+    "opened": "2026-08-22",
+    "closed": "2026-08-28",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": [
+     {
+      "date": "2026-08-25",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #42721: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#42722",
+    "opened": "2026-09-04",
+    "closed": "2026-09-05",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   },
+   {
+    "id": "#42723",
+    "opened": "2026-10-10",
+    "closed": "2026-10-11",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 20 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#42724",
+    "opened": "2026-10-12",
+    "closed": "2026-10-17",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": [
+     {
+      "date": "2026-10-15",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#42725",
+    "opened": "2026-11-04",
+    "closed": "2026-11-08",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Plik PIT-11 dla 20 osób nie otwiera się. Pobrany zbiorczy plik z formularzami nie otwiera się w czytniku. Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "reminders": [
+     {
+      "date": "2026-11-07",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik. Prosimy o pilną odpowiedź w sprawie #42725."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00500",
+    "date": "2026-09-15",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M00498",
+    "date": "2026-11-25",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices",
+     "slow support"
+    ],
+    "text": "Wpłaciliśmy 2 300 zł tytułem abonamentu i prosimy o potwierdzenie księgowania. Kolejka zgłoszeń w naszym wewnętrznym helpdesku jest długa; czy system może wysyłać wnioski kadrowe bezpośrednio do działu?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Wenitis Zakłady is At-risk (health 63.7, a 12% chance of notice in the next 90 days), mainly because of slow support replies and a rejected ZUS declaration for 2026-09.",
+  "situation": [
+   {
+    "text": "Health score is 63.7 (At-risk), with a 12% chance of notice in the next 90 days. The biggest loss is ZUS and imports (14.7 points), then topics in messages (9.6), slow tickets (6.0) and being served through an accounting office (6.0).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client chased support twice in the last 60 days. On #42724 (user access, opened 2026-10-12, closed 2026-10-17) they wrote on 2026-10-15 and asked to pass the case to a decision-maker. On #42725 (PIT-11 file for 20 people, opened 2026-11-04, closed 2026-11-08) they wrote on 2026-11-07 and said the lack of a reply blocked their October settlement work. Earlier, on #42721 (opened 2026-08-22, closed 2026-08-28), they wrote on 2026-08-25 that they were still waiting for a first reaction.",
+    "sources": [
+     "#42724",
+     "#42725",
+     "#42721",
+     "score"
+    ]
+   },
+   {
+    "text": "The ZUS declaration for payroll 2026-09 was rejected. Ticket #42723 (opened 2026-10-10, closed 2026-10-11) reported a ZUS sending error for 20 people, with an unclear message that did not name the field. The 2026-10 declaration was accepted. All payroll runs were on time with 0 corrections after the run. The data does not show whether the rejection and the ticket are linked, or why it was rejected.",
+    "sources": [
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#42723"
+    ]
+   },
+   {
+    "text": "On 2026-11-25 the HR and payroll lead wrote that they paid 2 300 zł for the subscription and asked for confirmation that it was booked. They also said their internal helpdesk queue is long and asked whether the system can send HR requests straight to the department. There are no late invoices in the data, and the data does not show whether the payment was confirmed.",
+    "sources": [
+     "M00498"
+    ]
+   },
+   {
+    "text": "All five tickets since August are closed, and none was escalated. The same HR and payroll lead gave an NPS answer of 10 on 2026-09-15, before the two October–November reminders. The plan is Start with 1 licensed user and an ARR of 3200 PLN. The account is served through an accounting office, and the renewal is on 2027-09-30.",
+    "sources": [
+     "#42721",
+     "#42722",
+     "#42723",
+     "#42724",
+     "#42725",
+     "M00500",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#42724",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and no one has contacted us so far.",
+    "why_it_matters": "The client says there was no reply on the data-visibility issue, and in the same message asked to pass it to a decision-maker. Check who owned this ticket and when it first got an answer."
+   },
+   {
+    "source": "#42725",
+    "quote": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik.",
+    "meaning": "The lack of an answer blocks our work on the October settlement.",
+    "why_it_matters": "The delay had a direct effect on the client's payroll-related work. The PIT-11 file was also needed for their accounting office."
+   },
+   {
+    "source": "M00498",
+    "quote": "Wpłaciliśmy 2 300 zł tytułem abonamentu i prosimy o potwierdzenie księgowania.",
+    "meaning": "We paid 2 300 zł for the subscription and ask for confirmation that it was booked.",
+    "why_it_matters": "This is an open request from 2026-11-25. Find out before the call whether billing has answered it."
+   }
+  ],
+  "questions_for_the_call": [
+   "On #42724 and #42725, how long did you wait for a first reply, and who did you write to or call in the meantime?",
+   "What do you need from us before the next payroll run so that ZUS documents, PIT forms and access settings are not held up?",
+   "You asked whether the system can send HR requests straight to the department. Which requests would that cover, and who would handle them?"
+  ],
+  "playbook_note": "Support recovery fits because the client chased support twice in the last 60 days (#42724, #42725) and once earlier (#42721), and one message names slow support. All tickets are now closed, so the first step is to get the support lead's status and an owner for each recent case. Then give the client one direct contact, and check after the next payroll run that nothing is open.",
+  "avoid": [
+   "Do not promise response times or fixes before the support lead has confirmed the status and an owner for each recent ticket.",
+   "Do not start with the renewal or the 9% price list change. The call is about support and the open payment confirmation."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12134,
+  "output_tokens": 2516,
+  "cost_usd": 0.0668709,
+  "latency_s": 17.38090879196534,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

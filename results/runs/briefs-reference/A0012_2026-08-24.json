@@ -1,0 +1,350 @@
+{
+ "key": "A0012_2026-08-24",
+ "facts": {
+  "date of the call": "2026-08-24",
+  "account": {
+   "id": "A0012",
+   "name": "Veluran Produkcja S.A.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "city": "Szczecin",
+   "plan": "Enterprise",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2023-05-30",
+   "ARR, PLN": 70300,
+   "employees on payroll": 1119,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 escalated in the last 60 days; 4 reminders from the client in the last 60 days.",
+     "sources": [
+      "#40651"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-30",
+   "days left": 279,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0012-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0012-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#40644",
+    "opened": "2026-04-26",
+    "closed": "2026-04-28",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#40645",
+    "opened": "2026-05-01",
+    "closed": "2026-05-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku kwietnia. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#40646",
+    "opened": "2026-05-03",
+    "closed": "2026-05-04",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za kwiecień. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   },
+   {
+    "id": "#40647",
+    "opened": "2026-05-21",
+    "closed": "2026-05-23",
+    "category": "integration",
+    "escalated": false,
+    "text": "Interfejs API zwraca błąd 500. Nasza aplikacja pobierająca listy płac przez interfejs od rana dostaje błąd serwera. Zapytania wyglądają poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#40648",
+    "opened": "2026-05-27",
+    "closed": "2026-06-02",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#40649",
+    "opened": "2026-06-07",
+    "closed": "2026-06-08",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zmiana adresu e-mail do logowania. Użytkownik zmienił skrzynkę służbową i nie ma dostępu do starej. Jak zmienić login, żeby zachować historię działań?",
+    "reminders": []
+   },
+   {
+    "id": "#40650",
+    "opened": "2026-06-18",
+    "closed": "2026-06-20",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 8% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#40651",
+    "opened": "2026-07-02",
+    "closed": "2026-07-16",
+    "category": "PIT forms",
+    "escalated": true,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   },
+   {
+    "id": "#40652",
+    "opened": "2026-07-03",
+    "closed": "2026-07-07",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": [
+     {
+      "date": "2026-07-06",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #40652: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#40657",
+    "opened": "2026-07-29",
+    "closed": "2026-08-02",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": [
+     {
+      "date": "2026-08-01",
+      "text": "Czy możemy prosić o status zgłoszenia #40657? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 3. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#40658",
+    "opened": "2026-08-01",
+    "closed": "2026-08-06",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "ZUS zwrócił dokumenty z uwagami. W PUE ZUS widzimy komunikat o niezgodności składek w deklaracji za lipiec. Różnica to 73 700 zł, nie wiemy, skąd się wzięła. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": [
+     {
+      "date": "2026-08-04",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #40658: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#40659",
+    "opened": "2026-08-02",
+    "closed": "2026-08-09",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": [
+     {
+      "date": "2026-08-05",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00089",
+    "date": "2026-05-23",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "growth"
+    ],
+    "text": "Główna księgowa zainteresowała się dodatkowymi funkcjami i poprosiła o prezentację oferty."
+   },
+   {
+    "id": "M00090",
+    "date": "2026-08-09",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-07-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Veluran Produkcja is At-risk (health 72.8) because support was slow: one escalated ticket and 4 client reminders in the last 60 days, while payroll runs themselves stayed on time.",
+  "situation": [
+   {
+    "text": "Health score is 72.8, status At-risk, with a 6% chance of notice in the next 90 days. The biggest loss of points (24.0) is from slow tickets: 1 escalated and 4 reminders from the client in the last 60 days.",
+    "sources": [
+     "score",
+     "#40651"
+    ]
+   },
+   {
+    "text": "Escalated ticket #40651 (PIT-11 not visible to employees in the portal) was open from 2026-07-02 to 2026-07-16.",
+    "sources": [
+     "#40651"
+    ]
+   },
+   {
+    "text": "The client chased support on 4 tickets: #40652 (2026-07-06, leave limit), #40657 (2026-08-01, hourly-rate import, payroll due by the 3rd), #40658 (2026-08-04, ZUS mismatch) and #40659 (2026-08-05, PPK). Two of these reminders say there was no first reaction from support. In #40659 the client asked to pass the case to a decision-maker.",
+    "sources": [
+     "#40652",
+     "#40657",
+     "#40658",
+     "#40659"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: the runs for 2026-04 to 2026-07 were on time, with no corrections after the run and ZUS declarations accepted. Ticket #40658 reported a 73 700 zł contribution mismatch for July; the data does not show why it appeared. All tickets in the data are closed, and there are no late invoices.",
+    "sources": [
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06",
+     "payroll:2026-07",
+     "#40658"
+    ]
+   },
+   {
+    "text": "There is goodwill to build on. On 2026-08-09 a contact said they had told two acquaintances in the industry about us. On 2026-05-23 the chief accountant asked for a presentation of additional features. Renewal is 2027-05-30, with a 9% price list change.",
+    "sources": [
+     "M00090",
+     "M00089",
+     "A0012-C2",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#40659",
+    "quote": "Prosimy o przekazanie sprawy osobie decyzyjnej.",
+    "meaning": "We ask that the case be passed to a person who can decide.",
+    "why_it_matters": "The client asked for escalation on 2026-08-05 after no one replied. Ask whether anyone has contacted them since."
+   },
+   {
+    "source": "#40657",
+    "quote": "Pytaliśmy już dwa razy, a lista płac musi być gotowa do 3. dnia miesiąca.",
+    "meaning": "We have already asked twice, and the payroll must be ready by the 3rd day of the month.",
+    "why_it_matters": "The delay hit a payroll deadline. This is the concrete cost of slow answers for them."
+   },
+   {
+    "source": "#40651",
+    "quote": "Chcemy je udostępnić jak najszybciej.",
+    "meaning": "We want to make them available as soon as possible.",
+    "why_it_matters": "This was the escalated PIT-11 ticket. It was open from 2026-07-02 to 2026-07-16, so check that employees now see the forms."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the tickets from July and August (#40652, #40657, #40658, #40659) still have an open question on your side, even though they show as closed?",
+   "Who contacted you after the reminders and the request to pass the case to a decision-maker, and what did you get as an answer?",
+   "What is coming in the next payroll run that you need support to be ready for, and by which date?"
+  ],
+  "playbook_note": "Support recovery fits because the problem is in support, not in payroll. There is an escalated ticket, 4 reminders from the client, and the client asked for a decision-maker. Payroll runs and ZUS were fine.",
+  "avoid": [
+   "Do not start with the feature presentation, the price list change of 9% or the renewal. First get the status and an owner for each ticket from the support lead, then tell the client.",
+   "Do not promise dates or a single contact before the support lead confirms them. Do not state a cause for the 73 700 zł ZUS mismatch, because the data does not show one."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12991,
+  "output_tokens": 2525,
+  "cost_usd": 0.0703889,
+  "latency_s": 18.28599004104035,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

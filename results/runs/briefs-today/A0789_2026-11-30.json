@@ -1,0 +1,302 @@
+{
+ "key": "A0789_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0789",
+   "name": "Galendor Handel S.A.",
+   "size": "mid",
+   "sector": "Retail",
+   "city": "Zielona Góra",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2023-10-26",
+   "ARR, PLN": 7300,
+   "employees on payroll": 76,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 71.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "4 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.3.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 4.2,
+     "fact": "15 logins a week in the last 4 weeks (the 12 weeks before: 22); 2.2 of 3 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-10-26",
+   "days left": 330,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0789-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0789-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#70088",
+    "opened": "2026-08-07",
+    "closed": "2026-08-08",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#70087",
+    "opened": "2026-08-07",
+    "closed": "2026-08-08",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 8. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#70089",
+    "opened": "2026-08-10",
+    "closed": "2026-08-17",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#70090",
+    "opened": "2026-08-15",
+    "closed": "2026-08-16",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 12% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#70091",
+    "opened": "2026-09-24",
+    "closed": "2026-09-26",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za wrzesień, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#70092",
+    "opened": "2026-10-12",
+    "closed": "2026-10-18",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": [
+     {
+      "date": "2026-10-15",
+      "text": "Prosimy o odpowiedź na zgłoszenie #70092 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#70093",
+    "opened": "2026-10-27",
+    "closed": "2026-10-29",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku października. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#70094",
+    "opened": "2026-10-29",
+    "closed": "2026-10-31",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   },
+   {
+    "id": "#70095",
+    "opened": "2026-11-01",
+    "closed": "2026-11-03",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   },
+   {
+    "id": "#70096",
+    "opened": "2026-11-28",
+    "closed": null,
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 8. dnia miesiąca.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05779",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/016786",
+    "due": "2026-09-15",
+    "paid": "2026-09-22",
+    "amount, PLN": 666.0
+   },
+   {
+    "id": "FV/016788",
+    "due": "2026-11-15",
+    "paid": "2026-11-23",
+    "amount, PLN": 638.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Galendor Handel S.A. is At-risk (health 71.8, a 6% chance of notice in the next 90 days), mainly because of tickets on payroll days, and the bank transfer export problem is open again.",
+  "situation": [
+   {
+    "text": "Open ticket #70096 (opened 2026-11-28): the bank transfer export creates an empty file even though the payroll list is approved. The client asks for help before the payout on the 8th of the month. The data does not show why it happens.",
+    "sources": [
+     "#70096"
+    ]
+   },
+   {
+    "text": "The same problem was reported before in ticket #70087 (opened 2026-08-07, closed 2026-08-08) with identical wording. The data does not show whether the August fix held or why it came back.",
+    "sources": [
+     "#70087",
+     "#70096"
+    ]
+   },
+   {
+    "text": "The score loses 24.0 points for tickets on payroll days: 4 tickets on payroll days (25th to 5th) in the last 60 days, while normal for this client is 0.3.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll runs themselves look clean: August, September and October ran on time, with 0 corrections after the run and accepted ZUS declarations. The trouble is in tickets, not in the runs.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Logins fell to 15 a week over the last 4 weeks (22 in the 12 weeks before), with 2.2 of 3 licensed users active per week. Invoice FV/016788 was due 2026-11-15 and paid 2026-11-23; FV/016786 was also paid late (due 2026-09-15, paid 2026-09-22). The HR and payroll lead gave an NPS of 10 on 2026-09-14.",
+    "sources": [
+     "score",
+     "FV/016788",
+     "FV/016786",
+     "M05779"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#70096",
+    "quote": "Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona.",
+    "meaning": "When exporting bank transfers, the program creates an empty file even though the payroll list is approved.",
+    "why_it_matters": "This is the open problem that blocks the payout. Confirm its status first."
+   },
+   {
+    "source": "#70096",
+    "quote": "Prosimy o pomoc przed wypłatą 8. dnia miesiąca.",
+    "meaning": "We ask for help before the payout on the 8th day of the month.",
+    "why_it_matters": "It sets the deadline for the fix and for the checked test run from the playbook."
+   },
+   {
+    "source": "#70090",
+    "quote": "Od początku miesiąca podnieśliśmy stawki o 12% dla grupy pracowników, ale w liście płac zostały stare kwoty.",
+    "meaning": "Since the start of the month we raised rates by 12% for a group of employees, but the payroll list kept the old amounts.",
+    "why_it_matters": "An August example of a payroll calculation issue. Use it to ask which changes the client plans before the next run."
+   }
+  ],
+  "questions_for_the_call": [
+   "What exactly happens when you export the transfer list now, and who on your side has tried it since 2026-11-28?",
+   "The same export problem was reported in August. What was done then, and what changed before this time?",
+   "Which payroll changes (rates, new departments, new people) do you plan before the payout on the 8th, and who should we call on payroll days?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets pile up on payroll days (4 in the last 60 days against a normal 0.3) and the bank transfer ticket is open before the next pay date. The runs were clean, so the focus is on the open ticket, a named contact for payroll days and a checked test run.",
+  "avoid": [
+   "Do not present the account as healthy because of the NPS of 10 or the clean payroll runs. The open transfer ticket is the main topic.",
+   "Do not give a cause or a fix date for the empty export file. The data does not show either."
+  ]
+ },
+ "usage": {
+  "input_tokens": 27188,
+  "output_tokens": 3721,
+  "cost_usd": 0.0908665,
+  "latency_s": 22.99545833299635,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "key": "A1008_2026-04-27",
+ "facts": {
+  "date of the call": "2026-04-27",
+  "account": {
+   "id": "A1008",
+   "name": "Talilten Gastro S.A.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Nowy Sącz",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [],
+   "client since": "2021-08-20",
+   "ARR, PLN": 2600,
+   "employees on payroll": 14,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "New contact person",
+     "points lost": 18.0,
+     "fact": "A new HR/payroll lead since 2026-04-01 (26 days ago); no hand-over or training on record.",
+     "sources": [
+      "A1008-C3"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 11.5,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 12); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 7.2,
+     "fact": "Topics in the last 90 days of messages: new contact person (1).",
+     "sources": [
+      "M07375"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -12.0,
+     "fact": "Growth: employees +40% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-20",
+   "days left": 115,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1008-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-04-01",
+    "until": null
+   },
+   {
+    "id": "A1008-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1008-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-04-01"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#77865",
+    "opened": "2026-01-05",
+    "closed": "2026-01-10",
+    "category": "integration",
+    "escalated": false,
+    "text": "Dane pracowników nie aktualizują się w ERP. Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP. Różnice dotyczą kilku osób od grudnia.",
+    "reminders": [
+     {
+      "date": "2026-01-08",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   },
+   {
+    "id": "#77866",
+    "opened": "2026-02-21",
+    "closed": "2026-02-26",
+    "category": "integration",
+    "escalated": false,
+    "text": "Błędne konta księgowe w eksporcie. Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4. Prosimy o pomoc z mapowaniem.",
+    "reminders": [
+     {
+      "date": "2026-02-24",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07375",
+    "date": "2026-04-09",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Przejmuję po koleżance wszystkie sprawy płacowe i potrzebuję historii dotychczasowych ustaleń z Państwem."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/021441",
+    "due": "2026-02-15",
+    "paid": "2026-02-19",
+    "amount, PLN": 189.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Talilten Gastro is At-risk (health 70.2), mainly because a new HR and payroll lead took over on 2026-04-01 with no hand-over or training on record.",
+  "situation": [
+   {
+    "text": "A new HR and payroll lead (since 2026-04-01) replaced the previous lead. The data shows no hand-over or training. This reason cost the most score points (18.0). The owner contact is unchanged.",
+    "sources": [
+     "A1008-C3",
+     "A1008-C1",
+     "A1008-C2",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-04-09 the new lead emailed that she is taking over all payroll matters and needs the history of earlier agreements with us. The data does not show whether anyone replied.",
+    "sources": [
+     "M07375",
+     "A1008-C3"
+    ]
+   },
+   {
+    "text": "Usage is down: 6 logins a week in the last 4 weeks, against 12 in the 12 weeks before. 1.2 of 2 licensed users are active per week. The data does not show why. No meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well. The runs for 2026-01, 2026-02 and 2026-03 were on time, with 0 corrections and ZUS declarations accepted. 2025-12 was on time with 1 correction after the run.",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "The client is growing: employees are up 40% in 13 weeks, with 14 on payroll. Two integration tickets were closed earlier (#77865 on 2026-01-10, #77866 on 2026-02-26). Both had a reminder from the client. Renewal is 2026-08-20 (115 days left) with a 9% price list change. The score shows a 7% chance of notice in the next 90 days.",
+    "sources": [
+     "score",
+     "#77865",
+     "#77866",
+     "A1008"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07375",
+    "quote": "Przejmuję po koleżance wszystkie sprawy płacowe i potrzebuję historii dotychczasowych ustaleń z Państwem.",
+    "meaning": "I am taking over all payroll matters from my colleague and I need the history of earlier agreements with you.",
+    "why_it_matters": "The new lead asked for the agreement history herself. Come ready to share it, and check whether anyone has answered her."
+   },
+   {
+    "source": "#77865",
+    "quote": "Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP.",
+    "meaning": "Changes in HR records do not pass to our ERP system.",
+    "why_it_matters": "This is an earlier integration problem (ticket closed 2026-01-10). Ask whether it is still working, as the new lead may not know about it."
+   },
+   {
+    "source": "#77866",
+    "quote": "Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4.",
+    "meaning": "The accounting export assigns payroll costs to the wrong account in class 4.",
+    "why_it_matters": "This is a second integration problem (ticket closed 2026-02-26). The new lead needs to know how it was resolved."
+   }
+  ],
+  "questions_for_the_call": [
+   "What did you receive from your predecessor about payroll setup and past agreements, and what is still missing?",
+   "Which parts of payroll do you handle yourself now, and who else on your side uses the system?",
+   "With the headcount growing, what changes do you plan in payroll or the ERP and accounting integrations in the coming months?"
+  ],
+  "playbook_note": "New contact onboarding fits because a new HR and payroll lead started on 2026-04-01, which is inside the 120-day window. The lead has asked for the history of past agreements, and there is no hand-over or training on record.",
+  "avoid": [
+   "Do not lead with the renewal or the 9% price list change. The new lead has not had an onboarding walkthrough yet.",
+   "Do not assume why logins dropped or whether the earlier integration problems are fixed. The data does not show it, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11444,
+  "output_tokens": 2082,
+  "cost_usd": 0.0597709,
+  "latency_s": 14.452691457991023,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

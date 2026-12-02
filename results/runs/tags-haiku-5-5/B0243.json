@@ -1,0 +1,192 @@
+{
+ "batch": "B0243",
+ "ids": [
+  "M06646",
+  "M06643",
+  "M06653",
+  "M06647",
+  "M06654",
+  "M06648",
+  "M06655",
+  "M06649",
+  "M06656",
+  "M06657",
+  "M06658",
+  "M06659",
+  "M06650",
+  "M06660",
+  "M06662",
+  "M06651",
+  "M06652",
+  "M06661",
+  "M06663",
+  "M06664",
+  "M06665",
+  "M06667",
+  "M06668",
+  "M06669",
+  "M06670"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M06646",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06643",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06653",
+    "topics": []
+   },
+   {
+    "id": "M06647",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06654",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06648",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06655",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06649",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06656",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M06657",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06658",
+    "topics": []
+   },
+   {
+    "id": "M06659",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06650",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06660",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06662",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M06651",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M06652",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06661",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06663",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M06664",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M06665",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M06667",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M06668",
+    "topics": [
+     "payroll_error",
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M06669",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M06670",
+    "topics": [
+     "zus_rejected"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11065,
+  "output_tokens": 1657,
+  "cost_usd": 0.00268182,
+  "latency_s": 7.742083958000876,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

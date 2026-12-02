@@ -1,0 +1,211 @@
+{
+ "key": "A1243_2025-12-08",
+ "facts": {
+  "as_of": "2025-12-08",
+  "account": {
+   "id": "A1243",
+   "name": "Wilevik Spedycja sp. z o.o.",
+   "segment": "small",
+   "sector": "logistics",
+   "city": "Płock",
+   "plan": "Start",
+   "licensed_users": 1,
+   "modules_paid": [
+    "ppk",
+    "leave",
+    "e_files",
+    "portal"
+   ],
+   "customer_since": "2025-04-12",
+   "arr_pln": 6300,
+   "employees_on_payroll": 47,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 68.8,
+   "band": "At-risk",
+   "horizon_days": 90,
+   "chance_of_notice_90d_pct": 8,
+   "reasons": [
+    {
+     "label": "Modules in use",
+     "points_lost": 21.0,
+     "fact": "0 of 4 paid modules used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points_lost": 10.2,
+     "fact": "3 of 8 onboarding steps finished.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-04-12",
+   "days_left": 125,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "adoption_plan",
+   "title": "Adoption plan",
+   "when": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "id": "A1243-C1",
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1243-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#86971",
+    "opened": "2025-08-21",
+    "closed": "2025-08-26",
+    "category": "import",
+    "escalated": false,
+    "text": "Błąd przy imporcie nowych pracowników. Wgrywamy arkusz z 50 osobami po przejęciu załogi i system zatrzymuje się na pierwszych rekordach. Która kolumna jest niepoprawna?",
+    "reminders": [
+     {
+      "date": "2025-08-24",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   }
+  ],
+  "messages": [],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-08",
+    "period": "2025-08",
+    "run_date": "2025-08-30",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run_date": "2025-09-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run_date": "2025-10-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run_date": "2025-11-27",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/026406",
+    "due": "2025-10-15",
+    "paid": "2025-10-25",
+    "amount_pln": 540.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Wilevik Spedycja is At-risk (health 68.8) because it pays for 4 modules and uses none of them, and only 3 of 8 onboarding steps are finished.",
+  "situation": [
+   {
+    "text": "Health score is 68.8, band At-risk. The score shows an 8% chance of notice in 90 days. The biggest loss is modules in use: 0 of 4 paid modules (ppk, leave, e_files, portal) used in the last 4 weeks.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Onboarding is incomplete: 3 of 8 steps finished. The account has been a customer since 2025-04-12, on the Start plan with 1 licensed user and 47 employees on payroll. The data does not show which steps are open or why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself works. The runs for 2025-08, 2025-09, 2025-10 and 2025-11 were all on time, with 0 corrections and ZUS accepted.",
+    "sources": [
+     "payroll:2025-08",
+     "payroll:2025-09",
+     "payroll:2025-10",
+     "payroll:2025-11"
+    ]
+   },
+   {
+    "text": "One ticket in the data: #86971 (import), opened 2025-08-21 and closed 2025-08-26, not escalated. The client asked which column was wrong when importing new employees after a crew takeover. A reminder on 2025-08-24 says they were waiting for an answer. The data does not show how the import issue was solved.",
+    "sources": [
+     "#86971"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-04-12 (125 days left) with a price change of 9%. ARR is 6300 PLN. Invoice FV/026406 (540.0 PLN) was due 2025-10-15 and paid 2025-10-25. Contacts on the account are an hr_lead (A1243-C1) and an owner (A1243-C2).",
+    "sources": [
+     "score",
+     "FV/026406",
+     "A1243-C1",
+     "A1243-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#86971",
+    "quote": "Wgrywamy arkusz z 50 osobami po przejęciu załogi i system zatrzymuje się na pierwszych rekordach.",
+    "meaning": "We are uploading a sheet with 50 people after taking over a crew, and the system stops at the first records.",
+    "why_it_matters": "It shows the client needed to load new employees in bulk. The data does not show whether this is linked to the 3 of 8 onboarding steps finished, so ask."
+   },
+   {
+    "source": "#86971",
+    "quote": "Czekamy na odpowiedź od kilku dni.",
+    "meaning": "We have been waiting for an answer for several days.",
+    "why_it_matters": "This is the only client wording about support. It is a reminder on the import ticket, dated 2025-08-24, which was closed on 2025-08-26."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which onboarding steps are still open on your side, and what is blocking each one?",
+   "How do you handle PPK, leave and employee files today, and what would need to happen for you to use them in the product?",
+   "Is the employee import from the crew takeover finished, and who on your team will work on the next setup steps?"
+  ],
+  "playbook_note": "Adoption plan fits because 0 of 4 paid modules were used in the last 4 weeks and only 3 of 8 onboarding steps are finished. Payroll runs are on time, so the gap is in setup and module use, not in the core payroll.",
+  "avoid": [
+   "Do not open with the 9% price change or the renewal date before the open onboarding steps and unused modules are discussed. The data has no client statement about price.",
+   "Do not assume why the modules are unused or link it to the closed import ticket. The data does not show the reason."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10631,
+  "output_tokens": 2013,
+  "cost_usd": 0.0563515,
+  "latency_s": 16.365252708957996,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

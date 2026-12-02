@@ -1,0 +1,189 @@
+{
+ "batch": "B0164",
+ "ids": [
+  "M04484",
+  "M04480",
+  "M04481",
+  "M04486",
+  "M04485",
+  "M04482",
+  "M04494",
+  "M04487",
+  "M04488",
+  "M04489",
+  "M04490",
+  "M04491",
+  "M04492",
+  "M04493",
+  "M04495",
+  "M04498",
+  "M04499",
+  "M04496",
+  "M04497",
+  "M04500",
+  "M04501",
+  "M04502",
+  "M04503",
+  "M04504",
+  "M04505"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04484",
+    "topics": []
+   },
+   {
+    "id": "M04480",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04481",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04486",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04485",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04482",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04494",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04487",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04488",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04489",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04490",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04491",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04492",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04493",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04495",
+    "topics": []
+   },
+   {
+    "id": "M04498",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M04499",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04496",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04497",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04500",
+    "topics": []
+   },
+   {
+    "id": "M04501",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04502",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04503",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M04504",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M04505",
+    "topics": [
+     "cancellation"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11041,
+  "output_tokens": 2041,
+  "cost_usd": 0.00286902,
+  "latency_s": 9.90339541702997,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "batch": "B0177",
+ "ids": [
+  "M04839",
+  "M04840",
+  "M04841",
+  "M04837",
+  "M04842",
+  "M04846",
+  "M04847",
+  "M04850",
+  "M04848",
+  "M04851",
+  "M04853",
+  "M04849",
+  "M04858",
+  "M04854",
+  "M04855",
+  "M04856",
+  "M04857",
+  "M04861",
+  "M04862",
+  "M04863",
+  "M04864",
+  "M04865",
+  "M04866",
+  "M04867",
+  "M04868"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04839",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04840",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04841",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04837",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04842",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M04846",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04847",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04850",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04848",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04851",
+    "topics": []
+   },
+   {
+    "id": "M04853",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04849",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04858",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04854",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04855",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04856",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04857",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04861",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04862",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04863",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M04864",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04865",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04866",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04867",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04868",
+    "topics": [
+     "expansion"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11215,
+  "output_tokens": 1513,
+  "cost_usd": 0.0026398199999999998,
+  "latency_s": 7.996125250007026,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

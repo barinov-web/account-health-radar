@@ -1,0 +1,356 @@
+{
+ "key": "A0845_2025-12-01",
+ "facts": {
+  "as_of": "2025-12-01",
+  "account": {
+   "id": "A0845",
+   "name": "Voratis Partners sp.j.",
+   "segment": "small",
+   "sector": "professional",
+   "city": "Białystok",
+   "plan": "Start",
+   "licensed_users": 2,
+   "modules_paid": [],
+   "customer_since": "2021-03-05",
+   "arr_pln": 2400,
+   "employees_on_payroll": 11,
+   "channel": "bureau"
+  },
+  "score": {
+   "id": "score",
+   "health": 0.0,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 97,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points_lost": 30.0,
+     "fact": "2 of the last 3 payroll runs had problems (2025-09: 4 corrections, run after the pay date; 2025-10: 8 corrections).",
+     "sources": [
+      "payroll:2025-09",
+      "payroll:2025-10"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points_lost": 24.0,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points_lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: payroll errors (2), slow support (1), ZUS filing problems (1).",
+     "sources": [
+      "M06185",
+      "M06187",
+      "M06187",
+      "M06186"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points_lost": 14.7,
+     "fact": "1 ZUS declarations rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2025-09"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points_lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points_lost": 7.4,
+     "fact": "Renewal on 2026-03-05, in 94 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-03-05",
+   "days_left": 94,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "payroll_stabilisation",
+   "title": "Payroll stabilisation",
+   "when": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#71990",
+    "opened": "2025-09-18",
+    "closed": "2025-09-20",
+    "category": "leave",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": []
+   },
+   {
+    "id": "#71991",
+    "opened": "2025-09-27",
+    "closed": "2025-10-01",
+    "category": "access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem września.",
+    "reminders": [
+     {
+      "date": "2025-09-30",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #71991 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#71992",
+    "opened": "2025-10-01",
+    "closed": "2025-10-02",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#71993",
+    "opened": "2025-10-02",
+    "closed": "2025-10-04",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   },
+   {
+    "id": "#71994",
+    "opened": "2025-10-14",
+    "closed": "2025-10-16",
+    "category": "zus",
+    "escalated": false,
+    "text": "Zgłoszenie ZUS ZUA nie zostało przyjęte. Zgłoszenie nowego pracownika do ubezpieczeń wróciło ze statusem błędu. Prosimy o wskazanie, które dane trzeba poprawić.",
+    "reminders": []
+   },
+   {
+    "id": "#71995",
+    "opened": "2025-10-25",
+    "closed": "2025-10-27",
+    "category": "integration",
+    "escalated": false,
+    "text": "Błędne konta księgowe w eksporcie. Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4. Prosimy o pomoc z mapowaniem.",
+    "reminders": []
+   },
+   {
+    "id": "#71996",
+    "opened": "2025-10-30",
+    "closed": "2025-11-02",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Nadgodziny bez dodatku w wypłacie. Dodatek za nadgodziny w dni robocze nie został doliczony części pracowników produkcji. Potrzebujemy korekty przed wysłaniem przelewów.",
+    "reminders": []
+   },
+   {
+    "id": "#71997",
+    "opened": "2025-10-31",
+    "closed": "2025-11-01",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Niższe wynagrodzenie netto w liście płac. W liście płac za październik netto kilku osób jest niższe niż miesiąc wcześniej, mimo że umowy się nie zmieniły. Prosimy o sprawdzenie naliczeń.",
+    "reminders": []
+   },
+   {
+    "id": "#71998",
+    "opened": "2025-11-01",
+    "closed": "2025-11-03",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06185",
+    "date": "2025-09-07",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Nadgodziny za sierpień nie zostały naliczone prawidłowo."
+   },
+   {
+    "id": "M06190",
+    "date": "2025-09-08",
+    "kind": "nps",
+    "from": "hr_lead",
+    "topics": [],
+    "text": "",
+    "nps_score": 6
+   },
+   {
+    "id": "M06186",
+    "date": "2025-10-14",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "ZUS filing problems"
+    ],
+    "text": "Wysyłka dokumentów rozliczeniowych do ZUS się nie powiodła."
+   },
+   {
+    "id": "M06187",
+    "date": "2025-10-22",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "payroll errors",
+     "slow support"
+    ],
+    "text": "Dodatek stażowy nie został doliczony do wynagrodzenia zgodnie z umową. Nasza sprawa leży u Was od dawna i nikt jej nie ruszył."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-08",
+    "period": "2025-08",
+    "run_date": "2025-08-30",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run_date": "2025-09-29",
+    "status": "late",
+    "corrections": 4,
+    "zus": "rejected"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run_date": "2025-10-29",
+    "status": "on_time",
+    "corrections": 8,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/017964",
+    "due": "2025-10-15",
+    "paid": "2025-10-21",
+    "amount_pln": 198.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "At-risk account (health 0.0, 97% chance of notice in 90 days): the last two payroll runs needed corrections, and the same payroll tickets keep coming back before renewal on 2026-03-05.",
+  "situation": [
+   {
+    "text": "Payroll quality fell. 2025-08 had 0 corrections. 2025-09 ran late (2025-09-29) with 4 corrections and a rejected ZUS filing. 2025-10 ran on time (2025-10-29) but had 8 corrections.",
+    "sources": [
+     "payroll:2025-08",
+     "payroll:2025-09",
+     "payroll:2025-10"
+    ]
+   },
+   {
+    "text": "Payroll-calculation tickets repeat. The half-time minimum pay problem (4806 zł) appears in #71992, #71993 and #71998. Overtime allowance missing: #71996. Lower net pay in the October payroll list: #71997. The score counts 5 tickets on payroll days in the last 60 days; normal for this client is 0.7.",
+    "sources": [
+     "#71992",
+     "#71993",
+     "#71998",
+     "#71996",
+     "#71997",
+     "score"
+    ]
+   },
+   {
+    "text": "The HR lead wrote about errors in three emails: August overtime (2025-09-07), a failed ZUS submission (2025-10-14) and a seniority allowance not added (2025-10-22). The last email also says an old case has not been touched. The data does not show which case that is. ZUS ZUA ticket #71994 was opened the same day as the ZUS email.",
+    "sources": [
+     "M06185",
+     "M06186",
+     "M06187",
+     "#71994"
+    ]
+   },
+   {
+    "text": "Support response is a documented issue. In #71991 (SMS login code, opened 2025-09-27, closed 2025-10-01) the client sent a reminder on 2025-09-30 saying they had received no message since the ticket was opened. None of the tickets are escalated. The NPS answer on 2025-09-08 was 6.",
+    "sources": [
+     "#71991",
+     "M06187",
+     "M06190"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-03-05, in 94 days, with a 9% price list change. The client is on the Start plan (ARR 2400 PLN, 11 employees on payroll) and is served through an accounting office. Invoice FV/017964 (due 2025-10-15) was paid on 2025-10-21.",
+    "sources": [
+     "score",
+     "FV/017964"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06187",
+    "quote": "Nasza sprawa leży u Was od dawna i nikt jej nie ruszył.",
+    "meaning": "Our case has been with you for a long time and nobody has touched it.",
+    "why_it_matters": "The client says a case is stuck. The data does not show which case, so the CSM should find out before the call or ask directly."
+   },
+   {
+    "source": "#71991",
+    "quote": "Cały dział płac jest zablokowany przed zamknięciem września.",
+    "meaning": "The whole payroll department is blocked before closing September.",
+    "why_it_matters": "Shows the client's payroll team could not log in just before a payroll close, and the 2025-09 run was late."
+   },
+   {
+    "source": "M06186",
+    "quote": "Wysyłka dokumentów rozliczeniowych do ZUS się nie powiodła.",
+    "meaning": "Sending the settlement documents to ZUS failed.",
+    "why_it_matters": "Matches the ZUS rejection in 2025-09 and ZUA ticket #71994, so ZUS filing is a second open theme beside payroll calculation."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the open payroll or ZUS cases is still unresolved for you today, and which one did you mean by the case nobody has touched?",
+   "What went wrong in the September and October payroll runs from your side, and what has already been fixed?",
+   "Who should we call on payroll days (25th to 5th), and what would you need from us before the next pay date?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because 2025-09 and 2025-10 both needed corrections (4 and 8), the 2025-09 ZUS filing was rejected, and 5 tickets landed on payroll days in the last 60 days. Review the last two runs and the tickets with a payroll specialist first, then offer a checked test run before the next payroll.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal. Cover the payroll and ZUS problems first.",
+   "Do not name a cause for the errors or promise a fix before the payroll specialist has reviewed the runs. The data does not show why they happened."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12744,
+  "output_tokens": 2607,
+  "cost_usd": 0.0708839,
+  "latency_s": 18.239000624977052,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

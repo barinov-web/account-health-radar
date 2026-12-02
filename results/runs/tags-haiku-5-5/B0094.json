@@ -1,0 +1,189 @@
+{
+ "batch": "B0094",
+ "ids": [
+  "M02566",
+  "M02562",
+  "M02567",
+  "M02571",
+  "M02570",
+  "M02572",
+  "M02573",
+  "M02574",
+  "M02577",
+  "M02575",
+  "M02576",
+  "M02578",
+  "M02581",
+  "M02582",
+  "M02583",
+  "M02579",
+  "M02580",
+  "M02591",
+  "M02592",
+  "M02586",
+  "M02587",
+  "M02588",
+  "M02589",
+  "M02593",
+  "M02594"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M02566",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M02562",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02567",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02571",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02570",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02572",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02573",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02574",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02577",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02575",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02576",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02578",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02581",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02582",
+    "topics": []
+   },
+   {
+    "id": "M02583",
+    "topics": []
+   },
+   {
+    "id": "M02579",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M02580",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02591",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02592",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02586",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02587",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M02588",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02589",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M02593",
+    "topics": []
+   },
+   {
+    "id": "M02594",
+    "topics": [
+     "downsizing"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11146,
+  "output_tokens": 2084,
+  "cost_usd": 0.00291152,
+  "latency_s": 10.615601958008483,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

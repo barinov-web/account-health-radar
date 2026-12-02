@@ -1,0 +1,191 @@
+{
+ "batch": "B0008",
+ "ids": [
+  "M06028",
+  "M06066",
+  "M06128",
+  "M06129",
+  "M06154",
+  "M06160",
+  "M06172",
+  "M06250",
+  "M06259",
+  "M06292",
+  "M06294",
+  "M06340",
+  "M06370",
+  "M06396",
+  "M06466",
+  "M06475",
+  "M06503",
+  "M06511",
+  "M06587",
+  "M06665",
+  "M06694",
+  "M06709",
+  "M06830",
+  "M06866",
+  "M06882"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M06028",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M06066",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M06128",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M06129",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M06154",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M06160",
+    "topics": []
+   },
+   {
+    "id": "M06172",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06250",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06259",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06292",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M06294",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M06340",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06370",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M06396",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M06466",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M06475",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M06503",
+    "topics": []
+   },
+   {
+    "id": "M06511",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M06587",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M06665",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M06694",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M06709",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M06830",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M06866",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M06882",
+    "topics": [
+     "price"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11083,
+  "output_tokens": 517,
+  "cost_usd": 0.042119199999999996,
+  "latency_s": 5.783440708008129,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

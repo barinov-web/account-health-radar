@@ -1,0 +1,194 @@
+{
+ "batch": "B0341",
+ "ids": [
+  "M09343",
+  "M09340",
+  "M09345",
+  "M09346",
+  "M09349",
+  "M09348",
+  "M09347",
+  "M09351",
+  "M09352",
+  "M09353",
+  "M09354",
+  "M09355",
+  "M09350",
+  "M09356",
+  "M09357",
+  "M09358",
+  "M09360",
+  "M09359",
+  "M09361",
+  "M09367",
+  "M09362",
+  "M09363",
+  "M09364",
+  "M09365",
+  "M09366"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M09343",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09340",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09345",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09346",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M09349",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09348",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09347",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09351",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09352",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09353",
+    "topics": []
+   },
+   {
+    "id": "M09354",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09355",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09350",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09356",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09357",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M09358",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M09360",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09359",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M09361",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09367",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09362",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M09363",
+    "topics": [
+     "payroll_error",
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M09364",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M09365",
+    "topics": [
+     "zus_rejected"
+    ]
+   },
+   {
+    "id": "M09366",
+    "topics": [
+     "law_change"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11141,
+  "output_tokens": 1882,
+  "cost_usd": 0.0028095200000000002,
+  "latency_s": 8.695604916953016,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

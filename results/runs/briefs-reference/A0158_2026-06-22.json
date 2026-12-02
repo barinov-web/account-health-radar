@@ -1,0 +1,191 @@
+{
+ "key": "A0158_2026-06-22",
+ "facts": {
+  "date of the call": "2026-06-22",
+  "account": {
+   "id": "A0158",
+   "name": "Marenbor Handel sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Wrocław",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [],
+   "client since": "2021-09-25",
+   "ARR, PLN": 3200,
+   "employees on payroll": 15,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Employees on payroll",
+     "points lost": 17.7,
+     "fact": "15 employees on the payroll, 19 thirteen weeks ago (-21%; similar companies in the sector: +9%).",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2026-03-12.",
+     "sources": [
+      "M01138"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 1.8,
+     "fact": "Renewal on 2026-09-25, in 95 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-09-25",
+   "days left": 95,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Right-size the plan",
+   "when to use": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+   "steps": [
+    "Confirm the new headcount and plans for the year.",
+    "Prepare a plan option that fits the smaller team (with your manager's approval).",
+    "Show which modules still save them time at the new size."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0158-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0158-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [],
+  "messages": [
+   {
+    "id": "M01138",
+    "date": "2026-03-12",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 6
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Marenbor Handel is At-risk (health 72.4) mainly because its payroll headcount fell to 15 from 19 thirteen weeks ago, with renewal due on 2026-09-25.",
+  "situation": [
+   {
+    "text": "Employees on payroll: 15, against 19 thirteen weeks ago (-21%). Similar companies in the sector grew by +9%. This is the biggest loss of health points (17.7). The data does not show why headcount fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-09-25, in 95 days, with a 9% price list change. The plan is Start with 1 licensed user and no paid modules. ARR is 3200 PLN. The model gives a 6% chance of notice in the next 90 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The last NPS answer was 6 out of 10 on 2026-03-12, from the HR and payroll lead. The answer has no comment, so the data does not show the reason for the score.",
+    "sources": [
+     "M01138",
+     "score"
+    ]
+   },
+   {
+    "text": "No meetings were held in the last 12 months. There are no tickets and no client messages besides the NPS answer.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Operations are clean: the payroll runs for 2026-02 to 2026-05 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   }
+  ],
+  "client_words": [],
+  "questions_for_the_call": [
+   "What is the current headcount, and what are your hiring or reduction plans for the rest of the year?",
+   "How are you using the service day to day now, and which tasks still take your team the most time?",
+   "Who is involved in the renewal decision on 2026-09-25, and what do you need to see before then?"
+  ],
+  "playbook_note": "The playbook \"Right-size the plan\" fits because the number of employees on payroll dropped from 19 to 15, which is the main reason for the at-risk status. The first step is to confirm the new headcount and plans, then see whether a smaller-team plan option is needed.",
+  "avoid": [
+   "Do not offer or promise a specific plan or price before your manager has approved it.",
+   "Do not assume why headcount fell or why the NPS score was 6; the data does not show either, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10694,
+  "output_tokens": 1133,
+  "cost_usd": 0.0472809,
+  "latency_s": 8.757735375023913,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

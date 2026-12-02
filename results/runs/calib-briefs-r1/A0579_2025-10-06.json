@@ -1,0 +1,375 @@
+{
+ "key": "A0579_2025-10-06",
+ "facts": {
+  "as_of": "2025-10-06",
+  "account": {
+   "id": "A0579",
+   "name": "Wenenmar Zakłady S.A.",
+   "segment": "large",
+   "sector": "manufacturing",
+   "city": "Koszalin",
+   "plan": "Enterprise",
+   "licensed_users": 10,
+   "modules_paid": [
+    "ppk",
+    "leave",
+    "portal"
+   ],
+   "customer_since": "2022-08-28",
+   "arr_pln": 58700,
+   "employees_on_payroll": 900,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 63.9,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 12,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points_lost": 24.0,
+     "fact": "0 tickets open for more than 5 days, 1 escalated and 3 reminders from the client in the last 60 days.",
+     "sources": [
+      "#62185"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points_lost": 10.9,
+     "fact": "7 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.7.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points_lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2025-03-16.",
+     "sources": [
+      "M04171"
+     ]
+    },
+    {
+     "label": "Growth",
+     "points_lost": -6.0,
+     "fact": "Growth: 1 messages about adding people or modules.",
+     "sources": [
+      "M04164"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-28",
+   "days_left": 326,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "support_recovery",
+   "title": "Support recovery",
+   "when": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "finance",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#62174",
+    "opened": "2025-06-08",
+    "closed": "2025-06-09",
+    "category": "bug",
+    "escalated": false,
+    "text": "Raport absencji wyświetla niepoprawne sumy. Zestawienie absencji za maj pokazuje więcej dni chorobowych niż wprowadziliśmy. Podsumowanie nie zgadza się z listą.",
+    "reminders": []
+   },
+   {
+    "id": "#62175",
+    "opened": "2025-06-09",
+    "closed": "2025-06-11",
+    "category": "bug",
+    "escalated": false,
+    "text": "Filtr w zestawieniu pracowników nie działa. Filtrowanie listy pracowników po dziale zwraca wszystkie osoby bez względu na wybór. Wczoraj działało poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#62176",
+    "opened": "2025-06-18",
+    "closed": "2025-06-19",
+    "category": "leave",
+    "escalated": false,
+    "text": "Naliczenie urlopu dla nowo zatrudnionych. Dla osób zatrudnionych od 26. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego. Prosimy o sprawdzenie reguł.",
+    "reminders": []
+   },
+   {
+    "id": "#62177",
+    "opened": "2025-06-20",
+    "closed": "2025-06-21",
+    "category": "ppk",
+    "escalated": false,
+    "text": "Plik do instytucji finansowej PPK. Przygotowany plik z wpłatami PPK za czerwiec został odrzucony przez instytucję zarządzającą. Prosimy o wskazanie błędu.",
+    "reminders": []
+   },
+   {
+    "id": "#62178",
+    "opened": "2025-06-25",
+    "closed": "2025-06-26",
+    "category": "leave",
+    "escalated": false,
+    "text": "Ekwiwalent za niewykorzystany urlop. Przy rozwiązaniu umowy ekwiwalent policzył się za inną liczbę dni niż wynika z karty urlopowej. Chcemy poznać sposób wyliczenia.",
+    "reminders": []
+   },
+   {
+    "id": "#62179",
+    "opened": "2025-07-08",
+    "closed": "2025-07-10",
+    "category": "integration",
+    "escalated": false,
+    "text": "Połączenie z systemem rejestracji czasu pracy. Chcemy automatycznie przesyłać godziny z systemu kontroli wejść. Czy jest gotowe połączenie, czy potrzebny jest import plików?",
+    "reminders": []
+   },
+   {
+    "id": "#62180",
+    "opened": "2025-07-13",
+    "closed": "2025-07-15",
+    "category": "leave",
+    "escalated": false,
+    "text": "Urlop na żądanie liczy się podwójnie. Dni urlopu na żądanie odejmują się zarówno z puli na żądanie, jak i z puli ogólnej, co zawyża zużycie.",
+    "reminders": []
+   },
+   {
+    "id": "#62181",
+    "opened": "2025-07-14",
+    "closed": "2025-07-16",
+    "category": "access",
+    "escalated": false,
+    "text": "Blokada konta nieaktywnego użytkownika. Konto stażysty, którego umowa wygasła, nadal jest aktywne. Prosimy o instrukcję, jak je zablokować bez utraty historii działań.",
+    "reminders": []
+   },
+   {
+    "id": "#62185",
+    "opened": "2025-08-15",
+    "closed": "2025-08-25",
+    "category": "leave",
+    "escalated": true,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#62188",
+    "opened": "2025-08-28",
+    "closed": "2025-09-02",
+    "category": "how_to",
+    "escalated": false,
+    "text": "Wypowiedzenie umowy pracownika. Jak w kartotece zapisać rozwiązanie umowy za wypowiedzeniem i okres, za który należy się ekwiwalent? Potrzebujemy kroków w systemie.",
+    "reminders": [
+     {
+      "date": "2025-08-31",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za sierpień."
+     }
+    ]
+   },
+   {
+    "id": "#62191",
+    "opened": "2025-10-01",
+    "closed": null,
+    "category": "pit",
+    "escalated": false,
+    "text": "Wysyłka PIT-4R do urzędu skarbowego. Deklaracja roczna PIT-4R jest gotowa, ale przy wysyłce elektronicznej pojawia się błąd podpisu. Termin mija na koniec stycznia.",
+    "reminders": [
+     {
+      "date": "2025-10-04",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #62191 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#62192",
+    "opened": "2025-10-01",
+    "closed": null,
+    "category": "how_to",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": [
+     {
+      "date": "2025-10-04",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04163",
+    "date": "2025-06-18",
+    "kind": "note",
+    "from": "csm",
+    "topics": [
+     "training"
+    ],
+    "text": "Według rozmówcy zespół chce zamówić warsztat z obsługi systemu."
+   },
+   {
+    "id": "M04164",
+    "date": "2025-09-02",
+    "kind": "note",
+    "from": "csm",
+    "topics": [
+     "growth"
+    ],
+    "text": "Prezes wspomniał, że firma szybko rośnie i obecny pakiet może być za mały."
+   },
+   {
+    "id": "M04170",
+    "date": "2025-09-27",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Polecam Państwa program znajomym z innych firm."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-06",
+    "period": "2025-06",
+    "run_date": "2025-06-27",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-07",
+    "period": "2025-07",
+    "run_date": "2025-07-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-08",
+    "period": "2025-08",
+    "run_date": "2025-08-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run_date": "2025-09-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/012283",
+    "due": "2025-06-15",
+    "paid": "2025-06-18",
+    "amount_pln": 4983.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Wenenmar Zakłady S.A. is At-risk (health 63.9), mainly because of slow support: two tickets opened 2025-10-01 are still open, and the client has sent a reminder on each.",
+  "situation": [
+   {
+    "text": "Two tickets are open: #62191 (PIT-4R e-filing fails with a signature error; the deadline is the end of January) and #62192 (how to prepare an employment certificate for an employee leaving at month end). Both were opened on 2025-10-01. On 2025-10-04 the client sent a reminder on each. On #62191 they asked whether it had been assigned, and said they had received no message since filing it. On #62192 they asked for contact the same day because the payout date is near.",
+    "sources": [
+     "#62191",
+     "#62192"
+    ]
+   },
+   {
+    "text": "The score is 63.9, band At-risk, with chance_of_notice_90d_pct 12. The biggest loss is Slow tickets (24.0 points): 1 escalated ticket and 3 reminders from the client in the last 60 days. Tickets on payroll days (25th to 5th) cost 10.9 points: 7 in the last 60 days, against a normal 2.7 for this client.",
+    "sources": [
+     "score",
+     "#62185"
+    ]
+   },
+   {
+    "text": "The pattern is not new. #62185 (wrong leave balance after a change in working time) was escalated, opened 2025-08-15 and closed 2025-08-25. On #62188 (how to record a termination with notice) the client wrote on 2025-08-31 that it was the third message on the matter and that they needed a solution before the August close. The ticket was closed 2025-09-02.",
+    "sources": [
+     "#62185",
+     "#62188"
+    ]
+   },
+   {
+    "text": "Despite the support issues, the client's own words and the payroll record are positive. On 2025-09-27 the HR lead wrote that they recommend the product to acquaintances at other companies. Payroll runs for 2025-06 to 2025-09 were on_time, with 0 corrections and ZUS accepted. The last NPS answer is 5 out of 10 on 2025-03-16. The data does not show why the score was 5.",
+    "sources": [
+     "M04170",
+     "payroll:2025-06",
+     "payroll:2025-07",
+     "payroll:2025-08",
+     "payroll:2025-09",
+     "M04171"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-08-28 (326 days left) with a price change of 9. On 2025-09-02 the CEO said the company is growing fast and the current package may be too small. That is a growth signal (1 message about adding people or modules). One invoice, FV/012283, was paid 2025-06-18 against a due date of 2025-06-15.",
+    "sources": [
+     "score",
+     "M04164",
+     "FV/012283"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#62191",
+    "quote": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości.",
+    "meaning": "Since we filed the ticket we have received no message at all.",
+    "why_it_matters": "The client says they have had no reply on the PIT-4R ticket, which has a hard deadline. This is the first thing to check before the call."
+   },
+   {
+    "source": "#62192",
+    "quote": "Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski.",
+    "meaning": "Please contact us today, because the payout date is close.",
+    "why_it_matters": "The client ties this open ticket to the payroll date. The next payroll run is when the playbook says to check back."
+   },
+   {
+    "source": "M04170",
+    "quote": "Polecam Państwa program znajomym z innych firm.",
+    "meaning": "I recommend your program to acquaintances at other companies.",
+    "why_it_matters": "The HR lead wrote this on 2025-09-27, so there is goodwill to build on while the open tickets are fixed."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the status of PIT-4R filing (#62191) on your side, and what have you tried so far with the signature error?",
+   "Which employees are leaving or being paid in the coming days, and what do you still need for the employment certificate (#62192) before then?",
+   "You mentioned that the company is growing. What would you want the package to cover in the next months, and how does that affect what you need from support?"
+  ],
+  "playbook_note": "Support recovery fits because two tickets (#62191, #62192) are open with a client reminder on each, the score loses 24.0 points on slow tickets, and an earlier ticket (#62185) was escalated. Get a status and an owner for each open ticket first, then give the client one direct contact and a date.",
+  "avoid": [
+   "Do not promise a fix date for #62191 or #62192 before the support lead has confirmed a status and an owner.",
+   "Do not lead with the 9 price change or a package upsell while both tickets are open and unanswered."
+  ]
+ },
+ "usage": {
+  "input_tokens": 27251,
+  "output_tokens": 2826,
+  "cost_usd": 0.08073330000000001,
+  "latency_s": 20.39215874997899,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

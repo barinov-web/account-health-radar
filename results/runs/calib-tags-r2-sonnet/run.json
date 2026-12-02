@@ -1,0 +1,8 @@
+{
+ "tagger": "model",
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "prompt": "v2",
+ "messages": 300,
+ "batch": 25
+}

@@ -1,0 +1,275 @@
+{
+ "key": "A0601_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0601",
+   "name": "Ostunex Transport sp. z o.o.",
+   "size": "mid",
+   "sector": "Transport & logistics",
+   "city": "Elbląg",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2023-03-31",
+   "ARR, PLN": 9800,
+   "employees on payroll": 107,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 15,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 23.5,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 13); 1 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M04340"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2026-09-11.",
+     "sources": [
+      "M04340"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-31",
+   "days left": 121,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0601-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0601-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#63216",
+    "opened": "2026-09-07",
+    "closed": "2026-09-08",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 9 600 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#63217",
+    "opened": "2026-09-22",
+    "closed": "2026-10-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku września. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": [
+     {
+      "date": "2026-09-25",
+      "text": "Wracamy do zgłoszenia #63217, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#63218",
+    "opened": "2026-10-04",
+    "closed": "2026-10-07",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za wrzesień. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   },
+   {
+    "id": "#63219",
+    "opened": "2026-10-17",
+    "closed": "2026-10-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#63220",
+    "opened": "2026-11-29",
+    "closed": null,
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04340",
+    "date": "2026-09-11",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "price"
+    ],
+    "text": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?",
+    "NPS score (0-10)": 6
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/012780",
+    "due": "2026-09-15",
+    "paid": "2026-09-19",
+    "amount, PLN": 897.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ostunex Transport is At-risk (health 60.9, a 15% chance of notice in the next 90 days): logins have dropped, the HR and payroll lead asked about a cheaper package, and renewal is 2027-03-31.",
+  "situation": [
+   {
+    "text": "Logins are the biggest loss in the score. The last 4 weeks show 5 logins a week, against 13 in the 12 weeks before. 1 of 2 licensed users is active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-11 the HR and payroll lead gave NPS 6 out of 10. In the same answer they asked if there is a cheaper package with fewer functions. This is the only price signal in the data. The plan is Pro, ARR is 9800 PLN, and the price list change at renewal is 9%.",
+    "sources": [
+     "M04340",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is 2027-03-31, with 121 days left. The data shows no decision-maker contact beyond the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "score",
+     "A0601-C1",
+     "A0601-C2"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well. The runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and ZUS declarations accepted. This is solid value to show from the client's own data.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Support: ticket #63217 (new department setup) opened 2026-09-22 and closed 2026-10-02. A reminder on 2026-09-25 shows it still had no first reply. Ticket #63220 is open since 2026-11-29: a new accounting user cannot see the payroll section. Invoice FV/012780 (897.0 PLN) was due 2026-09-15 and paid 2026-09-19.",
+    "sources": [
+     "#63217",
+     "#63220",
+     "FV/012780"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04340",
+    "quote": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?",
+    "meaning": "Do you have a cheaper package with fewer functions?",
+    "why_it_matters": "It is the client's only price question, asked close to renewal. It points to the value review as the next step."
+   },
+   {
+    "source": "#63220",
+    "quote": "Mimo nadanej roli w menu nie ma sekcji płac.",
+    "meaning": "Even with the role assigned, there is no payroll section in the menu.",
+    "why_it_matters": "A new accounting user cannot work in the product. The ticket is still open, so fix it or confirm progress before talking about renewal."
+   },
+   {
+    "source": "#63217",
+    "quote": "Co zrobić, żeby koszty rozliczały się osobno?",
+    "meaning": "What should we do so that costs are settled separately?",
+    "why_it_matters": "The client is setting up a new department and wants separate cost settlement. This is a usage plan the product may need to support."
+   }
+  ],
+  "questions_for_the_call": [
+   "You asked in September about a cheaper package with fewer functions. What did you want to change, and who decides on the renewal?",
+   "Which people and which modules (PPK, leave, e-files) do you use today, and is that going to change in the next months?",
+   "Is the new accounting user from ticket #63220 able to work now, and how many people will use the system after the new department is set up?"
+  ],
+  "playbook_note": "The client asked about a cheaper package close to renewal, so a value review fits. The one-page summary can use their own payroll runs (all on time, no corrections) and the modules they pay for.",
+  "avoid": [
+   "Do not promise a discount or a cheaper package on the call. Any discount needs approval.",
+   "Do not guess why logins dropped. The data does not show the reason, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11657,
+  "output_tokens": 1937,
+  "cost_usd": 0.0591729,
+  "latency_s": 13.755494332988746,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

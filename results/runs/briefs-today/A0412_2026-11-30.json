@@ -1,0 +1,261 @@
+{
+ "key": "A0412_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0412",
+   "name": "Talista Gastro sp. z o.o.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2020-11-20",
+   "ARR, PLN": 3600,
+   "employees on payroll": 19,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 16,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-08"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M02954"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-09-09.",
+     "sources": [
+      "M02954"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-11-20",
+   "days left": 355,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0412-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0412-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#56021",
+    "opened": "2026-09-11",
+    "closed": "2026-09-16",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#56022",
+    "opened": "2026-10-20",
+    "closed": "2026-10-28",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   },
+   {
+    "id": "#56023",
+    "opened": "2026-10-30",
+    "closed": "2026-11-04",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu października sumy w zestawieniu płac różnią się o 2 400 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02954",
+    "date": "2026-09-09",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "price"
+    ],
+    "text": "Czy przy umowie na dwa lata cena będzie niższa?",
+    "NPS score (0-10)": 5
+   },
+   {
+    "id": "M02948",
+    "date": "2026-11-10",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Talista Gastro is At-risk (health 60.1): the HR lead asked on 2026-09-09 whether a two-year contract would lower the price, and the account has had three tickets since September.",
+  "situation": [
+   {
+    "text": "Health score is 60.1 (At-risk), with a 16% chance of notice in the next 90 days. Points were lost for a rejected ZUS declaration, a price topic in messages, the NPS answer and service through an accounting office.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-09 the HR and payroll lead gave an NPS of 5 out of 10 and asked if a two-year contract would bring a lower price. The renewal date is 2027-11-20, and the price list changes by 9%. The data does not show whether anyone answered the price question.",
+    "sources": [
+     "M02954",
+     "score"
+    ]
+   },
+   {
+    "text": "Three tickets since September, none escalated and all closed: missing e-ZLA in an employee record (closed 2026-09-16), org structure sync (closed 2026-10-28), and a payroll total that differed by 2 400 zł from the client's own calculation (closed 2026-11-04). The data does not show how the payroll difference was resolved.",
+    "sources": [
+     "#56021",
+     "#56022",
+     "#56023"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-07 to 2026-10 were all on time with 0 corrections after the run. The ZUS declaration for 2026-08 was rejected. The other three were accepted.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "On 2026-11-10 a call note records that the contact told us they had recommended us to two industry acquaintances. The client is on the Start plan with the leave module, 2 licensed users and 19 employees on payroll, and ARR is 3600 PLN. Contacts are the HR and payroll lead and the owner. There are no late invoices.",
+    "sources": [
+     "M02948",
+     "A0412-C1",
+     "A0412-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02954",
+    "quote": "Czy przy umowie na dwa lata cena będzie niższa?",
+    "meaning": "Would the price be lower with a two-year contract?",
+    "why_it_matters": "This is the only price signal in the data and it fits the playbook trigger. The data does not show an answer."
+   },
+   {
+    "source": "#56023",
+    "quote": "Nie wiemy, która pozycja jest błędna.",
+    "meaning": "We do not know which item is wrong.",
+    "why_it_matters": "The client could not find the cause of the 2 400 zł difference. The data does not show whether the ticket gave them one."
+   },
+   {
+    "source": "M02948",
+    "quote": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży.",
+    "meaning": "The contact said they told two industry acquaintances about us.",
+    "why_it_matters": "This is a recent positive fact to use in the conversation. It is a CSM call note, not the client's own wording."
+   }
+  ],
+  "questions_for_the_call": [
+   "Did you get an answer to your September question about the price with a two-year contract, and what term and budget are you considering?",
+   "After the October payroll difference of 2 400 zł, were you able to find which item caused it, and is anything still open?",
+   "Who decides on renewal on your side, and does the accounting office that serves you have a say in which tool you use?"
+  ],
+  "playbook_note": "The playbook is Value review before renewal. It fits because the HR lead asked about a lower price for a two-year contract, and a 9% price list change applies at renewal. Prepare the value summary from their own payroll runs, employees, modules and solved tickets. Any discount needs approval and must not be promised on the call.",
+  "avoid": [
+   "Do not promise a discount or a two-year price on the call. Any discount needs approval.",
+   "Do not say the 2 400 zł difference or the 2026-08 ZUS rejection is explained unless you have checked the cause. The data does not show it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11428,
+  "output_tokens": 1402,
+  "cost_usd": 0.0529069,
+  "latency_s": 10.263603208994027,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

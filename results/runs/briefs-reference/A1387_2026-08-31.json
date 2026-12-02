@@ -1,0 +1,220 @@
+{
+ "key": "A1387_2026-08-31",
+ "facts": {
+  "date of the call": "2026-08-31",
+  "account": {
+   "id": "A1387",
+   "name": "Ravarin Gastro S.A.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Białystok",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2026-06-09",
+   "ARR, PLN": 3900,
+   "employees on payroll": null,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": []
+  },
+  "renewal": {
+   "date": "2027-06-09",
+   "days left": 282,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1387-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1387-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#89697",
+    "opened": "2026-06-26",
+    "closed": "2026-06-27",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   },
+   {
+    "id": "#89698",
+    "opened": "2026-07-25",
+    "closed": "2026-08-02",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": [
+     {
+      "date": "2026-07-30",
+      "text": "Czy możemy prosić o status zgłoszenia #89698? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 4. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#89699",
+    "opened": "2026-08-02",
+    "closed": "2026-08-03",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#89700",
+    "opened": "2026-08-07",
+    "closed": "2026-08-09",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#89701",
+    "opened": "2026-08-15",
+    "closed": "2026-08-17",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-07-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Ravarin Gastro is healthy (health 100, a 1% chance of notice in the next 90 days). The only thing to cover is a run of support tickets since late June, all now closed.",
+  "situation": [
+   {
+    "text": "The score is 100 (Healthy) with no negative reasons listed. The last three payrolls (periods 2026-05, 2026-06, 2026-07) ran on time, with 0 corrections after the run and the ZUS declaration accepted each time.",
+    "sources": [
+     "score",
+     "payroll:2026-05",
+     "payroll:2026-06",
+     "payroll:2026-07"
+    ]
+   },
+   {
+    "text": "Ticket #89698 (user access) is the one that touched payroll timing. The account was locked after failed password attempts, and the client wrote that they had to approve the payroll list that day. It was opened on 2026-07-25 and closed on 2026-08-02. A reminder on 2026-07-30 says they had already asked about the status before, and that payroll must be ready by the 4th day of the month.",
+    "sources": [
+     "#89698"
+    ]
+   },
+   {
+    "text": "Ticket #89699 (payroll calculation), opened 2026-08-02 and closed 2026-08-03: overtime hours for shift workers and part-time staff did not reach the payroll list, although they showed correctly in the working-time summary. The data does not show the cause.",
+    "sources": [
+     "#89699"
+    ]
+   },
+   {
+    "text": "Earlier and later tickets: absence data from a file did not appear in employee calendars, with no error message (#89697, closed 2026-06-27). A question about a labour-cost report by department (#89700, closed 2026-08-09). Managers can see company-wide data when they should only see their own team's leave and working time (#89701, opened 2026-08-15, closed 2026-08-17). None were escalated.",
+    "sources": [
+     "#89697",
+     "#89700",
+     "#89701"
+    ]
+   },
+   {
+    "text": "The client has been with us since 2026-06-09 on the Start plan, with the PPK and leave modules. Renewal is 2027-06-09, with a price list change of 9%. Contacts are the HR and payroll lead (A1387-C1) and the owner (A1387-C2). No late invoices.",
+    "sources": [
+     "A1387-C1",
+     "A1387-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#89698",
+    "quote": "Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac.",
+    "meaning": "After three failed password attempts the account is locked, and today we have to approve the payroll list.",
+    "why_it_matters": "The lockout hit on a payroll deadline, and the ticket stayed open until 2026-08-02. Ask how the payroll was approved in the end."
+   },
+   {
+    "source": "#89699",
+    "quote": "Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac.",
+    "meaning": "Overtime hours of shift workers and part-time employees did not reach the payroll list.",
+    "why_it_matters": "This is a payroll calculation issue. Check that the 2026-07 run (2026-08-09) had the correct overtime."
+   },
+   {
+    "source": "#89701",
+    "quote": "Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu.",
+    "meaning": "Department managers should see only the leave and working time of their own team.",
+    "why_it_matters": "It is a data-visibility need. Confirm it is now set up the way they want."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the latest payroll go, and did overtime for shift and part-time staff come out correctly?",
+   "Since the access lockout in late July, has anyone had trouble logging in, and who approves the payroll list now?",
+   "What is changing in the company in the coming months (new staff, new departments, new reporting needs such as labour costs by department) that we should prepare for?"
+  ],
+  "playbook_note": "The Check-in call fits because the account is healthy and nothing dominates. There is a spread of small support signals (access, import, overtime calculation, visibility, a report question), all closed, and payrolls are on time. The goal is to hear how the last payroll went and what is changing, then record it in the CRM.",
+  "avoid": [
+   "Do not open with the price list change or renewal. The score is healthy and renewal is far off.",
+   "Do not present the closed tickets as a pattern of failure or promise fixes. The data does not show root causes, so ask the client what is still open."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11078,
+  "output_tokens": 2124,
+  "cost_usd": 0.022351600000000003,
+  "latency_s": 15.58514570799889,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

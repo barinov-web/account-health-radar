@@ -1,0 +1,290 @@
+{
+ "key": "A0660_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0660",
+   "name": "Jasimon Szkoły sp. z o.o.",
+   "size": "mid",
+   "sector": "Private education",
+   "city": "Opole",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "e-files"
+   ],
+   "client since": "2023-05-18",
+   "ARR, PLN": 8300,
+   "employees on payroll": 97,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 58.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 18,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 escalated in the last 60 days; 3 reminders from the client in the last 60 days.",
+     "sources": [
+      "#65235"
+     ]
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.2,
+     "fact": "Growth: employees +13% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-18",
+   "days left": 169,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0660-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0660-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#65232",
+    "opened": "2026-08-08",
+    "closed": "2026-08-11",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 84 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   },
+   {
+    "id": "#65233",
+    "opened": "2026-08-31",
+    "closed": "2026-09-04",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": [
+     {
+      "date": "2026-09-03",
+      "text": "Prosimy o odpowiedź na zgłoszenie #65233 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#65234",
+    "opened": "2026-10-26",
+    "closed": "2026-10-27",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 93 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   },
+   {
+    "id": "#65235",
+    "opened": "2026-10-31",
+    "closed": "2026-11-08",
+    "category": "user access",
+    "escalated": true,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": [
+     {
+      "date": "2026-11-04",
+      "text": "Prosimy o odpowiedź na zgłoszenie #65235 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#65236",
+    "opened": "2026-11-01",
+    "closed": "2026-11-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#65237",
+    "opened": "2026-11-03",
+    "closed": "2026-11-07",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Plik PIT-11 dla 94 osób nie otwiera się. Pobrany zbiorczy plik z formularzami nie otwiera się w czytniku. Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "reminders": [
+     {
+      "date": "2026-11-06",
+      "text": "Prosimy o odpowiedź na zgłoszenie #65237 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#65238",
+    "opened": "2026-11-05",
+    "closed": "2026-11-10",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": [
+     {
+      "date": "2026-11-08",
+      "text": "Prosimy o odpowiedź na zgłoszenie #65238 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/014040",
+    "due": "2026-11-15",
+    "paid": "2026-11-17",
+    "amount, PLN": 757.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Jasimon Szkoły is At-risk (health 58.2) because support problems keep coming up on payroll days and the client keeps chasing answers, even though payroll runs are on time.",
+  "situation": [
+   {
+    "text": "Health score is 58.2, status At-risk, with an 18% chance of a notice in the next 90 days. The two biggest losses are tickets on payroll days (5 tickets in the last 60 days; normal for this client is 0.7) and slow tickets (1 escalated, 3 reminders from the client in the last 60 days).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The escalated ticket #65235 was opened 2026-10-31 and closed 2026-11-08. A new person in accounting could not see the payroll tab despite an assigned role. The client sent a reminder on 2026-11-04.",
+    "sources": [
+     "#65235"
+    ]
+   },
+   {
+    "text": "Two more tickets in early November also got reminders. #65237 (opened 2026-11-03, closed 2026-11-07): the combined PIT-11 file for 94 people would not open, and the client needed it for the accounting office. Reminder on 2026-11-06. #65238 (opened 2026-11-05, closed 2026-11-10): the system logged users out during payroll work and unsaved changes were lost. Reminder on 2026-11-08. Every reminder says the client would have to postpone the payout if there is no answer that day. The data does not show why these took days to close.",
+    "sources": [
+     "#65237",
+     "#65238"
+    ]
+   },
+   {
+    "text": "The same question came up twice: how to upload contract scans for many people in one package, since the system accepts only single files (84 people in #65232, 93 people in #65234). The data does not show what answer the client got or whether the problem is solved.",
+    "sources": [
+     "#65232",
+     "#65234"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: all four runs were on time, with 0 corrections and ZUS declarations accepted; the latest was on 2026-11-07. Employees on payroll are growing (+13% in 13 weeks; 97 now). One invoice, FV/014040 (757.0 PLN), was due 2026-11-15 and paid 2026-11-17. Renewal is 2027-05-18, with a 9% price list change.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "FV/014040",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#65238",
+    "quote": "system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany",
+    "meaning": "The system logs the user out every few minutes and unsaved changes are lost.",
+    "why_it_matters": "It happened during payroll list work, and the client sent a reminder on 2026-11-08. Check that the cause is fixed and not just the ticket closed."
+   },
+   {
+    "source": "#65235",
+    "quote": "Mimo nadanej roli w menu nie ma sekcji płac.",
+    "meaning": "Even with the role assigned, the menu has no payroll section.",
+    "why_it_matters": "This is the escalated ticket. It concerns a new accounting user, and the company is adding staff."
+   },
+   {
+    "source": "#65237",
+    "quote": "Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "meaning": "We need it to pass it to the accounting office.",
+    "why_it_matters": "The PIT-11 file had a clear external use, so a delay affects the client's work with a third party."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the November problems (payroll tab access, PIT-11 file, logouts) are fully solved on your side today, and is anything still not working?",
+   "How do you currently upload contract scans for all employees, and do you plan more of these bulk uploads in the coming months?",
+   "Who on your side should be the direct contact for payroll-day issues, and what response time do you need before the next payroll run?"
+  ],
+  "playbook_note": "Support recovery fits because the account has an escalation, 3 reminders from the client in the last 60 days, and 5 tickets on payroll days against a normal 0.7, while payroll runs themselves are on time. Before the call, get the support lead's status and an owner for each ticket.",
+  "avoid": [
+   "Do not bring up the renewal or the 9% price list change as the main topic. The call is about support recovery.",
+   "Do not promise fix dates or outcomes before the support lead confirms the status and an owner for each ticket."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12052,
+  "output_tokens": 2806,
+  "cost_usd": 0.0694429,
+  "latency_s": 19.92548433301272,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

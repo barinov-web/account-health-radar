@@ -1,0 +1,225 @@
+{
+ "key": "A1278_2026-05-04",
+ "facts": {
+  "date of the call": "2026-05-04",
+  "account": {
+   "id": "A1278",
+   "name": "Davilnia Fabryka sp.j.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Płock",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2025-07-03",
+   "ARR, PLN": 3500,
+   "employees on payroll": 22,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 46.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 38,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: ending the contract (1).",
+     "sources": [
+      "M09346"
+     ]
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 10.2,
+     "fact": "3 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 6.0,
+     "fact": "1 of 2 paid modules used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 7.7,
+     "fact": "Renewal on 2026-07-03, in 60 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-03",
+   "days left": 60,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A1278-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1278-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#87924",
+    "opened": "2026-04-01",
+    "closed": "2026-04-04",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09346",
+    "date": "2026-05-02",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "ending the contract"
+    ],
+    "text": "Chcemy zamknąć temat subskrypcji przed końcem roku, co mamy zrobić?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-25",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-29",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Davilnia Fabryka is At-risk (health 46.1): on 2026-05-02 the HR and payroll lead wrote about closing the subscription, and renewal is on 2026-07-03.",
+  "situation": [
+   {
+    "text": "On 2026-05-02 the HR and payroll lead e-mailed about closing the subscription before the end of the year and asked what to do. This is the only message in the last 90 days, and it is the biggest reason for the score drop (24.0 points). The score shows a 38% chance of notice in the next 90 days.",
+    "sources": [
+     "M09346",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-03, 60 days from the call, with a 9% price list change. The account is on the Start plan, ARR is PLN 3500, and the client has been with us since 2025-07-03.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Adoption is low: 3 of 8 onboarding steps are finished, and 1 of 2 paid modules (PPK, leave) was used in the last 4 weeks. 1 user is licensed, and 22 employees are on payroll. The data does not show which module is unused or why the onboarding steps are open.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "A leave module ticket was open from 2026-04-01 to 2026-04-04: leave requests were not reaching the manager. It was not escalated. The data does not show whether the fix worked or whether it relates to the subscription message.",
+    "sources": [
+     "#87924"
+    ]
+   },
+   {
+    "text": "Payroll ran on time in all four months from 2026-01 to 2026-04. The 2026-03 run had 1 correction after the run. For 2026-04 (run on 2026-04-28) the ZUS declaration shows as not sent yet. The client is served through an accounting office. The HR and payroll lead and the owner are both current contacts.",
+    "sources": [
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "score",
+     "A1278-C1",
+     "A1278-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09346",
+    "quote": "Chcemy zamknąć temat subskrypcji przed końcem roku, co mamy zrobić?",
+    "meaning": "We want to close the subscription topic before the end of the year, what should we do?",
+    "why_it_matters": "It is the only sign of intent to leave. It does not say whether they mean cancelling or just settling the subscription, or what 'end of year' means next to a renewal on 2026-07-03."
+   },
+   {
+    "source": "#87924",
+    "quote": "Wniosek urlopowy nie trafia do przełożonego.",
+    "meaning": "The leave request does not reach the manager.",
+    "why_it_matters": "It is a recent problem in a module the client pays for. Check whether it is solved and whether it affects their use of the module."
+   }
+  ],
+  "questions_for_the_call": [
+   "In your message of 2026-05-02 you wrote about closing the subscription before the end of the year. What exactly do you plan to do, and by when?",
+   "Who decides about the subscription: you, the owner, or the accounting office? Can we include the owner in a short call?",
+   "Which onboarding steps are still open, and which of the paid modules (PPK, leave) do you use now? Is the leave request issue from April fully solved?"
+  ],
+  "playbook_note": "Adoption plan fits because only 3 of 8 onboarding steps are finished and only 1 of 2 paid modules is in use. The playbook also adds a call with the decision-maker, which here is the owner (A1278-C2), because the notice message came from the HR and payroll lead.",
+  "avoid": [
+   "Do not assume the client wants to cancel. The message is open, and the data does not show what they plan.",
+   "Do not start with the 9% price list change or the 2026-04 ZUS status. First find out what the client plans and which modules they use."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10950,
+  "output_tokens": 1913,
+  "cost_usd": 0.0202288,
+  "latency_s": 13.528228291019332,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

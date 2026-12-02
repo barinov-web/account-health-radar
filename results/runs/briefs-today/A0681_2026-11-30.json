@@ -1,0 +1,363 @@
+{
+ "key": "A0681_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0681",
+   "name": "Jasuten Budownictwo S.A.",
+   "size": "mid",
+   "sector": "Construction",
+   "city": "Rzeszów",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2021-08-21",
+   "ARR, PLN": 18700,
+   "employees on payroll": 207,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "6 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.0,
+     "fact": "Growth: 1 message about adding people or modules.",
+     "sources": [
+      "M04933"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-08-21",
+   "days left": 264,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0681-C3",
+    "role": "HR and payroll lead",
+    "since": "2025-04-07",
+    "until": null
+   },
+   {
+    "id": "A0681-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0681-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-04-07"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#65996",
+    "opened": "2026-08-04",
+    "closed": "2026-08-06",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#65997",
+    "opened": "2026-08-06",
+    "closed": "2026-08-07",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 248 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#65998",
+    "opened": "2026-08-11",
+    "closed": "2026-08-15",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 247 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#65999",
+    "opened": "2026-09-03",
+    "closed": "2026-09-05",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   },
+   {
+    "id": "#66000",
+    "opened": "2026-09-11",
+    "closed": "2026-09-17",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": [
+     {
+      "date": "2026-09-15",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #66000: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#66001",
+    "opened": "2026-10-01",
+    "closed": "2026-10-04",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie? Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#66002",
+    "opened": "2026-10-14",
+    "closed": "2026-10-16",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 5. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#66003",
+    "opened": "2026-10-22",
+    "closed": "2026-10-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#66004",
+    "opened": "2026-10-26",
+    "closed": "2026-10-31",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 18 400 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": [
+     {
+      "date": "2026-10-29",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #66004: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#66005",
+    "opened": "2026-10-27",
+    "closed": "2026-10-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#66006",
+    "opened": "2026-10-31",
+    "closed": "2026-11-02",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   },
+   {
+    "id": "#66008",
+    "opened": "2026-11-05",
+    "closed": "2026-11-12",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za październik. Chcemy je wygenerować od nowa.",
+    "reminders": [
+     {
+      "date": "2026-11-10",
+      "text": "Czy możemy prosić o status zgłoszenia #66008? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 1. dnia miesiąca."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04933",
+    "date": "2026-09-12",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "growth"
+    ],
+    "text": "Klient poinformował, że planuje korzystać także z modułu e-akta i czeka na propozycję cenową."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/014509",
+    "due": "2026-11-15",
+    "paid": "2026-11-19",
+    "amount, PLN": 1618.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Jasuten Budownictwo S.A. is At-risk (health 72.8) mainly because of 6 tickets on payroll days in the last 60 days, with slow first responses on several tickets, even though payroll runs are on time and ZUS declarations are accepted.",
+  "situation": [
+   {
+    "text": "Health score is 72.8, status At-risk, with a 6% chance of notice in the next 90 days. The biggest loss is tickets on payroll days (25th to 5th): 6 in the last 60 days, while normal for this client is 1. The client also sent 2 reminders in the last 60 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Three tickets carry a client reminder saying there was no first reaction or no status. #66008 (JPK file for accounting, incomplete October pay data) was opened 2026-11-05 and closed 2026-11-12. On 2026-11-10 the client wrote that they had already asked twice and the payroll must be ready by the 1st of the month. #66004 (cost file import rejected) was opened 2026-10-26, reminder 2026-10-29, closed 2026-10-31. #66000 was opened 2026-09-11, reminder 2026-09-15, closed 2026-09-17. No ticket was escalated and all are now closed. The data does not show why the first reaction was slow.",
+    "sources": [
+     "#66008",
+     "#66004",
+     "#66000"
+    ]
+   },
+   {
+    "text": "The same problems came back. Two access tickets with identical text (no payroll tab for a new accountant): #66000 and #66003. Two identical how-to questions on printing payslips for the whole company: #65997 and #65998. Two import tickets: #66002 (empty bank transfer file) and #66004. The data does not show why they repeated.",
+    "sources": [
+     "#66000",
+     "#66003",
+     "#65997",
+     "#65998",
+     "#66002",
+     "#66004"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: all four runs from 2026-07 to 2026-10 were on time and every ZUS declaration was accepted. The 2026-07 and 2026-10 runs each had 1 correction after the run. Invoice FV/014509 (1618.0 PLN) was due 2026-11-15 and paid 2026-11-19.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "FV/014509"
+    ]
+   },
+   {
+    "text": "Growth signal: in the call note of 2026-09-12 the client said they plan to use the e-akta module and are waiting for a price proposal. The data does not show whether a proposal was sent. Renewal is on 2027-08-21 with a 9% price list change. The HR and payroll lead is A0681-C3 (since 2025-04-07); the chief accountant is A0681-C2.",
+    "sources": [
+     "M04933",
+     "score",
+     "A0681-C3",
+     "A0681-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#66008",
+    "quote": "Pytaliśmy już dwa razy, a lista płac musi być gotowa do 1. dnia miesiąca.",
+    "meaning": "We have already asked twice, and the payroll must be ready by the 1st day of the month.",
+    "why_it_matters": "Shows the client had to chase a status on a ticket tied to a payroll deadline."
+   },
+   {
+    "source": "#66004",
+    "quote": "nadal czekamy na pierwszą reakcję zespołu wsparcia",
+    "meaning": "We are still waiting for the support team's first reaction.",
+    "why_it_matters": "A second ticket where the client reported no first response, so it is a repeated pattern."
+   },
+   {
+    "source": "#66002",
+    "quote": "Prosimy o pomoc przed wypłatą 5. dnia miesiąca.",
+    "meaning": "Please help us before the payout on the 5th day of the month.",
+    "why_it_matters": "The client ties ticket speed to payout dates, which matches the payroll-day ticket load in the score."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the October payroll close go on your side: which steps needed support help, and how were the JPK file and the cost import resolved in the end?",
+   "What is planned for the coming payroll days (25th to 5th) that you expect to need support on, for example new users, imports or bank files?",
+   "Where do you stand on adding the e-akta module, and what do you need from us, such as a price proposal, to decide?"
+  ],
+  "playbook_note": "Support recovery fits because tickets #66000, #66004 and #66008 had client reminders about missing first reaction or status, and the score shows 6 tickets on payroll days against a normal of 1. The same access, import and how-to issues also came back.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change; the support issues come first.",
+   "Do not promise fix dates or response times before the support lead confirms an owner for each ticket."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13075,
+  "output_tokens": 2779,
+  "cost_usd": 0.0732649,
+  "latency_s": 19.3379092499963,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

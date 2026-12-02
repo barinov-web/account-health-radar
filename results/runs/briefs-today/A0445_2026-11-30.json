@@ -1,0 +1,353 @@
+{
+ "key": "A0445_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0445",
+   "name": "Miroris Inwestycje sp. z o.o.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2020-04-06",
+   "ARR, PLN": 2500,
+   "employees on payroll": 17,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 63.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-08: 8 corrections).",
+     "sources": [
+      "payroll:2026-08"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#57321"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M03192"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-06",
+   "days left": 127,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0445-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0445-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#57313",
+    "opened": "2026-08-21",
+    "closed": "2026-08-24",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#57314",
+    "opened": "2026-08-26",
+    "closed": "2026-08-27",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#57315",
+    "opened": "2026-09-09",
+    "closed": "2026-09-18",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": [
+     {
+      "date": "2026-09-16",
+      "text": "Wracamy do zgłoszenia #57315, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#57316",
+    "opened": "2026-09-11",
+    "closed": "2026-09-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   },
+   {
+    "id": "#57317",
+    "opened": "2026-09-12",
+    "closed": "2026-09-16",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu sierpnia sumy w zestawieniu płac różnią się o 2 100 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": [
+     {
+      "date": "2026-09-15",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #57317."
+     }
+    ]
+   },
+   {
+    "id": "#57318",
+    "opened": "2026-09-13",
+    "closed": "2026-09-14",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   },
+   {
+    "id": "#57319",
+    "opened": "2026-09-21",
+    "closed": "2026-09-22",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#57320",
+    "opened": "2026-10-05",
+    "closed": "2026-10-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#57321",
+    "opened": "2026-10-11",
+    "closed": "2026-10-19",
+    "category": "bug",
+    "escalated": true,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": [
+     {
+      "date": "2026-10-16",
+      "text": "Wracamy do zgłoszenia #57321, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#57322",
+    "opened": "2026-10-16",
+    "closed": "2026-10-18",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#57323",
+    "opened": "2026-11-08",
+    "closed": "2026-11-10",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zasiłek chorobowy wyliczony za krótko. Pracownik był na zwolnieniu przez kilkanaście dni, a w wypłacie jest zasiłek za mniejszą liczbę dni. Prosimy o weryfikację okresu zasiłkowego.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03196",
+    "date": "2026-08-14",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Przy 20 pracownikach kwoty netto w lipcu wyszły nieprawidłowo. Chciałbym ustawić automatyczny eksport przelewów do banku na stałą godzinę."
+   },
+   {
+    "id": "M03192",
+    "date": "2026-10-07",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Według pani dyrektor na paskach widać potrącenia w wysokości, która nie wynika z umów."
+   },
+   {
+    "id": "M03197",
+    "date": "2026-10-17",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Czy zwolnienie z podatku dla młodych jest automatycznie uwzględniane przy naliczaniu zaliczek?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 8,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Miroris Inwestycje is At-risk (health 63.4): payroll errors in the 2026-08 run and slow answers on two tickets, though the 2026-09 and 2026-10 runs had no corrections.",
+  "situation": [
+   {
+    "text": "Health score is 63.4 (At-risk), with a 12% chance of notice in the next 90 days. Renewal is 2027-04-06, 127 days left, and the price list changes by 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-08 payroll run (run date 2026-09-09) had 8 corrections after the run. The 2026-09 and 2026-10 runs had 0 corrections, and ZUS declarations were accepted in all four runs.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "payroll:2026-07"
+    ]
+   },
+   {
+    "text": "The same garnishment error was reported three times: #57313 (opened 2026-08-21), #57315 (2026-09-09) and #57316 (2026-09-11). Ticket #57317 reported a payroll total that differed by 2 100 zł from the client's own figures. The client sent a reminder on #57315 (2026-09-16) and on #57317 (2026-09-15). The data does not show why the garnishment error came back.",
+    "sources": [
+     "#57313",
+     "#57315",
+     "#57316",
+     "#57317"
+    ]
+   },
+   {
+    "text": "Ticket #57321 was an escalated bug: payslip e-mails to employees were not sent for the last two months. It was opened 2026-10-11, the client reminded us on 2026-10-16, and it closed 2026-10-19. The data does not show the cause.",
+    "sources": [
+     "#57321"
+    ]
+   },
+   {
+    "text": "Recent items: the call note of 2026-10-07 records the director saying payslips show deductions that do not follow from the contracts. Tickets #57322 (e-ZLA missing) and #57323 (sick benefit paid for too few days, opened 2026-11-08) were both closed. The data does not show whether the director's point was resolved.",
+    "sources": [
+     "M03192",
+     "#57322",
+     "#57323"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#57315",
+    "quote": "Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń.",
+    "meaning": "The amount deducted from the employee's pay is higher than the amount exempt from deductions allows.",
+    "why_it_matters": "The same garnishment fault appears in three tickets, and the ticket closed 2026-09-18 after a reminder."
+   },
+   {
+    "source": "#57317",
+    "quote": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień.",
+    "meaning": "The lack of an answer is blocking our work on the September settlement.",
+    "why_it_matters": "The client says a slow reply held up their own payroll work."
+   },
+   {
+    "source": "#57321",
+    "quote": "System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona.",
+    "meaning": "The system is not sending employees e-mails with payslips, even though sending is switched on.",
+    "why_it_matters": "This was the escalated bug, and it touches the employee portal and e-files the client pays for."
+   }
+  ],
+  "questions_for_the_call": [
+   "After the 2026-08 corrections, what has changed in how payroll runs for you, and which items do you still check by hand?",
+   "Are garnishment deductions and payslip e-mails working as expected now, and is anything from the director's note of 2026-10-07 still open?",
+   "Who should we call on payroll days, and what would you want checked before the next pay date?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-08 run needed 8 corrections, the garnishment error was reported in several tickets, and two tickets got client reminders. The last two runs were clean, so the call can confirm that this holds and agree on checks before the next payroll.",
+  "avoid": [
+   "Do not say the payroll problems are solved. Two runs without corrections are a good sign, but the 2026-11-08 sick benefit ticket shows payroll questions are still coming in.",
+   "Do not open with the renewal or the 9% price list change. Start with payroll and ticket handling."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13092,
+  "output_tokens": 2554,
+  "cost_usd": 0.0710829,
+  "latency_s": 16.80077925004298,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

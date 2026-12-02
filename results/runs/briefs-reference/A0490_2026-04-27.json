@@ -1,0 +1,196 @@
+{
+ "key": "A0490_2026-04-27",
+ "facts": {
+  "date of the call": "2026-04-27",
+  "account": {
+   "id": "A0490",
+   "name": "Praonia Produkcja sp. z o.o.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Warszawa",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2020-09-18",
+   "ARR, PLN": 5300,
+   "employees on payroll": 40,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": []
+  },
+  "renewal": {
+   "date": "2026-09-18",
+   "days left": 144,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0490-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0490-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#58812",
+    "opened": "2025-12-30",
+    "closed": "2026-01-02",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Naliczenie urlopu dla nowo zatrudnionych. Dla osób zatrudnionych od 17. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego. Prosimy o sprawdzenie reguł.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03522",
+    "date": "2026-01-19",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "Dojdzie nam druga spółka, więc potrzebujemy wspólnego rozliczenia obu firm w jednym miejscu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Praonia Produkcja is healthy (health score 100.0, a 1% chance of notice in the next 90 days). The one thing to raise is the client's January plan to add a second company and run both in one place.",
+  "situation": [
+   {
+    "text": "Health score is 100.0, status Healthy, with a 1% chance of notice in the next 90 days. The score lists no reasons.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll ran on time in each of the four periods from 2025-12 to 2026-03. There were 0 corrections after any run, and every ZUS declaration was accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "On 2026-01-19 the HR and payroll lead wrote that a second company will join and they need both companies settled together in one place. The data does not show whether this has happened or what was agreed since.",
+    "sources": [
+     "M03522",
+     "A0490-C1"
+    ]
+   },
+   {
+    "text": "The account is on the Start plan with 1 licensed user and 40 employees on payroll. It pays for the PPK and leave modules, and ARR is 5300 PLN. A second company would change this setup.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #58812 (leave module) was opened 2025-12-30 and closed 2026-01-02. It reported that new hires starting from the 17th day of the month got a full leave entitlement instead of a proportional one. It was not escalated. The data does not show whether the client confirmed the fix.",
+    "sources": [
+     "#58812"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-09-18, which is 144 days away. The price list changes by 9%.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03522",
+    "quote": "Dojdzie nam druga spółka, więc potrzebujemy wspólnego rozliczenia obu firm w jednym miejscu.",
+    "meaning": "A second company is joining us, so we need a joint payroll for both companies in one place.",
+    "why_it_matters": "This is a stated need that could change the plan, the number of employees and the price. It is the main topic for the call."
+   },
+   {
+    "source": "#58812",
+    "quote": "Dla osób zatrudnionych od 17. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego.",
+    "meaning": "For people hired from the 17th day of the month, the system gave the full leave entitlement instead of a proportional one.",
+    "why_it_matters": "It is the only ticket in the data. Ask whether leave for new hires now calculates correctly, since the client is planning to grow."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and is anything changing in the company?",
+   "What is the status of the second company: when does it join, how many employees will it have, and does it need its own payroll setup?",
+   "Who will decide on moving both companies into one account, and by when?"
+  ],
+  "playbook_note": "Check-in call fits because the account is healthy and nothing dominates. The facts are small: a January message about a second company, one closed leave ticket, and a renewal 144 days away. A check-in with the main contact is the right way to learn what changed and to record it in the CRM.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal. Learn the second-company plans first.",
+   "Do not promise that one account for both companies is possible, or give a price for it, before the facts about the plan are checked."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10590,
+  "output_tokens": 1739,
+  "cost_usd": 0.018452800000000002,
+  "latency_s": 13.08424279204337,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

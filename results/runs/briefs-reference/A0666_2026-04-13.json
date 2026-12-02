@@ -1,0 +1,250 @@
+{
+ "key": "A0666_2026-04-13",
+ "facts": {
+  "date of the call": "2026-04-13",
+  "account": {
+   "id": "A0666",
+   "name": "Praenbor Transport S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Tarnów",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2021-07-12",
+   "ARR, PLN": 3100,
+   "employees on payroll": 14,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 41.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 48,
+   "reasons": [
+    {
+     "label": "Employees on payroll",
+     "points lost": 16.4,
+     "fact": "14 employees on the payroll, 18 thirteen weeks ago (-22%; similar companies in the sector: +6%).",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 13.1,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 9); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Invoices overdue",
+     "points lost": 13.0,
+     "fact": "Invoice FV/014170 (due 2026-03-15) still unpaid: 29 days after the due date.",
+     "sources": [
+      "FV/014170"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M04806"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 4.5,
+     "fact": "Renewal on 2026-07-12, in 90 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-12",
+   "days left": 90,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0666-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0666-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#65443",
+    "opened": "2026-01-27",
+    "closed": "2026-01-28",
+    "category": "integration",
+    "escalated": false,
+    "text": "Integracja z bankiem nie pobiera potwierdzeń. Przelewy wychodzą, ale status zapłaty wynagrodzeń nie wraca do systemu. Chcemy widzieć potwierdzenia przy listach.",
+    "reminders": []
+   },
+   {
+    "id": "#65444",
+    "opened": "2026-03-03",
+    "closed": "2026-03-05",
+    "category": "bug",
+    "escalated": false,
+    "text": "Zła data na wydruku raportu. W nagłówku okresu na wydruku raportu kosztów wyświetla się data poprzedniego miesiąca. Dotyczy wszystkich wydruków z ostatnich dni.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04808",
+    "date": "2026-03-17",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M04806",
+    "date": "2026-04-11",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "price"
+    ],
+    "text": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-26",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/014170",
+    "due": "2026-03-15",
+    "paid": null,
+    "amount, PLN": 252.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Praenbor Transport is At-risk (health 41, a 48% chance of notice in the next 90 days): the owner wrote that the HR budget was cut and the subscription no longer fits, with renewal on 2026-07-12.",
+  "situation": [
+   {
+    "text": "On 2026-04-11 the owner e-mailed that this year's HR department budget was reduced and the subscription does not fit in it. This is the only message on price in the last 90 days.",
+    "sources": [
+     "M04806",
+     "A0666-C2"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-12, 90 days away, with a 9% price list change. The plan is Start (ARR 3100 PLN) with PPK and employee portal modules.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Invoice FV/014170 (252.0 PLN, due 2026-03-15) is still unpaid, 29 days after the due date. The data does not show why.",
+    "sources": [
+     "FV/014170",
+     "score"
+    ]
+   },
+   {
+    "text": "The company has 14 employees on payroll, down from 18 thirteen weeks ago (-22%; similar companies in the sector: +6%). Logins are 4 a week in the last 4 weeks, against 9 in the 12 weeks before. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The service itself ran without problems. Payroll runs from 2025-12 to 2026-03 were on time, with 0 corrections and ZUS declarations accepted. Both tickets (#65443 bank integration, #65444 wrong date on a report printout) were closed within 2 days. The HR and payroll lead gave an NPS of 10 on 2026-03-17.",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "#65443",
+     "#65444",
+     "M04808"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04806",
+    "quote": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści.",
+    "meaning": "This year's HR department budget has been reduced and the subscription does not fit in it.",
+    "why_it_matters": "It is a budget reason from the owner, close to renewal, and it points to the value review playbook. The decision maker is the owner."
+   }
+  ],
+  "questions_for_the_call": [
+   "What budget amount or limit does the HR department have this year, and what would the subscription need to fit in it?",
+   "What is your plan for the renewal on 2026-07-12: keep the current plan, change the modules, or look at other options?",
+   "What is the status of invoice FV/014170, and who handles its payment on your side?"
+  ],
+  "playbook_note": "The playbook \"Value review before renewal\" fits because the owner raised budget and price in writing 90 days before renewal, and a 9% price list change applies. Use their own data (payroll runs, 14 employees, PPK and portal modules, solved tickets) to discuss options for term, modules and payment schedule.",
+  "avoid": [
+   "Do not promise a discount or a price on the call; any discount needs approval.",
+   "Do not turn the call into a payment demand for FV/014170; ask about it as one question and do not assume a reason for the delay."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11358,
+  "output_tokens": 1138,
+  "cost_usd": 0.0125196,
+  "latency_s": 8.472655582998414,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

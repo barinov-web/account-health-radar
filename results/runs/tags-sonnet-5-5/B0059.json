@@ -1,0 +1,190 @@
+{
+ "batch": "B0059",
+ "ids": [
+  "M01611",
+  "M01614",
+  "M01615",
+  "M01616",
+  "M01617",
+  "M01621",
+  "M01622",
+  "M01623",
+  "M01624",
+  "M01625",
+  "M01619",
+  "M01626",
+  "M01627",
+  "M01628",
+  "M01629",
+  "M01630",
+  "M01620",
+  "M01631",
+  "M01632",
+  "M01638",
+  "M01633",
+  "M01634",
+  "M01637",
+  "M01635",
+  "M01636"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M01611",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01614",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01615",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01616",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01617",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01621",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01622",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01623",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01624",
+    "topics": []
+   },
+   {
+    "id": "M01625",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01619",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01626",
+    "topics": []
+   },
+   {
+    "id": "M01627",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01628",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01629",
+    "topics": [
+     "praise",
+     "training"
+    ]
+   },
+   {
+    "id": "M01630",
+    "topics": []
+   },
+   {
+    "id": "M01620",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01631",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01632",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01638",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01633",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01634",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01637",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01635",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01636",
+    "topics": [
+     "training"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11057,
+  "output_tokens": 500,
+  "cost_usd": 0.0418452,
+  "latency_s": 4.277820291987155,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

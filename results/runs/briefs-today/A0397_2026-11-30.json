@@ -1,0 +1,227 @@
+{
+ "key": "A0397_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0397",
+   "name": "Toromon Logistyka S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Opole",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2022-01-26",
+   "ARR, PLN": 4100,
+   "employees on payroll": 28,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 24.0,
+     "fact": "Invoice FV/008431 (due 2026-08-15) paid late: 53 days after the due date.",
+     "sources": [
+      "FV/008431"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.0,
+     "fact": "Renewal on 2027-01-26, in 57 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-26",
+   "days left": 57,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0397-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0397-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#55512",
+    "opened": "2026-08-02",
+    "closed": "2026-08-04",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02844",
+    "date": "2026-10-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Pracownik złożył wypowiedzenie umowy o pracę, proszę o wskazówkę, jak wygenerować świadectwo pracy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/008431",
+    "due": "2026-08-15",
+    "paid": "2026-10-07",
+    "amount, PLN": 369.0
+   },
+   {
+    "id": "FV/008434",
+    "due": "2026-11-15",
+    "paid": "2026-11-17",
+    "amount, PLN": 360.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Toromon Logistyka is At-risk (health 66.5), mainly because invoices are paid late, with renewal on 2027-01-26 and a 9% price list change ahead.",
+  "situation": [
+   {
+    "text": "Health score is 66.5 (At-risk) with a 10% chance of notice in the next 90 days. The biggest loss, 24.0 points, is for overdue invoices.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Invoice FV/008431 (369.0 PLN, due 2026-08-15) was paid on 2026-10-07, 53 days after the due date. Invoice FV/008434 (360.0 PLN, due 2026-11-15) was paid on 2026-11-17. The data does not show why payments are late.",
+    "sources": [
+     "FV/008431",
+     "FV/008434",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-26, in 57 days, with a 9% price list change. The account is on the Start plan, ARR 4100 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The product side looks stable. Payroll runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "No meetings were held in the last 12 months. The last contacts were practical support questions: a PPK ticket (2026-08-02, closed 2026-08-04) and an e-mail from the HR and payroll lead on 2026-10-18 about generating a work certificate. Neither mentions price, invoices or another tool.",
+    "sources": [
+     "score",
+     "#55512",
+     "M02844",
+     "A0397-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02844",
+    "quote": "proszę o wskazówkę, jak wygenerować świadectwo pracy",
+    "meaning": "Please give me a hint on how to generate a work certificate.",
+    "why_it_matters": "This is the client's latest message. It shows the HR lead uses the product for routine tasks and asks for help with it. It says nothing about invoices or renewal."
+   },
+   {
+    "source": "#55512",
+    "quote": "W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK.",
+    "meaning": "There is no field in the employee card for the date the PPK agreement was signed.",
+    "why_it_matters": "It is the only ticket in the data, and it was closed within two days. It gives a neutral way to check that product questions are being answered."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who handles invoice payment at Toromon, and how does an invoice get approved and paid?",
+   "What happened with FV/008431 between the due date 2026-08-15 and the payment on 2026-10-07? Was there a missing detail, a wrong address or a budget decision?",
+   "What do you plan for the renewal on 2027-01-26, and who will decide on it?"
+  ],
+  "playbook_note": "Billing check fits because the invoices are paid late and nothing else in the data points to price or another tool. Payroll runs are on time and the recent messages are only how-to questions. The 9% price list change is a fact to be aware of, but the client has not raised it.",
+  "avoid": [
+   "Do not assume the cause of the late payments (for example budget or a new accountant). The data does not show it, so ask.",
+   "Do not treat the employee's resignation mentioned in the 2026-10-18 e-mail as a sign the client is leaving. It is a routine HR task in the client's own company."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10967,
+  "output_tokens": 1895,
+  "cost_usd": 0.0559929,
+  "latency_s": 14.458600624988321,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "key": "A0379_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0379",
+   "name": "Jasilrin Sady sp. z o.o.",
+   "size": "mid",
+   "sector": "Agriculture & food",
+   "city": "Radom",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2020-10-26",
+   "ARR, PLN": 22100,
+   "employees on payroll": 211,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 12.0,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.7.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 6.3,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 3 tickets about imports in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 6.2,
+     "fact": "11 logins a week in the last 4 weeks (the 12 weeks before: 17); 1.5 of 3 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-10-26",
+   "days left": 330,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0379-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0379-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#54972",
+    "opened": "2026-08-18",
+    "closed": "2026-08-21",
+    "category": "bug",
+    "escalated": false,
+    "text": "Komunikat o błędzie przy otwarciu zestawienia. Przy wejściu w zestawienie kosztów pojawia się okno z kodem błędu i trzeba się wylogować. Zgłaszamy to po raz pierwszy.",
+    "reminders": []
+   },
+   {
+    "id": "#54973",
+    "opened": "2026-09-02",
+    "closed": "2026-09-03",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#54974",
+    "opened": "2026-09-03",
+    "closed": "2026-09-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 322 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#54975",
+    "opened": "2026-09-05",
+    "closed": "2026-09-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 320 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#54976",
+    "opened": "2026-09-06",
+    "closed": "2026-09-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#54977",
+    "opened": "2026-09-08",
+    "closed": "2026-09-10",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 316 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#54978",
+    "opened": "2026-11-02",
+    "closed": "2026-11-04",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 15% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#54979",
+    "opened": "2026-11-02",
+    "closed": "2026-11-05",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Plik PIT-11 dla 241 osób nie otwiera się. Pobrany zbiorczy plik z formularzami nie otwiera się w czytniku. Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "reminders": []
+   },
+   {
+    "id": "#54980",
+    "opened": "2026-11-03",
+    "closed": "2026-11-04",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   },
+   {
+    "id": "#54981",
+    "opened": "2026-11-04",
+    "closed": "2026-11-10",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 238 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": [
+     {
+      "date": "2026-11-08",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#54982",
+    "opened": "2026-11-17",
+    "closed": "2026-11-21",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 221 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": [
+     {
+      "date": "2026-11-20",
+      "text": "Wracamy do zgłoszenia #54982, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#54983",
+    "opened": "2026-11-28",
+    "closed": null,
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02721",
+    "date": "2026-10-02",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Klient dopytywał, czy przed końcem stycznia dostanie w systemie gotowy PIT-4R w nowym wzorze."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/008085",
+    "due": "2026-10-15",
+    "paid": "2026-10-19",
+    "amount, PLN": 2108.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Jasilrin Sady is At-risk (health 69.5): payroll runs are clean, but tickets on payroll days are above normal and the client has twice chased for a reply.",
+  "situation": [
+   {
+    "text": "Health score is 69.5 (At-risk), with an 8% chance of notice in the next 90 days. The biggest loss is tickets on payroll days: 5 in the last 60 days, against a normal 1.7 for this client.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll output itself is stable. Runs for 2026-07 to 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. The problem is support and tooling, not the payroll result.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The client chased for a reply twice. On 2026-11-08 they said on #54981 that nobody had responded and asked to pass the case to a decision-maker. On 2026-11-20 they asked on #54982 for a first reply. Both tickets were later closed (2026-11-10 and 2026-11-21). The data does not show why the replies were slow.",
+    "sources": [
+     "#54981",
+     "#54982",
+     "score"
+    ]
+   },
+   {
+    "text": "Imports keep failing: absence data did not load from the file on #54980 (2026-11-03) and again on #54983 (2026-11-28). #54983 is still open and not escalated. Earlier, hours import from the time recorder failed on #54975 and #54977. There were 3 tickets about imports in the last 60 days.",
+    "sources": [
+     "#54980",
+     "#54983",
+     "#54975",
+     "#54977",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is down: 11 logins a week in the last 4 weeks (17 in the 12 weeks before), with 1.5 of 3 licensed users active per week. The data does not show why. A ZUS contribution mismatch of 15% was also raised on #54978 (2026-11-02).",
+    "sources": [
+     "score",
+     "#54978"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#54981",
+    "quote": "Prosimy o przekazanie sprawy osobie decyzyjnej.",
+    "meaning": "We ask that the case be passed to a decision-maker.",
+    "why_it_matters": "The client asked for escalation after no reply on the payroll component mapping. Ask who they mean and what is still unresolved."
+   },
+   {
+    "source": "#54982",
+    "quote": "Wracamy do zgłoszenia #54982, które nadal jest otwarte.",
+    "meaning": "We are coming back to ticket #54982, which is still open.",
+    "why_it_matters": "This is the second reminder in 60 days about a ticket without a first reply. Check what the client actually received."
+   },
+   {
+    "source": "M02721",
+    "quote": "czy przed końcem stycznia dostanie w systemie gotowy PIT-4R",
+    "meaning": "Whether before the end of January they will get a ready PIT-4R in the system.",
+    "why_it_matters": "This is a stated client need with a date (call note from 2026-10-02). Find out the current status internally before the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which open problems matter most to you right now, and what is the next payroll date you need them solved before?",
+   "On the absence file import (#54983) and the earlier hours imports, what file or source are you loading, and what happens on your side while it does not work?",
+   "Who should we call on payroll days, and who on your side decides about escalations like the one you asked for on #54981?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets pile up on payroll days (5 against a normal 1.7), imports keep failing, and the client has chased twice. ZUS declarations were accepted and runs had 0 corrections, so the focus is who to call on payroll days and a checked test run before the next payroll. The playbook does not add a decision-maker call.",
+  "avoid": [
+   "Do not promise a fix date for ticket #54983 or a PIT-4R delivery date before a payroll specialist and product have confirmed them.",
+   "Do not bring up the price list change or the renewal on this call; the open tickets come first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12936,
+  "output_tokens": 2702,
+  "cost_usd": 0.0719389,
+  "latency_s": 19.083898665965535,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

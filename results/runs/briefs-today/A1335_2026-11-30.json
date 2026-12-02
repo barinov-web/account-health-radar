@@ -1,0 +1,254 @@
+{
+ "key": "A1335_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1335",
+   "name": "Linanbor Partners sp. z o.o.",
+   "size": "small",
+   "sector": "Professional services",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2026-01-04",
+   "ARR, PLN": 3500,
+   "employees on payroll": 23,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 19.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 85,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: ending the contract (1).",
+     "sources": [
+      "M09593"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 1 paid module used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 10.2,
+     "fact": "3 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 4.0,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 2); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 15.4,
+     "fact": "Renewal on 2027-01-04, in 35 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-04",
+   "days left": 35,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A1335-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1335-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#89018",
+    "opened": "2026-11-27",
+    "closed": "2026-11-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#89019",
+    "opened": "2026-11-28",
+    "closed": null,
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09595",
+    "date": "2026-09-13",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 9
+   },
+   {
+    "id": "M09593",
+    "date": "2026-11-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "ending the contract"
+    ],
+    "text": "Ile miesięcy wcześniej trzeba powiadomić Was o rezygnacji?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027697",
+    "due": "2026-09-15",
+    "paid": "2026-09-23",
+    "amount, PLN": 297.0
+   },
+   {
+    "id": "FV/027699",
+    "due": "2026-11-15",
+    "paid": "2026-11-21",
+    "amount, PLN": 306.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "At-risk account (health 19.4, an 85% chance of notice in the next 90 days): the HR and payroll lead asked about the notice period on 2026-11-18, the paid leave module is unused, and renewal is on 2027-01-04 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "The health score is 19.4 (At-risk), with an 85% chance of notice in the next 90 days. The biggest loss of points comes from message topics: ending the contract.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-11-18 the HR and payroll lead e-mailed asking how many months in advance Linanbor must give notice of resignation. The data does not show why they ask or whether they have decided anything.",
+    "sources": [
+     "M09593"
+    ]
+   },
+   {
+    "text": "The only paid module, leave, was not used in the last 4 weeks (0 of 1). Only 3 of 8 onboarding steps are finished. There is 1 licensed user, and 0.5 of 1 licensed user was active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-04, with a 9% price list change. The client is served through an accounting office. Two invoices were paid late: FV/027697 (due 2026-09-15, paid 2026-09-23) and FV/027699 (due 2026-11-15, paid 2026-11-21).",
+    "sources": [
+     "score",
+     "FV/027697",
+     "FV/027699"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and accepted ZUS declarations. Ticket #89018 (how-to question on the seniority allowance) was closed on 2026-11-28. Ticket #89019 (ZUS payer data change rejected over an address field error) is still open.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#89018",
+     "#89019"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09593",
+    "quote": "Ile miesięcy wcześniej trzeba powiadomić Was o rezygnacji?",
+    "meaning": "How many months in advance do we have to notify you about resignation?",
+    "why_it_matters": "It is the only message about ending the contract. It came 47 days before... the renewal date of 2027-01-04, so the notice terms matter for the call."
+   },
+   {
+    "source": "#89019",
+    "quote": "Czy możemy go poprawić w programie?",
+    "meaning": "Can we correct it in the program?",
+    "why_it_matters": "The ZUS ticket is still open and the client is waiting for an answer on how to fix the rejected document."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is behind your question of 2026-11-18 about the notice period, and has any decision been made about the renewal on 2027-01-04?",
+   "Who decides on the renewal, and can that person join a call about the 9% price list change?",
+   "How does your team use the leave module today, and which of the 5 unfinished onboarding steps would help you most to finish first?"
+  ],
+  "playbook_note": "The Adoption plan fits because the one paid module (leave) was not used in the last 4 weeks and only 3 of 8 onboarding steps are finished. The playbook also adds a call with the decision-maker, which matters because the owner is a contact and renewal is on 2027-01-04.",
+  "avoid": [
+   "Do not treat the question about notice as a confirmed decision to leave: the data does not show the reason or a decision.",
+   "Do not leave the open ZUS ticket #89019 out of the call, and do not bring up the late invoices as the main topic."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11313,
+  "output_tokens": 1271,
+  "cost_usd": 0.0511369,
+  "latency_s": 9.339193624968175,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

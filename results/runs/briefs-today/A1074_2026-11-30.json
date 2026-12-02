@@ -1,0 +1,304 @@
+{
+ "key": "A1074_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1074",
+   "name": "Linentis Market sp. k.",
+   "size": "mid",
+   "sector": "Retail",
+   "city": "Warszawa",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2021-03-28",
+   "ARR, PLN": 16800,
+   "employees on payroll": 193,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 1 escalated in the last 60 days; 2 reminders from the client in the last 60 days.",
+     "sources": [
+      "#80396"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 6.0,
+     "fact": "4 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.7.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-28",
+   "days left": 118,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1074-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1074-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#80389",
+    "opened": "2026-09-05",
+    "closed": "2026-09-07",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#80390",
+    "opened": "2026-09-28",
+    "closed": "2026-10-01",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za wrzesień.",
+    "reminders": []
+   },
+   {
+    "id": "#80391",
+    "opened": "2026-10-09",
+    "closed": "2026-10-10",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#80392",
+    "opened": "2026-10-28",
+    "closed": "2026-10-29",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 2. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#80393",
+    "opened": "2026-10-30",
+    "closed": "2026-11-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": [
+     {
+      "date": "2026-11-02",
+      "text": "Wracamy do zgłoszenia #80393, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#80394",
+    "opened": "2026-11-01",
+    "closed": "2026-11-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#80395",
+    "opened": "2026-11-16",
+    "closed": "2026-11-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku listopada. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#80396",
+    "opened": "2026-11-18",
+    "closed": null,
+    "category": "PPK",
+    "escalated": true,
+    "text": "Zmiana wysokości wpłaty PPK pracownika. Kilka osób złożyło oświadczenie o obniżeniu wpłaty do PPK. Prosimy o instrukcję, od kiedy zmiana zadziała w listach płac.",
+    "reminders": [
+     {
+      "date": "2026-11-25",
+      "text": "Zgłosiliśmy ten problem tydzień temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#80397",
+    "opened": "2026-11-28",
+    "closed": null,
+    "category": "leave module",
+    "escalated": false,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07877",
+    "date": "2026-09-15",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej, a przecież prowadzimy ją u Was.",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M07873",
+    "date": "2026-09-28",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Linentis Market is At-risk (health 69.8) because the PPK ticket #80396 is still open and escalated, and the client has sent reminders, while payroll runs and ZUS declarations have been clean.",
+  "situation": [
+   {
+    "text": "Ticket #80396 (PPK, a lower employee contribution after several people filed declarations) was opened on 2026-11-18. It is still open and escalated. On 2026-11-25 the client wrote again and asked for the case to go to a decision-maker. This is the main reason for the score, which lost 24.0 points on slow tickets.",
+    "sources": [
+     "#80396",
+     "score"
+    ]
+   },
+   {
+    "text": "A new ticket, #80397 (a new employee has no leave limit and cannot submit a request), was opened on 2026-11-28 and is still open.",
+    "sources": [
+     "#80397"
+    ]
+   },
+   {
+    "text": "The leave module is a repeat topic. #80391 (closed 2026-10-10) and #80393 (closed 2026-11-03) have the same text about extra leave for people with a disability certificate. The client sent a reminder on 2026-11-02 on #80393 asking for a first answer. The data does not show why the question came back.",
+    "sources": [
+     "#80391",
+     "#80393",
+     "#80397"
+    ]
+   },
+   {
+    "text": "Support load clusters around payroll days. There were 4 tickets on payroll days (25th to 5th) in the last 60 days, against a normal of 1.7 for this client. Tickets #80392 (empty bank transfer file) and #80394 (expired PUE ZUS certificate) were each closed within a day or so.",
+    "sources": [
+     "score",
+     "#80392",
+     "#80394"
+    ]
+   },
+   {
+    "text": "The payroll itself is stable. The runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. The HR and payroll lead gave an NPS of 10 on 2026-09-15, and a call note from 2026-09-28 says the client told two industry contacts about us. Renewal is on 2027-03-28 with a 9% price list change, and the score shows an 8% chance of notice in the next 90 days.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M07877",
+     "M07873",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#80396",
+    "quote": "Zgłosiliśmy ten problem tydzień temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a week ago and no one has contacted us since.",
+    "why_it_matters": "It is the client's own statement, in the 2026-11-25 reminder, that the escalated PPK ticket has had no reply. Check the real status before the call."
+   },
+   {
+    "source": "#80397",
+    "quote": "Prosimy o ustawienie od dnia zatrudnienia.",
+    "meaning": "Please set it up from the employment start date.",
+    "why_it_matters": "The newest open ticket, from 2026-11-28, blocks a new employee from submitting a leave request."
+   },
+   {
+    "source": "M07877",
+    "quote": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej",
+    "meaning": "The external auditor praised the order in our HR documentation.",
+    "why_it_matters": "The client sees real value in the HR records kept in the product. This gives a base to build on when support is fixed."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the exact effect of the open PPK ticket #80396 on your payroll lists, and by what date do you need the answer?",
+   "Which leave-module cases are still open for you now (the new employee without a limit, extra leave for people with a disability certificate), and what do you need to be able to close them?",
+   "Who on your side should be the one contact for open tickets, and who should be involved if a case needs a decision-maker?"
+  ],
+  "playbook_note": "Support recovery fits because the facts match its trigger: an escalated PPK ticket has stayed open, the client has sent reminders, and a second ticket is now open. Payroll runs and ZUS declarations are not the problem. The first step is to get a status and an owner for each open ticket, so you can tell the client what will be solved and by when.",
+  "avoid": [
+   "Do not promise a solution date for #80396 or #80397 before the support lead has confirmed the status and an owner for each ticket.",
+   "Do not bring up the renewal or the 9% price list change on this call. The open tickets are the topic."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12288,
+  "output_tokens": 2500,
+  "cost_usd": 0.0673269,
+  "latency_s": 19.64463950000936,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

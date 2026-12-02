@@ -1,0 +1,337 @@
+{
+ "key": "A1306_2026-05-04",
+ "facts": {
+  "date of the call": "2026-05-04",
+  "account": {
+   "id": "A1306",
+   "name": "Linenrin Spedycja S.A.",
+   "size": "mid",
+   "sector": "Transport & logistics",
+   "city": "Katowice",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2025-10-23",
+   "ARR, PLN": 7600,
+   "employees on payroll": 81,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 57.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 19,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 29.3,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 14); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "New contact person",
+     "points lost": 7.2,
+     "fact": "A new HR/payroll lead since 2026-04-13 (21 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A1306-C3"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 7.2,
+     "fact": "Topics in the last 90 days of messages: new contact person (2).",
+     "sources": [
+      "M09473",
+      "M09474"
+     ]
+    },
+    {
+     "label": "Growth",
+     "points lost": -1.3,
+     "fact": "Growth: employees +7% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-10-23",
+   "days left": 172,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1306-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-04-13",
+    "until": null
+   },
+   {
+    "id": "A1306-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1306-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-04-13"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88549",
+    "opened": "2026-01-08",
+    "closed": "2026-01-16",
+    "category": "PIT forms",
+    "escalated": true,
+    "text": "Drugi PIT-11 dla zleceniobiorcy. System wygenerował dla jednej osoby dwa formularze, bo miała umowę o pracę i zlecenie. Czy tak ma być?",
+    "reminders": [
+     {
+      "date": "2026-01-11",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #88549 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#88550",
+    "opened": "2026-02-01",
+    "closed": "2026-02-03",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Zgłoszenie ZUS ZUA nie zostało przyjęte. Zgłoszenie nowego pracownika do ubezpieczeń wróciło ze statusem błędu. Prosimy o wskazanie, które dane trzeba poprawić.",
+    "reminders": []
+   },
+   {
+    "id": "#88551",
+    "opened": "2026-02-08",
+    "closed": "2026-02-10",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Naliczenie urlopu dla nowo zatrudnionych. Dla osób zatrudnionych od 13. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego. Prosimy o sprawdzenie reguł.",
+    "reminders": []
+   },
+   {
+    "id": "#88552",
+    "opened": "2026-02-14",
+    "closed": "2026-02-28",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Błąd w raporcie ZUS RCA. Raport imienny dla jednego pracownika zawiera zły kod tytułu ubezpieczenia. Chcemy go poprawić przed terminem, czyli do 15. dnia miesiąca.",
+    "reminders": [
+     {
+      "date": "2026-02-18",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za luty."
+     }
+    ]
+   },
+   {
+    "id": "#88553",
+    "opened": "2026-02-20",
+    "closed": "2026-02-21",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Nadgodziny bez dodatku w wypłacie. Dodatek za nadgodziny w dni robocze nie został doliczony części pracowników produkcji. Potrzebujemy korekty przed wysłaniem przelewów.",
+    "reminders": []
+   },
+   {
+    "id": "#88554",
+    "opened": "2026-02-28",
+    "closed": "2026-03-01",
+    "category": "bug",
+    "escalated": false,
+    "text": "Zła data na wydruku raportu. W nagłówku okresu na wydruku raportu kosztów wyświetla się data poprzedniego miesiąca. Dotyczy wszystkich wydruków z ostatnich dni.",
+    "reminders": []
+   },
+   {
+    "id": "#88555",
+    "opened": "2026-03-08",
+    "closed": "2026-03-10",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09471",
+    "date": "2026-03-09",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Kadrowa wspomniała, że rozliczenie płac zajmuje jej teraz o połowę mniej czasu."
+   },
+   {
+    "id": "M09473",
+    "date": "2026-04-06",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Zastąpiłam w dziale kadr koleżankę, która poszła na urlop wychowawczy, i to ja będę teraz Państwa kontaktem."
+   },
+   {
+    "id": "M09474",
+    "date": "2026-05-02",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027359",
+    "due": "2026-01-15",
+    "paid": "2026-01-19",
+    "amount, PLN": 624.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Linenrin Spedycja is At-risk (health 57.5, a 19% chance of notice in the next 90 days) mainly because logins have dropped and the payroll contact has changed, possibly twice.",
+  "situation": [
+   {
+    "text": "Product use has dropped. There were 5 logins a week in the last 4 weeks, against 14 in the 12 weeks before. On average 1.2 of 2 licensed users were active per week. This is the biggest loss of points in the score (29.3). The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The contact person has changed. A new HR and payroll lead has been on record since 2026-04-13, and the previous lead's role ended that day. On 2026-04-06 the new lead wrote that she replaced a colleague who went on parental leave and would be the contact. A hand-over or training is on record.",
+    "sources": [
+     "A1306-C3",
+     "A1306-C1",
+     "M09473",
+     "score"
+    ]
+   },
+   {
+    "text": "A second change may be under way. On 2026-05-02 the HR and payroll lead wrote that the person who had been writing about payroll no longer works there, and that someone from management will handle these matters. The data does not say who that person is, or whether it means the new lead or the earlier one.",
+    "sources": [
+     "M09474",
+     "A1306-C3"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The runs for 2025-12, 2026-01, 2026-02 and 2026-03 were all on time, with 0 corrections after the run and ZUS declarations accepted. The latest run, for 2026-03, was on 2026-04-09. In a call note dated 2026-03-09, the HR person at the time said payroll takes much less time now.",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "M09471"
+    ]
+   },
+   {
+    "text": "Support history from January to March covered PIT-11, ZUS ZUA and RCA, leave accrual, overtime pay, a report print date and minimum pay for a part-time employee. Two tickets were escalated: #88549 and #88552. One invoice, FV/027359 (624.0 PLN), was paid 2026-01-19 against a due date of 2026-01-15. Renewal is 2026-10-23, with a 9% price list change.",
+    "sources": [
+     "#88549",
+     "#88550",
+     "#88551",
+     "#88552",
+     "#88553",
+     "#88554",
+     "#88555",
+     "FV/027359",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09474",
+    "quote": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu.",
+    "meaning": "The person who has so far written to you about payroll no longer works with us, so someone from management will handle these matters.",
+    "why_it_matters": "It is the latest message, dated 2026-05-02. The payroll contact may be changing again, and the new owner of the account is not named."
+   },
+   {
+    "source": "M09473",
+    "quote": "Zastąpiłam w dziale kadr koleżankę, która poszła na urlop wychowawczy, i to ja będę teraz Państwa kontaktem.",
+    "meaning": "I replaced a colleague in HR who went on parental leave, and I will now be your contact.",
+    "why_it_matters": "It confirms the new lead's role and start. The onboarding steps depend on it."
+   },
+   {
+    "source": "M09471",
+    "quote": "rozliczenie płac zajmuje jej teraz o połowę mniej czasu",
+    "meaning": "payroll processing now takes her half the time.",
+    "why_it_matters": "This is the value the client reported before the contact change. It is a starting point for talking about value with the new people."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who is handling payroll in your company now, and who from management will be our contact going forward?",
+   "How are the two licensed users working in the system at the moment, and does anyone else need access?",
+   "What does the setup of pay components, the ZUS connection and the leave and PPK modules look like for the new people, and what would they like to go through together?"
+  ],
+  "playbook_note": "The playbook is New contact onboarding. It fits because a new HR and payroll lead has been on record since 2026-04-13, which is inside the playbook's window of a new lead in the last 120 days. The message of 2026-05-02 makes the \"who else should get updates\" step more important.",
+  "avoid": [
+   "Do not assume who the contact is. Confirm the name and role of the person taking over before you go into setup details.",
+   "Do not bring up the old tickets, the late invoice or the price list change as the main topic. The data does not show them as the current issue."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12539,
+  "output_tokens": 2604,
+  "cost_usd": 0.0272977,
+  "latency_s": 18.87468449998414,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

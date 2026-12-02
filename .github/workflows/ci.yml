@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install (no keys)
+        run: pip install -c constraints.txt -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests
+      - name: Unit tests
+        run: pytest -q
+      - name: Synthetic data matches the seed
+        run: ahr generate --check
+      - name: Replay the topic tagger, the held-out test, the briefs and QBR drafts; quality bar
+        run: |
+          ahr tag --brain replay --replay-from tags-haiku-5-5 --run tags-replay-check
+          ahr test --tags tags-replay-check --name replay-check --model final --check-against final --compare-tags keywords tags-sonnet-5-5 none --min-recall-30d 0.6 --min-lift 4
+          ahr briefs --set reference --brain replay --replay-from briefs-reference
+          ahr briefs --set today --brain replay --replay-from briefs-today
+          ahr qbr --brain replay --replay-from qbr
+      - name: Weekly run (CRM payloads, alerts, digest) and the demo build
+        run: |
+          ahr score
+          ahr build-site
+      - name: Committed demo data is up to date
+        run: git diff --exit-code site/data

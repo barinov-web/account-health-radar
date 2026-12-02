@@ -1,0 +1,142 @@
+{
+ "key": "A0186_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Torenmar Handel sp. z o.o.",
+   "size": "large",
+   "sector": "Retail",
+   "plan": "Enterprise",
+   "client since": "2023-04-12"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 1341,
+    "employees on payroll now": 1400,
+    "licensed users": 5,
+    "active users per week, first quarter": 4.3,
+    "active users per week, last quarter": 4.5
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 63,
+    "tickets on payroll days (25th to 5th)": 34,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 15
+     },
+     {
+      "type": "user access",
+      "tickets": 8
+     },
+     {
+      "type": "payroll calculation",
+      "tickets": 7
+     }
+    ]
+   },
+   "NPS answers": [],
+   "Topics the client raised": [
+    {
+     "topic": "invoices",
+     "messages": 2
+    },
+    {
+     "topic": "positive feedback",
+     "messages": 2
+    },
+    {
+     "topic": "price",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Torenmar Handel finished without problems, and all 12 ZUS declarations were accepted. The three modules you pay for (PPK, leave and the employee portal) were all in use in the last quarter. Support questions clustered around payroll days and around how-to and user access topics, and that is where we suggest focusing next.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably from November 2025 to October 2026. All 12 payroll runs finished without problems, and all 12 ZUS declarations were accepted. This held while the number of employees on payroll grew from 1341 to 1400.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "You are using everything you pay for. PPK, leave and the employee portal were all in use in the last quarter, and none of the paid modules sat idle. On average, 4.5 of your 5 licensed users were active each week in the last quarter, compared with 4.3 in the first quarter.",
+    "table_rows": [
+     "Modules",
+     "People and users"
+    ]
+   },
+   {
+    "text": "Support closed tickets at a steady pace: the median time to close a ticket was 2.0 days across 63 tickets. You also sent us positive feedback in 2 messages, which we appreciate.",
+    "table_rows": [
+     "Support"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Support requests concentrate in the busiest payroll period. 34 of 63 tickets came on payroll days (the 25th to the 5th), when your team has the least time to wait. We should look at which of these tickets could be answered before the payroll period starts.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "The most common tickets were how-to questions (15), user access (8) and payroll calculation (7). The how-to and access tickets suggest that short guides or a refresher session for your payroll team could reduce them. The payroll calculation tickets are worth reviewing together to see whether they share a cause.",
+    "table_rows": [
+     "Support",
+     "People and users"
+    ]
+   },
+   {
+    "text": "We have no NPS answers from your team for this period, so we cannot yet compare your satisfaction with the service over time. In your messages you raised invoices (2 messages) and price (1 message). We will pass these to the right team, and we do not cover them in this review.",
+    "table_rows": [
+     "Support"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Reduce how-to and user access tickets from the 15 and 8 seen over the last 12 months, by agreeing on a short guide or training session for your payroll team in the first month. We will check the ticket types in the Support table at the next review.",
+   "Keep all payroll runs finished without problems and all ZUS declarations accepted, as in this period, as your headcount stays around 1400.",
+   "Cut the number of tickets raised on payroll days (25th to 5th) compared with the 34 seen in this period, and keep the median time to close a ticket at 2.0 days or lower."
+  ],
+  "questions_for_the_client": [
+   "Which how-to topics or user access tasks come up most often for your team, and would a short training session or written guide help?",
+   "Do the payroll calculation tickets share a common cause, such as a particular pay component or a change in your internal rules, that we should review together?",
+   "Would you be willing to answer a short satisfaction survey (NPS) this quarter, and who in your team is the best person to receive it?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9617,
+  "output_tokens": 1174,
+  "cost_usd": 0.0127055,
+  "latency_s": 9.847433958027977,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

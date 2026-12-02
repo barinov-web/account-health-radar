@@ -1,0 +1,323 @@
+{
+ "key": "A0203_2026-04-06",
+ "facts": {
+  "date of the call": "2026-04-06",
+  "account": {
+   "id": "A0203",
+   "name": "Maripol Sady sp. z o.o.",
+   "size": "mid",
+   "sector": "Agriculture & food",
+   "city": "Olsztyn",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2019-08-31",
+   "ARR, PLN": 10000,
+   "employees on payroll": 103,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 57.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 19,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.",
+     "sources": []
+    },
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-03: 6 corrections).",
+     "sources": [
+      "payroll:2026-03"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M01472"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -12.0,
+     "fact": "Growth: employees +37% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-31",
+   "days left": 147,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0203-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0203-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#48023",
+    "opened": "2025-12-12",
+    "closed": "2025-12-14",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Podstawa PPK przy chorobie. Podczas zwolnienia lekarskiego składka PPK została naliczona od zasiłku, a nie od wynagrodzenia. Czy to prawidłowe?",
+    "reminders": []
+   },
+   {
+    "id": "#48024",
+    "opened": "2025-12-13",
+    "closed": "2025-12-14",
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem listopada.",
+    "reminders": []
+   },
+   {
+    "id": "#48025",
+    "opened": "2026-01-07",
+    "closed": "2026-01-09",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Podstawa PPK przy chorobie. Podczas zwolnienia lekarskiego składka PPK została naliczona od zasiłku, a nie od wynagrodzenia. Czy to prawidłowe?",
+    "reminders": []
+   },
+   {
+    "id": "#48026",
+    "opened": "2026-01-08",
+    "closed": "2026-01-11",
+    "category": "data import",
+    "escalated": false,
+    "text": "Złe kodowanie polskich znaków w pliku. Imiona i nazwiska z polskimi literami po imporcie mają krzaczki. Plik zapisujemy z naszego systemu ewidencji.",
+    "reminders": []
+   },
+   {
+    "id": "#48027",
+    "opened": "2026-01-10",
+    "closed": "2026-01-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku grudnia. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#48028",
+    "opened": "2026-02-14",
+    "closed": "2026-02-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wprowadzić umowę zlecenie. Zatrudniamy osobę na zlecenie od 1. dnia miesiąca. Gdzie w programie ustawić ubezpieczenia i koszty uzyskania?",
+    "reminders": [
+     {
+      "date": "2026-02-17",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #48028 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#48029",
+    "opened": "2026-02-26",
+    "closed": "2026-03-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop zaległy nie przeniósł się na nowy rok. Na początku roku nie przeszły dni z poprzedniego okresu. Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "reminders": [
+     {
+      "date": "2026-03-01",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za luty."
+     }
+    ]
+   },
+   {
+    "id": "#48030",
+    "opened": "2026-03-30",
+    "closed": "2026-04-02",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   },
+   {
+    "id": "#48031",
+    "opened": "2026-03-31",
+    "closed": "2026-04-01",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01472",
+    "date": "2026-03-26",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Na paskach pojawiły się źle naliczone potrącenia."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 6,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Maripol Sady is At-risk (health 57.4, a 19% chance of notice in the next 90 days), mainly because the 2026-03 payroll run needed 6 corrections and tickets came in on payroll days.",
+  "situation": [
+   {
+    "text": "The account is At-risk with health 57.4 and a 19% chance of notice in the next 90 days. Renewal is on 2026-08-31 (147 days left), and the price list changes by 9%. The client has been with us since 2019-08-31 and pays ARR of 10000 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-03 payroll run (2026-03-30) had 6 corrections after the run, and its ZUS declaration is marked as not sent yet. The runs for 2025-12, 2026-01 and 2026-02 had 0 corrections and accepted ZUS declarations.",
+    "sources": [
+     "payroll:2026-03",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02"
+    ]
+   },
+   {
+    "text": "There were 3 tickets on payroll days in the last 60 days; the normal for this client is 0. Two of them (#48030, #48031) are the same text about a half-time employee paid less than the proportional part of 4806 zł. They were opened on 2026-03-30 and 2026-03-31 and closed on 2026-04-02 and 2026-04-01. On 2026-03-26 the HR and payroll lead also emailed about wrongly calculated deductions on payslips. The data does not show whether these are linked to the 6 corrections.",
+    "sources": [
+     "score",
+     "#48030",
+     "#48031",
+     "M01472",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "Response speed was a topic twice. On #48028 the client's reminder of 2026-02-17 says they had no message since submitting it. On #48029 (leave carry-over to the new year, opened 2026-02-26, closed 2026-03-03) the reminder of 2026-03-01 says it was the third message on the issue.",
+    "sources": [
+     "#48028",
+     "#48029",
+     "score"
+    ]
+   },
+   {
+    "text": "The company is growing: employees are up 37% in 13 weeks, with 103 employees on payroll and 4 licensed users. The same PPK question (contribution base during sick leave) was raised in #48023 on 2025-12-12 and again in #48025 on 2026-01-07.",
+    "sources": [
+     "score",
+     "#48023",
+     "#48025"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M01472",
+    "quote": "Na paskach pojawiły się źle naliczone potrącenia.",
+    "meaning": "Incorrectly calculated deductions appeared on the payslips.",
+    "why_it_matters": "It is the only client message in the data. It was sent 2026-03-26, before the 2026-03 run that needed 6 corrections. The data does not show how the two are linked."
+   },
+   {
+    "source": "#48030",
+    "quote": "Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "meaning": "Please check how the system calculates the minimum wage for part-time work.",
+    "why_it_matters": "The same request was filed twice (#48030 and #48031). It is a calculation question that may affect other part-time staff, so confirm whether it is resolved."
+   },
+   {
+    "source": "#48029",
+    "quote": "Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "meaning": "Employees show zero carried-over leave days when they should have several.",
+    "why_it_matters": "This leave module issue took until 2026-03-03 to close and needed a reminder. Check that the balances are now correct."
+   }
+  ],
+  "questions_for_the_call": [
+   "What did your team find wrong on the payslips after the 2026-03 run, and which of the 6 corrections are already fixed?",
+   "Has the ZUS declaration for 2026-03 been sent, and who on your side is handling it?",
+   "Who should we call on payroll days, and what do you need from us before the next pay date to run it without corrections?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-03 run needed 6 corrections, its ZUS declaration is not sent yet, and there were 3 tickets on payroll days where the normal is 0. The playbook steps are a payroll specialist review, a call with the payroll lead, a checked test run and a follow-up after the next pay date.",
+  "avoid": [
+   "Do not raise the 9% price list change or the renewal on 2026-08-31 before the payroll issues are covered.",
+   "Do not state a cause for the 6 corrections or promise a fix. The data does not show why they happened, so ask the client and have a payroll specialist review the runs first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12483,
+  "output_tokens": 2764,
+  "cost_usd": 0.0707469,
+  "latency_s": 20.234059791022446,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

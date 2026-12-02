@@ -1,0 +1,310 @@
+{
+ "key": "A0729_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0729",
+   "name": "Jasilnex Gastro sp. z o.o.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Warszawa",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2024-04-04",
+   "ARR, PLN": 3800,
+   "employees on payroll": 21,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 32.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 65,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.3.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 16.8,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1), new contact person (1).",
+     "sources": [
+      "M05322",
+      "M05320"
+     ]
+    },
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: 6 corrections).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "New contact person",
+     "points lost": 7.2,
+     "fact": "A new HR/payroll lead since 2026-09-20 (71 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A0729-C3"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-04",
+   "days left": 125,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0729-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-09-20",
+    "until": null
+   },
+   {
+    "id": "A0729-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0729-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-09-20"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#67882",
+    "opened": "2026-08-13",
+    "closed": "2026-08-17",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   },
+   {
+    "id": "#67883",
+    "opened": "2026-09-03",
+    "closed": "2026-09-05",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 30 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": []
+   },
+   {
+    "id": "#67884",
+    "opened": "2026-10-02",
+    "closed": "2026-10-06",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": [
+     {
+      "date": "2026-10-05",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #67884."
+     }
+    ]
+   },
+   {
+    "id": "#67885",
+    "opened": "2026-11-01",
+    "closed": "2026-11-02",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 12% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#67886",
+    "opened": "2026-11-04",
+    "closed": "2026-11-05",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05320",
+    "date": "2026-09-16",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu."
+   },
+   {
+    "id": "M05321",
+    "date": "2026-09-23",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Czy ktoś z Państwa mógłby w rozmowie wideo wyjaśnić nam działanie modułu urlopy?"
+   },
+   {
+    "id": "M05322",
+    "date": "2026-10-08",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Lista płac została wygenerowana z opóźnieniem i wypłaty poszły po terminie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 6,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/015540",
+    "due": "2026-10-15",
+    "paid": "2026-10-17",
+    "amount, PLN": 342.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Jasilnex Gastro is At-risk (health 32.5, 65% chance of notice in the next 90 days), mainly because of payroll problems: 6 corrections after the 2026-10 run and 3 tickets on payroll days, with a new payroll lead.",
+  "situation": [
+   {
+    "text": "Health score is 32.5, status At-risk, with a 65% chance of notice in the next 90 days. Renewal is 2027-04-04 (125 days left) and the price list change is 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-10 payroll run (2026-10-29) was recorded as on time and the ZUS declaration was accepted, but it needed 6 corrections. The runs for 2026-08 and 2026-09 had 0 corrections.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-09",
+     "payroll:2026-08"
+    ]
+   },
+   {
+    "text": "There were 3 tickets on payroll days in the last 60 days; the normal for this client is 0.3. The latest ones: #67885 (2026-11-01) reported old amounts in the payroll list after a rate rise and asked for the whole list to be recalculated. #67886 (2026-11-04) reported the task page showing without its menu. Both are closed. Earlier, a reminder on #67884 (2026-10-05) said the missing answer was blocking the September settlement.",
+    "sources": [
+     "score",
+     "#67885",
+     "#67886",
+     "#67884"
+    ]
+   },
+   {
+    "text": "On 2026-10-08 the client wrote that the payroll list was generated late and payouts went out after the deadline. The 2026-10 run is dated 2026-10-29, after this message, and the 2026-09 run is recorded as on time. The data does not show which run the message is about.",
+    "sources": [
+     "M05322",
+     "payroll:2026-10",
+     "payroll:2026-09"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead changed. The previous lead's role ended 2026-09-20 and the new lead started that day. On 2026-09-16 the client wrote that someone from management would handle payroll matters. On 2026-09-23 they asked for a video explanation of the leave module. No meetings were held in the last 12 months, and the data does not show whether that explanation took place. Invoice FV/015540 was due 2026-10-15 and paid 2026-10-17.",
+    "sources": [
+     "A0729-C3",
+     "A0729-C1",
+     "M05320",
+     "M05321",
+     "score",
+     "FV/015540"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M05322",
+    "quote": "Lista płac została wygenerowana z opóźnieniem i wypłaty poszły po terminie.",
+    "meaning": "The payroll list was generated late and payouts went out after the deadline.",
+    "why_it_matters": "It is the client's own account of a payroll problem. The data does not show which run it refers to, so ask."
+   },
+   {
+    "source": "#67885",
+    "quote": "Od początku miesiąca podnieśliśmy stawki o 12% dla grupy pracowników, ale w liście płac zostały stare kwoty.",
+    "meaning": "Since the start of the month they raised rates by 12% for a group of employees, but the payroll list kept the old amounts.",
+    "why_it_matters": "It is the most recent payroll calculation issue, on a payroll day. Confirm that the recalculation fixed it."
+   },
+   {
+    "source": "M05321",
+    "quote": "Czy ktoś z Państwa mógłby w rozmowie wideo wyjaśnić nam działanie modułu urlopy?",
+    "meaning": "Could someone explain to us on a video call how the leave module works?",
+    "why_it_matters": "The new lead asked for training on a module the client pays for. It is a concrete thing to follow up."
+   }
+  ],
+  "questions_for_the_call": [
+   "What went wrong in the 2026-10 run that needed 6 corrections, and which of those corrections are still open on your side?",
+   "Which run was the late payroll list and late payouts from your 2026-10-08 e-mail about, and what is your payroll calendar for the next pay date?",
+   "Who handles payroll day by day now, who should we call on payroll days, and did you get the video walk-through of the leave module you asked for?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-10 run needed 6 corrections and 3 tickets came in on payroll days, against a normal of 0.3. The playbook's call to the payroll lead covers what went wrong, what was fixed and who to call on payroll days, and the new lead makes that call more useful.",
+  "avoid": [
+   "Do not state a cause for the corrections or the late payouts. The data does not show why they happened.",
+   "Do not open with the 9% price list change or the renewal. Start with the payroll problems and the next pay date."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12106,
+  "output_tokens": 3020,
+  "cost_usd": 0.0717989,
+  "latency_s": 21.092467750015203,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

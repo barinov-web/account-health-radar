@@ -1,0 +1,229 @@
+{
+ "key": "A0992_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0992",
+   "name": "Solorrin Gastro sp. k.",
+   "size": "mid",
+   "sector": "Hotels & restaurants",
+   "city": "Radom",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "leave",
+    "e-files"
+   ],
+   "client since": "2023-06-28",
+   "ARR, PLN": 7200,
+   "employees on payroll": 63,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 22.9,
+     "fact": "7 logins a week in the last 4 weeks (the 12 weeks before: 17); 1.2 of 3 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 8.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-06-28",
+   "days left": 210,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0992-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0992-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#77209",
+    "opened": "2026-10-02",
+    "closed": "2026-10-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 82 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#77210",
+    "opened": "2026-11-03",
+    "closed": "2026-11-05",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   },
+   {
+    "id": "#77211",
+    "opened": "2026-11-04",
+    "closed": "2026-11-06",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07241",
+    "date": "2026-11-08",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Według klienta przed sezonem PIT-11 zespół chce odświeżyć wiedzę o systemie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Solorrin Gastro is At-risk with a health score of 69.1, mainly because logins fell to 7 a week in the last 4 weeks (17 in the 12 weeks before). Payroll itself is running on time.",
+  "situation": [
+   {
+    "text": "Health score is 69.1 (At-risk), with an 8% chance of notice in the next 90 days. Most points were lost on logins (22.9): 7 logins a week in the last 4 weeks, against 17 in the 12 weeks before. On average 1.2 of 3 licensed users are active per week. The data does not show why use fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The second score reason is tickets on payroll days (25th to 5th): 3 in the last 60 days, where normal for this client is 1 (8.0 points lost).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Two tickets were opened in early November and closed within days. #77210 was about PIT forms: annual-form costs were set to the basic level, although some people have increased costs. #77211 was about new departments from their HR system not appearing in the payroll module, with a request for daily synchronization. Neither was escalated.",
+    "sources": [
+     "#77210",
+     "#77211"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The operational side is stable.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The CSM's call note of 2026-11-08 says the team wants to refresh their knowledge of the system before the PIT-11 season. Ticket #77209 (2026-10-02) asked how to download payslips for all 82 people in one file. The payroll shows 63 employees. The data does not explain the gap. Renewal is 2027-06-28, with a 9% price list change.",
+    "sources": [
+     "M07241",
+     "#77209",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07241",
+    "quote": "Według klienta przed sezonem PIT-11 zespół chce odświeżyć wiedzę o systemie.",
+    "meaning": "According to the client, before the PIT-11 season the team wants to refresh its knowledge of the system.",
+    "why_it_matters": "It is a stated training need with a clear deadline (PIT-11 season). It gives a concrete reason to offer help and to ask who will use the system."
+   },
+   {
+    "source": "#77211",
+    "quote": "Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac.",
+    "meaning": "New departments from our HR system do not appear in the payroll module.",
+    "why_it_matters": "It points to an open integration need (daily synchronization). Check whether it was solved and whether it affects how the team works in the product."
+   },
+   {
+    "source": "#77209",
+    "quote": "Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 82 osób w pliku.",
+    "meaning": "We want to download the payslips of all 82 people in one step, in one file.",
+    "why_it_matters": "The client says 82 people, while the payroll shows 63 employees. Ask which number is current and whether headcount or scope is changing."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and who on your team is working in the system day to day now?",
+   "Is anything changing in the company, such as headcount, departments, or the HR system, that could affect payroll or how you use our service?",
+   "What training do you need before the PIT-11 season, who should attend, and when would it suit you? Were the PIT cost settings and the department synchronization fully solved?"
+  ],
+  "playbook_note": "The Check-in call fits because there are several small signals and none dominates: lower logins, 3 tickets on payroll days, and a stated training need. Payroll runs are on time and clean, so this is a conversation to learn what is changing, not to fix a single problem.",
+  "avoid": [
+   "Do not open with the price list change or the renewal. They are not what this call is for, and the data shows no decision about renewal.",
+   "Do not tell the client that their logins dropped as proof of a problem, or guess why. The data does not show the reason. Ask about the facts instead."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11044,
+  "output_tokens": 2156,
+  "cost_usd": 0.058910899999999995,
+  "latency_s": 15.630028082989156,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "batch": "B0346",
+ "ids": [
+  "M09475",
+  "M09476",
+  "M09477",
+  "M09478",
+  "M09479",
+  "M09481",
+  "M09480",
+  "M09482",
+  "M09483",
+  "M09484",
+  "M09485",
+  "M09487",
+  "M09486",
+  "M09488",
+  "M09491",
+  "M09490",
+  "M09493",
+  "M09495",
+  "M09494",
+  "M09496",
+  "M09500",
+  "M09501",
+  "M09499",
+  "M09502",
+  "M09503"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M09475",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M09476",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M09477",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09478",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M09479",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09481",
+    "topics": []
+   },
+   {
+    "id": "M09480",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09482",
+    "topics": []
+   },
+   {
+    "id": "M09483",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09484",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09485",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M09487",
+    "topics": []
+   },
+   {
+    "id": "M09486",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09488",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09491",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09490",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M09493",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09495",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09494",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09496",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M09500",
+    "topics": []
+   },
+   {
+    "id": "M09501",
+    "topics": []
+   },
+   {
+    "id": "M09499",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M09502",
+    "topics": []
+   },
+   {
+    "id": "M09503",
+    "topics": [
+     "law_change"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11165,
+  "output_tokens": 2046,
+  "cost_usd": 0.00289632,
+  "latency_s": 10.298562125011813,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

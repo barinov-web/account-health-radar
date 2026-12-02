@@ -1,0 +1,234 @@
+{
+ "key": "A0617_2026-06-01",
+ "facts": {
+  "date of the call": "2026-06-01",
+  "account": {
+   "id": "A0617",
+   "name": "Kalurin Fabryka sp.j.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Radom",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [],
+   "client since": "2023-10-07",
+   "ARR, PLN": 4600,
+   "employees on payroll": 34,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 71.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), price (1).",
+     "sources": [
+      "M04452",
+      "M04451"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-10-07",
+   "days left": 128,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0617-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0617-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#63845",
+    "opened": "2026-02-11",
+    "closed": "2026-02-12",
+    "category": "data import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#63846",
+    "opened": "2026-04-27",
+    "closed": "2026-04-29",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04451",
+    "date": "2026-04-23",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "price"
+    ],
+    "text": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?"
+   },
+   {
+    "id": "M04452",
+    "date": "2026-05-29",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Oferta innego systemu wygląda na szerszą niż to, co mamy teraz. Proszę o informację, czy zniżka na karnety sportowe dla pracowników jest przychodem w rozumieniu PIT."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kalurin Fabryka is At-risk (health 71.5) because the owner asked about a cheaper package and said another system's offer looks broader, with renewal on 2026-10-07; payroll service itself has run without problems.",
+  "situation": [
+   {
+    "text": "Renewal is on 2026-10-07, 128 days left, and the price list changes by 9%. The client is on the Start plan with 2 licensed users and ARR of 4600 PLN, and has 34 employees on payroll.",
+    "sources": [
+     "A0617",
+     "score"
+    ]
+   },
+   {
+    "text": "The owner wrote twice. On 2026-04-23 they asked for a cheaper package with fewer features. On 2026-05-29 they wrote that another system's offer looks broader than what they have now. The data does not show which system it is or whether they are formally comparing offers.",
+    "sources": [
+     "M04451",
+     "M04452"
+    ]
+   },
+   {
+    "text": "Service delivery looks clean: the payrolls for 2026-01, 2026-02, 2026-03 and 2026-04 all ran on time with 0 corrections after the run, and each ZUS declaration was accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04"
+    ]
+   },
+   {
+    "text": "Two tickets in 2026, both closed. On 2026-04-27 the account was locked after failed password attempts on a day the payroll list had to be approved. It was closed on 2026-04-29. The 2026-02-11 ticket was about duplicated employees after an import and was closed on 2026-02-12.",
+    "sources": [
+     "#63846",
+     "#63845"
+    ]
+   },
+   {
+    "text": "The score is 71.5 with a 7% chance of notice in the next 90 days. Most lost points come from message topics (another tool, price). No meetings were held in the last 12 months. Both contacts, the HR and payroll lead and the owner, are active.",
+    "sources": [
+     "score",
+     "A0617-C1",
+     "A0617-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04451",
+    "quote": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?",
+    "meaning": "Do you have a cheaper package with fewer features?",
+    "why_it_matters": "The owner is asking about price and scope before renewal. This is the main thing to understand on the call."
+   },
+   {
+    "source": "M04452",
+    "quote": "Oferta innego systemu wygląda na szerszą niż to, co mamy teraz.",
+    "meaning": "The other system's offer looks broader than what we have now.",
+    "why_it_matters": "The owner compares scope with a competitor, so the value review should show what the client uses today."
+   },
+   {
+    "source": "M04452",
+    "quote": "Proszę o informację, czy zniżka na karnety sportowe dla pracowników jest przychodem w rozumieniu PIT.",
+    "meaning": "Please tell me whether a discount on sports passes for employees counts as income for PIT purposes.",
+    "why_it_matters": "This is an open payroll question from the same email. The data does not show whether it was answered, so check it before the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "What are you comparing right now: which package, which modules, and what price are you looking at in the other offer?",
+   "Which features would you drop in a cheaper package, and which ones does your team use in every payroll run?",
+   "Who takes part in the renewal decision, what criteria will you use, and by what date do you plan to decide?"
+  ],
+  "playbook_note": "The owner asked for a cheaper package and said another system looks broader, and the renewal on 2026-10-07 is 128 days away. That matches the value review before renewal. The playbook also calls for a call with the decision maker, and the owner is the one writing.",
+  "avoid": [
+   "Do not promise a discount or a price on the call. Any discount needs approval.",
+   "Do not assume the client will leave or name a competitor. The data does not show which system the owner means."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11061,
+  "output_tokens": 2162,
+  "cost_usd": 0.059038900000000005,
+  "latency_s": 15.497123291017488,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

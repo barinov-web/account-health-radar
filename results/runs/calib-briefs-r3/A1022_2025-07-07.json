@@ -1,0 +1,224 @@
+{
+ "key": "A1022_2025-07-07",
+ "facts": {
+  "date of the call": "2025-07-07",
+  "account": {
+   "id": "A1022",
+   "name": "Korilnex Med sp. z o.o.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Olsztyn",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "e-files"
+   ],
+   "client since": "2023-01-30",
+   "ARR, PLN": 3500,
+   "employees on payroll": 21,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2025-03"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 11.5,
+     "fact": "9 logins a week in the last 4 weeks (the 12 weeks before: 16); 1.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-01-30",
+   "days left": 207,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1022-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1022-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#78490",
+    "opened": "2025-04-11",
+    "closed": "2025-04-15",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#78491",
+    "opened": "2025-05-29",
+    "closed": "2025-05-31",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Korekta deklaracji ZUS nie wysyła się. Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje. Termin korekty jest bliski.",
+    "reminders": []
+   },
+   {
+    "id": "#78492",
+    "opened": "2025-06-01",
+    "closed": "2025-06-03",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07491",
+    "date": "2025-04-08",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run date": "2025-04-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run date": "2025-05-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run date": "2025-06-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Korilnex Med is At-risk (health 69.3, 8% chance of notice in the next 90 days), mainly because of a rejected ZUS declaration for 2025-03 and three ZUS/PIT tickets since April.",
+  "situation": [
+   {
+    "text": "Health score is 69.3, status At-risk, with an 8% chance of notice in the next 90 days. The biggest loss is ZUS and imports (14.7 points): 1 ZUS declaration rejected in the last 90 days. It was the 2025-03 declaration.",
+    "sources": [
+     "score",
+     "payroll:2025-03"
+    ]
+   },
+   {
+    "text": "Three tickets in a row, all closed within days and none escalated: #78490 (2025-04-11) e-ZLA sick leaves not arriving; #78491 (2025-05-29) ZUS correction for May not sending; #78492 (2025-06-01) PIT-11 missing some employees who left during the year. The data does not show the cause of any of them.",
+    "sources": [
+     "#78490",
+     "#78491",
+     "#78492"
+    ]
+   },
+   {
+    "text": "The last three payroll runs (2025-03, 2025-04, 2025-05) were on time with 0 corrections after the run. The ZUS declaration was rejected for 2025-03 and accepted for 2025-04 and 2025-05.",
+    "sources": [
+     "payroll:2025-03",
+     "payroll:2025-04",
+     "payroll:2025-05"
+    ]
+   },
+   {
+    "text": "Usage is down: 9 logins a week in the last 4 weeks (the 12 weeks before: 16), with 1.5 of 2 licensed users active per week. 0 meetings were held in the last 12 months. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07491",
+    "quote": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę.",
+    "meaning": "Thanks to you, preparing our payroll lists now takes half as long.",
+    "why_it_matters": "The HR and payroll lead (e-mail, 2025-04-08) named a concrete benefit of the product. Use it as the starting point and ask what still gets in the way."
+   },
+   {
+    "source": "#78491",
+    "quote": "Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje.",
+    "meaning": "We prepared the May declaration correction, but nothing happens after clicking send.",
+    "why_it_matters": "This is a ZUS filing problem reported close to a deadline. It matches the playbook trigger (rejected ZUS filings). Check how it ended, as the ticket was closed on 2025-05-31."
+   },
+   {
+    "source": "#78490",
+    "quote": "Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie.",
+    "meaning": "Employees' sick leaves do not show up in the system even though they were issued electronically.",
+    "why_it_matters": "This is the first of three ZUS/PIT tickets. Confirm e-ZLA now arrives correctly."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the 2025-03 ZUS declaration that was rejected, and what was changed afterwards?",
+   "Were the e-ZLA sick leaves, the May ZUS correction and the PIT-11 list all fully resolved on your side, or is anything still open?",
+   "Who handles payroll and ZUS filings in your team now, and who should we call on payroll days?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because a ZUS declaration was rejected (2025-03) and the client then opened three ZUS and PIT tickets in about two months. Payroll runs themselves were on time, so the focus is ZUS filings. Follow the steps: review the last two runs and tickets first, call the HR and payroll lead (A1022-C1), offer a checked test run before the next payroll, and follow up the day after the next pay date.",
+  "avoid": [
+   "Do not guess why the ZUS declaration was rejected or why logins fell. The data does not show the causes, so ask the client.",
+   "Do not move to renewal, the price list change or upsell before the ZUS and ticket issues are covered."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11168,
+  "output_tokens": 2761,
+  "cost_usd": 0.0287306,
+  "latency_s": 18.536183499963954,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

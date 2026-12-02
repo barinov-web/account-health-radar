@@ -1,0 +1,230 @@
+{
+ "key": "A0636_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0636",
+   "name": "Marodor Transport sp. z o.o.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Katowice",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2020-04-02",
+   "ARR, PLN": 6000,
+   "employees on payroll": 47,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 71.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.3.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-02",
+   "days left": 123,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0636-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0636-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#64465",
+    "opened": "2026-10-30",
+    "closed": "2026-11-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Raport urlopów niewykorzystanych w firmie. Zestawienie niewykorzystanych dni dla 48 osób pokazuje wartości ujemne. Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "reminders": []
+   },
+   {
+    "id": "#64466",
+    "opened": "2026-10-30",
+    "closed": "2026-11-01",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#64467",
+    "opened": "2026-11-04",
+    "closed": "2026-11-08",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 5 200 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": [
+     {
+      "date": "2026-11-07",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik. Prosimy o pilną odpowiedź w sprawie #64467."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04582",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "NPS score (0-10)": 9
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Marodor Transport is At-risk (health 71.5), mainly because of 3 tickets on payroll days, even though the last three payroll runs were on time and ZUS accepted them.",
+  "situation": [
+   {
+    "text": "The score is 71.5 (At-risk), with a 7% chance of notice in the next 90 days. The biggest loss is tickets on payroll days: 3 in the last 60 days, against a normal of 0.3 for this client.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The three tickets were about the leave report, a contract print and a data import. #64465 said the unused-leave report for 48 people showed negative values (opened 2026-10-30, closed 2026-11-03). #64466 said the employment contract print cut off the last paragraphs (opened 2026-10-30, closed 2026-11-01).",
+    "sources": [
+     "#64465",
+     "#64466"
+    ]
+   },
+   {
+    "text": "Ticket #64467 (opened 2026-11-04, closed 2026-11-08) said the employer-costs file would not load. The program rejected the whole file because of the amount format on one 5 200 zł item. The client sent a reminder on 2026-11-07 saying the lack of a reply was blocking their work on the October settlement. The data does not show whether the October settlement was delayed.",
+    "sources": [
+     "#64467"
+    ]
+   },
+   {
+    "text": "Payroll itself looks stable. The runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "No meetings were held in the last 12 months. Renewal is on 2027-04-02 (123 days left), with a 9% price list change. The HR and payroll lead gave an NPS of 9 on 2026-09-14. The owner is also a contact.",
+    "sources": [
+     "score",
+     "M04582",
+     "A0636-C1",
+     "A0636-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#64467",
+    "quote": "Plik z kosztami zakładowymi się nie wczytuje.",
+    "meaning": "The file with company costs does not load.",
+    "why_it_matters": "This is the latest ticket. The client later sent a reminder about the October settlement, so confirm it is fully resolved."
+   },
+   {
+    "source": "#64465",
+    "quote": "Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "meaning": "Please check the report before the conversation with the management board.",
+    "why_it_matters": "The client uses our reports in talks with their management, so report errors reach the decision-makers."
+   },
+   {
+    "source": "M04582",
+    "quote": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "meaning": "I would like to recommend you to our sister company.",
+    "why_it_matters": "The HR and payroll lead was willing to recommend the service in September, which gives a good base for this call."
+   }
+  ],
+  "questions_for_the_call": [
+   "Across the three October and November tickets, which fixes are confirmed on your side, and is anything still open?",
+   "How did the October settlement go after the costs file import in #64467, and what did you do while waiting for our reply?",
+   "Who should we contact on payroll days (25th to 5th), and what do you plan to run in the next payroll that we should test first?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets pile up on payroll days (3 in 60 days against a normal 0.3), and that is the only large score loss. The payroll runs themselves had no corrections, so the focus is on tickets, the contact for payroll days and a checked test run.",
+  "avoid": [
+   "Do not describe the payroll runs as problematic: the data shows them on time, with no corrections and ZUS accepted.",
+   "Do not open with the 9% price list change or the renewal, and do not guess why the tickets clustered on payroll days: the data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11126,
+  "output_tokens": 2058,
+  "cost_usd": 0.0582589,
+  "latency_s": 15.47446537495125,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

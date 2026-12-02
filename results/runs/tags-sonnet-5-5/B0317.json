@@ -1,0 +1,189 @@
+{
+ "batch": "B0317",
+ "ids": [
+  "M08687",
+  "M08683",
+  "M08680",
+  "M08684",
+  "M08685",
+  "M08689",
+  "M08690",
+  "M08691",
+  "M08693",
+  "M08692",
+  "M08703",
+  "M08695",
+  "M08696",
+  "M08697",
+  "M08698",
+  "M08694",
+  "M08699",
+  "M08705",
+  "M08700",
+  "M08701",
+  "M08702",
+  "M08706",
+  "M08707",
+  "M08708",
+  "M08709"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M08687",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08683",
+    "topics": []
+   },
+   {
+    "id": "M08680",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08684",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08685",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08689",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08690",
+    "topics": []
+   },
+   {
+    "id": "M08691",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08693",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08692",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08703",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08695",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08696",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M08697",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M08698",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08694",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08699",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M08705",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08700",
+    "topics": [
+     "downsizing"
+    ]
+   },
+   {
+    "id": "M08701",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M08702",
+    "topics": []
+   },
+   {
+    "id": "M08706",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08707",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08708",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08709",
+    "topics": [
+     "payroll_error"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11202,
+  "output_tokens": 505,
+  "cost_usd": 0.042475200000000005,
+  "latency_s": 3.7664660420268774,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

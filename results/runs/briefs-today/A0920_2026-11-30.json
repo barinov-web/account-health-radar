@@ -1,0 +1,225 @@
+{
+ "key": "A0920_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0920",
+   "name": "Fenanlis Transport S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Bydgoszcz",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2019-09-09",
+   "ARR, PLN": 5800,
+   "employees on payroll": 45,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 11,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 24.6,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 7); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-09",
+   "days left": 283,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0920-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0920-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#74684",
+    "opened": "2026-08-18",
+    "closed": "2026-08-20",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#74685",
+    "opened": "2026-08-31",
+    "closed": "2026-09-01",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#74686",
+    "opened": "2026-10-15",
+    "closed": "2026-10-17",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 46 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/019511",
+    "due": "2026-10-15",
+    "paid": "2026-10-22",
+    "amount, PLN": 522.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Fenanlis Transport is At-risk (health 64.9, an 11% chance of notice in the next 90 days), mainly because logins fell to 2 a week in the last 4 weeks, down from 7 in the 12 weeks before.",
+  "situation": [
+   {
+    "text": "Product use is the main issue. Logins were 2 a week in the last 4 weeks, against 7 in the 12 weeks before. 0.8 of the 1 licensed user is active per week. The data does not show why logins dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Three tickets were opened from August to October, and all are closed with no escalation: PIT-11 note for parents with many children (#74684), extra leave days for people with a disability certificate (#74685), and a ZUS sending error (#74686). The ticket about ZUS was opened on 2026-10-15 and closed on 2026-10-17. It covered 46 people. The data does not show whether the client considers these resolved.",
+    "sources": [
+     "#74684",
+     "#74685",
+     "#74686"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were all on time and the ZUS declarations were accepted. The 2026-09 run had 1 correction after the run.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office, and no meetings were held in the last 12 months. Two contacts are on record: the HR and payroll lead and the owner. The plan has 1 licensed user and two paid modules: e-files and employee portal.",
+    "sources": [
+     "score",
+     "A0920-C1",
+     "A0920-C2"
+    ]
+   },
+   {
+    "text": "Invoice FV/019511 for 522.0 PLN was due on 2026-10-15 and paid on 2026-10-22. The renewal is on 2027-09-09 (283 days left), with a price list change of 9%.",
+    "sources": [
+     "FV/019511",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#74686",
+    "quote": "Komunikat jest niejasny i nie wskazuje pola.",
+    "meaning": "The error message is unclear and does not point to a field.",
+    "why_it_matters": "It was the client's description of the ZUS sending problem. It is the most recent ticket, from 2026-10-15, and it affected 46 people."
+   },
+   {
+    "source": "#74685",
+    "quote": "Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności.",
+    "meaning": "The module has no place for extra days for people with a disability certificate.",
+    "why_it_matters": "It shows the client is trying to set up leave rules in the module. This is a concrete setup need for the adoption plan."
+   },
+   {
+    "source": "#74684",
+    "quote": "Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji.",
+    "meaning": "For employees with the large-family tax relief, the PIT-11 has no matching note.",
+    "why_it_matters": "It is an open question about how the product handles a tax case. Check that the answer given in the ticket worked."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on your side logs in to the system now, and has that changed in the last few weeks?",
+   "Which of the two paid modules, e-files and employee portal, do you use today, and which of them would you like to start using?",
+   "After the tickets from August to October, are there any steps in payroll, leave or ZUS sending that still go outside the system, and how do you and the accounting office split that work?"
+  ],
+  "playbook_note": "Adoption plan fits because logins dropped to 2 a week from 7, only 1 user is licensed, and the client pays for e-files and employee portal. The data does not show how much it uses either module. The plan's steps (find open onboarding steps, offer a setup session for unused modules, agree two goals for the next 30 days) match this gap.",
+  "avoid": [
+   "Do not state a reason for the drop in logins. The data does not show one, so ask the client.",
+   "Do not open with the 9% price list change or the late invoice. Start with how the client uses the product."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11021,
+  "output_tokens": 2498,
+  "cost_usd": 0.0622389,
+  "latency_s": 16.871192209015135,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

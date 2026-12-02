@@ -1,0 +1,240 @@
+{
+ "key": "A0422_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0422",
+   "name": "Koremar Spedycja S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Elbląg",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-09-05",
+   "ARR, PLN": 5600,
+   "employees on payroll": 52,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-03-09.",
+     "sources": [
+      "M03019"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.0,
+     "fact": "Growth: 1 message about adding people or modules.",
+     "sources": [
+      "M03017"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-05",
+   "days left": 279,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0422-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-07-23",
+    "until": null
+   },
+   {
+    "id": "A0422-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0422-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-07-23"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#56329",
+    "opened": "2026-09-18",
+    "closed": "2026-09-20",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 5. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#56330",
+    "opened": "2026-11-12",
+    "closed": "2026-11-16",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03017",
+    "date": "2026-10-13",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "Chcemy zacząć korzystać z modułu portal pracownika; jaki jest koszt dołączenia go do naszej umowy? Proszę o informację, czy zniżka na karnety sportowe dla pracowników jest przychodem w rozumieniu PIT."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Koremar Spedycja is At-risk (health 70.9): the October ZUS declaration was rejected and two payroll tickets were opened since September, while the client is asking to add the employee portal.",
+  "situation": [
+   {
+    "text": "Health score is 70.9, status At-risk, with a 7% chance of notice in the next 90 days. The biggest losses are ZUS and imports (14.7 points) and NPS (14.4 points). The growth message adds back 6.0 points.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-10 payroll ran on time on 2026-10-30 with 0 corrections after the run, but its ZUS declaration was rejected. The 2026-08 and 2026-09 declarations were accepted. The data does not show why the 2026-10 declaration was rejected.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-09",
+     "payroll:2026-08"
+    ]
+   },
+   {
+    "text": "Two tickets, neither escalated. #56329 (data import, 2026-09-18 to 2026-09-20): the bank transfer export produced an empty file although the payroll list was approved. #56330 (ZUS / eZUS, 2026-11-12 to 2026-11-16): an e-ZLA was missing from the employee file, so the benefit could not be calculated, and the client asked for a manual download. Both are closed. The data does not show how they were resolved.",
+    "sources": [
+     "#56329",
+     "#56330"
+    ]
+   },
+   {
+    "text": "On 2026-10-13 the HR and payroll lead emailed asking about the cost of adding the employee portal module to their contract. They also asked whether a discount on sports cards for employees counts as income for PIT. The data does not show a reply. The account is already listed with the employee portal among its paid modules, so check what is actually active.",
+    "sources": [
+     "M03017",
+     "score"
+    ]
+   },
+   {
+    "text": "Context: the last NPS answer was 3 out of 10 on 2026-03-09. The client is served through an accounting office. The HR and payroll lead changed on 2026-07-23 (A0422-C3 replaced A0422-C1). The owner (A0422-C2) is unchanged. The price list changes by 9% at the renewal on 2027-09-05.",
+    "sources": [
+     "M03019",
+     "score",
+     "A0422-C3",
+     "A0422-C1",
+     "A0422-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03017",
+    "quote": "Chcemy zacząć korzystać z modułu portal pracownika",
+    "meaning": "We want to start using the employee portal module.",
+    "why_it_matters": "This is a clear growth request, but it sits next to an unresolved ZUS rejection. Find out whether it was answered."
+   },
+   {
+    "source": "#56330",
+    "quote": "Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku.",
+    "meaning": "The employee presented an e-ZLA, but the employee file has no information about it, so the benefit cannot be calculated.",
+    "why_it_matters": "This is the most recent payroll-related problem (opened 2026-11-12), so check that it will not repeat in the next run."
+   },
+   {
+    "source": "#56329",
+    "quote": "Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona.",
+    "meaning": "When exporting bank transfers the program creates an empty file, even though the payroll list is approved.",
+    "why_it_matters": "It affects payment of salaries, and the client asked for help before the payout on the 5th of the month."
+   }
+  ],
+  "questions_for_the_call": [
+   "What did you learn about why the 2026-10 ZUS declaration was rejected, and has it been corrected and resubmitted?",
+   "Since the e-ZLA ticket and the bank export ticket were closed, have you seen either problem again? Who should we call on payroll days?",
+   "Which employee portal functions do you want to start using, from when, and who is deciding on adding it to the contract?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-10 ZUS declaration was rejected and two payroll-related tickets (bank export and a missing e-ZLA) were opened in the last three months. The playbook starts with an internal payroll review, then a call with the payroll lead.",
+  "avoid": [
+   "Do not open with the employee portal price or the 9% price list change. Settle the ZUS rejection and the tickets first.",
+   "Do not give a cause for the ZUS rejection or a PIT opinion on the sports card discount. The data shows neither."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11173,
+  "output_tokens": 2448,
+  "cost_usd": 0.0623469,
+  "latency_s": 17.64525874995161,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

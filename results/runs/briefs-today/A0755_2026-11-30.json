@@ -1,0 +1,345 @@
+{
+ "key": "A0755_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0755",
+   "name": "Solitis Zakłady sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Gliwice",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2023-11-07",
+   "ARR, PLN": 18700,
+   "employees on payroll": 225,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 51.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 27,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 22.2,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 12); 1.2 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 18.0,
+     "fact": "1 escalated in the last 60 days; 2 reminders from the client in the last 60 days.",
+     "sources": [
+      "#69125"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 4.8,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.3.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-11-07",
+   "days left": 342,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0755-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-06-23",
+    "until": null
+   },
+   {
+    "id": "A0755-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0755-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-06-23"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#69120",
+    "opened": "2026-08-08",
+    "closed": "2026-08-18",
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#69121",
+    "opened": "2026-08-11",
+    "closed": "2026-08-12",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#69123",
+    "opened": "2026-08-31",
+    "closed": "2026-09-04",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 223 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": [
+     {
+      "date": "2026-09-03",
+      "text": "Prosimy o odpowiedź na zgłoszenie #69123 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#69122",
+    "opened": "2026-08-31",
+    "closed": "2026-09-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   },
+   {
+    "id": "#69124",
+    "opened": "2026-09-30",
+    "closed": "2026-10-01",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   },
+   {
+    "id": "#69125",
+    "opened": "2026-10-19",
+    "closed": "2026-10-23",
+    "category": "user access",
+    "escalated": true,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": [
+     {
+      "date": "2026-10-22",
+      "text": "Wracamy do zgłoszenia #69125, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#69126",
+    "opened": "2026-10-25",
+    "closed": "2026-10-26",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 224 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#69127",
+    "opened": "2026-10-26",
+    "closed": "2026-10-28",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#69128",
+    "opened": "2026-11-01",
+    "closed": "2026-11-02",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#69129",
+    "opened": "2026-11-22",
+    "closed": "2026-11-26",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 224 osób.",
+    "reminders": [
+     {
+      "date": "2026-11-25",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #69129: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#69130",
+    "opened": "2026-11-29",
+    "closed": null,
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 18 900 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": []
+   },
+   {
+    "id": "#69131",
+    "opened": "2026-11-29",
+    "closed": null,
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05549",
+    "date": "2026-09-20",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Opiekun konta zawsze odpowiada szybko i konkretnie, za co serdecznie dziękuję."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Solitis Zakłady is At-risk (health 51.8, a 27% chance of notice in the next 90 days), mainly because logins have dropped and support answers have been slow, with two new PIT tickets still open.",
+  "situation": [
+   {
+    "text": "Usage is down: 5 logins a week in the last 4 weeks, against 12 in the 12 weeks before. On average 1.2 of 4 licensed users are active per week. This is the biggest loss of score points (22.2). The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Two PIT tickets opened on 2026-11-29 are still open. #69130 says the sum of tax advances from the payroll list differs from PIT-4R by 18 900 zł, and the client wants to find which months cause it. #69131 says annual-form income costs are set to basic while some people have increased costs.",
+    "sources": [
+     "#69130",
+     "#69131"
+    ]
+   },
+   {
+    "text": "Slow first replies keep coming back. On #69125 (escalated) the client reminded us on 2026-10-22 and asked for a first reply. On #69129 the client reminded us on 2026-11-25 that it was still waiting for a first reaction. On #69123 the client wrote on 2026-09-03 that otherwise it would have to move the payroll payment. Slow tickets cost 18.0 points.",
+    "sources": [
+     "#69125",
+     "#69129",
+     "#69123",
+     "score"
+    ]
+   },
+   {
+    "text": "The same import problem was reported twice. #69126 (opened 2026-10-25) and #69129 (opened 2026-11-22) describe the same thing: the daily-hours import from the entry recorder runs for several minutes, then stops with no message, for 224 people. #69124 reported an absence file that loaded with no change and no error. The data does not show why the hours import failed again.",
+    "sources": [
+     "#69126",
+     "#69129",
+     "#69124"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: the runs for 2026-08, 2026-09 and 2026-10 were on time with ZUS accepted (one correction after the 2026-09 run). The HR and payroll lead has been a new person since 2026-06-23. On 2026-09-20 that role sent positive feedback on the account manager. Renewal is on 2027-11-07, with a 9% price list change.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "A0755-C3",
+     "A0755-C1",
+     "M05549",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#69129",
+    "quote": "Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu.",
+    "meaning": "The daily-hours import from the entry recorder takes over ten minutes and then breaks off with no message.",
+    "why_it_matters": "The same wording appears in #69126, so this is a repeat problem that touches 224 people."
+   },
+   {
+    "source": "#69130",
+    "quote": "Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "meaning": "We want to find out which months cause the difference.",
+    "why_it_matters": "The client is asking for a month-by-month check of the 18 900 zł gap, and the ticket is still open."
+   },
+   {
+    "source": "M05549",
+    "quote": "Opiekun konta zawsze odpowiada szybko i konkretnie",
+    "meaning": "The account manager always answers quickly and concretely.",
+    "why_it_matters": "The client rates the account manager's answers well, but the ticket reminders show slower first replies from support."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the two open PIT tickets (#69130 on the tax advances gap, #69131 on income costs) matters most before your next payroll run, and what is your deadline?",
+   "How are you running the daily-hours import from the entry recorder at the moment, and what do you do when it stops without a message?",
+   "Who in your company uses the system day to day now, and have there been changes in who logs in or in your plans for the HR system and the accounting office access?"
+  ],
+  "playbook_note": "Support recovery fits because the account has escalations (#69125), repeated client reminders for a first reply (#69123, #69125, #69129), and two PIT tickets open right now. Before the call, get a status and an owner for each open ticket from the support lead. Then give the client one direct contact, and check after the next payroll run that nothing is open.",
+  "avoid": [
+   "Do not promise a fix date for #69130 or #69131 before the support lead has given a status and an owner.",
+   "Do not open with the renewal or the 9% price list change. The data does not show that the client has raised either."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12904,
+  "output_tokens": 2594,
+  "cost_usd": 0.0707309,
+  "latency_s": 18.172157625027467,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

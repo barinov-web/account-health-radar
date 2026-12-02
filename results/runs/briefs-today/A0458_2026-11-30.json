@@ -1,0 +1,342 @@
+{
+ "key": "A0458_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0458",
+   "name": "Praapol Budownictwo S.A.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2022-01-18",
+   "ARR, PLN": 3000,
+   "employees on payroll": 17,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 5.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 95,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), payroll errors (2).",
+     "sources": [
+      "M03283",
+      "M03281",
+      "M03282"
+     ]
+    },
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: 7 corrections).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 13.0,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 7); 1 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#57697"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 15.5,
+     "fact": "Renewal on 2027-01-18, in 49 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-18",
+   "days left": 49,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0458-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0458-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#57693",
+    "opened": "2026-08-27",
+    "closed": "2026-08-28",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#57694",
+    "opened": "2026-10-19",
+    "closed": "2026-10-21",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#57695",
+    "opened": "2026-10-27",
+    "closed": "2026-10-29",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   },
+   {
+    "id": "#57696",
+    "opened": "2026-11-09",
+    "closed": "2026-11-15",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 8% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#57697",
+    "opened": "2026-11-12",
+    "closed": "2026-11-21",
+    "category": "payroll calculation",
+    "escalated": true,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu października sumy w zestawieniu płac różnią się o 1 800 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": [
+     {
+      "date": "2026-11-15",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #57697: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#57698",
+    "opened": "2026-11-14",
+    "closed": "2026-11-19",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03279",
+    "date": "2026-09-14",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chciałabym polecić Was naszej spółce siostrzanej."
+   },
+   {
+    "id": "M03280",
+    "date": "2026-10-08",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Czy możemy się umówić, żebyście pokazali, jak poprawnie przeprowadzić zamknięcie roku?"
+   },
+   {
+    "id": "M03281",
+    "date": "2026-10-16",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Przy 18 pracownikach kwoty netto w październiku wyszły nieprawidłowo."
+   },
+   {
+    "id": "M03282",
+    "date": "2026-11-09",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Przy 17 pracownikach kwoty netto w październiku wyszły nieprawidłowo."
+   },
+   {
+    "id": "M03283",
+    "date": "2026-11-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Sąsiednia spółka z naszej branży przeszła na inną platformę kadrową i namawia nas do tego samego."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 7,
+    "ZUS declaration": "rejected"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Praapol Budownictwo is At-risk (health score 5.8, a 95% chance of notice in the next 90 days): the October payroll run needed corrections and had its ZUS declaration rejected, the client has mentioned another platform, and renewal is on 2027-01-18.",
+  "situation": [
+   {
+    "text": "The October payroll run (run date 2026-11-09) had 7 corrections after the run and its ZUS declaration was rejected. The three runs before it (2026-07, 2026-08, 2026-09) had 0 corrections and accepted ZUS declarations. The data does not show why October went differently.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead wrote twice that October net amounts came out wrong: on 2026-10-16 (18 employees) and on 2026-11-09 (17 employees). Three payroll tickets followed. #57695: garnishment deduction above the exempt amount (closed 2026-10-29). #57696: contributions differ from what ZUS accepted by 8% in the sickness part (closed 2026-11-15). #57697: payroll totals differ by 1 800 zł from the client's own calculations; it was escalated, the client added a reminder on 2026-11-15 saying they were still waiting for a first reaction, and it was closed 2026-11-21.",
+    "sources": [
+     "M03281",
+     "M03282",
+     "#57695",
+     "#57696",
+     "#57697",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-11-27 the HR and payroll lead wrote that a neighbouring company in their industry moved to another HR platform and is pushing them to do the same. Renewal is on 2027-01-18, 49 days away, with a 9% price list change. The account is Start plan, ARR 3000 PLN, with PPK paid for.",
+    "sources": [
+     "M03283",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is down: 3 logins a week in the last 4 weeks, against 7 in the 12 weeks before. The one licensed user is still active each week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Earlier this autumn the same contact was engaged with the product: on 2026-09-14 she wrote she would like to recommend the service to their sister company, and on 2026-10-08 she asked for a session on correct year-end closing. The data does not show whether either was followed up. The owner is also on file as a contact.",
+    "sources": [
+     "M03279",
+     "M03280",
+     "A0458-C1",
+     "A0458-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03283",
+    "quote": "Sąsiednia spółka z naszej branży przeszła na inną platformę kadrową i namawia nas do tego samego.",
+    "meaning": "A neighbouring company in our industry moved to another HR platform and is urging us to do the same.",
+    "why_it_matters": "It is the first mention of a competing platform. It came 49 days before renewal and after the October payroll problems."
+   },
+   {
+    "source": "M03282",
+    "quote": "Przy 17 pracownikach kwoty netto w październiku wyszły nieprawidłowo.",
+    "meaning": "For 17 employees the net amounts came out incorrectly in October.",
+    "why_it_matters": "It is the second report of the same problem (the first, M03281, said 18 employees). Ask which figure is current and what is still open."
+   },
+   {
+    "source": "#57697",
+    "quote": "Po zamknięciu października sumy w zestawieniu płac różnią się o 1 800 zł od naszych własnych wyliczeń.",
+    "meaning": "After closing October, the totals in the payroll summary differ by 1 800 zł from our own calculations.",
+    "why_it_matters": "This is the escalated ticket. The ticket text does not say whether the client now knows which item was wrong."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is still open from the October payroll: which employees' net amounts, the ZUS declaration and the 1 800 zł difference, and what has your side corrected so far?",
+   "Who on your side handles payroll on pay days, and who should we call first if something looks wrong before the next pay date?",
+   "What are you considering after your neighbouring company's move: have you looked at another platform, and what would you need to see to stay with us past 2027-01-18?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the October run needed 7 corrections, its ZUS declaration was rejected, and an escalated payroll ticket (#57697) had a client reminder. The playbook also adds a call with the decision-maker, which matters because the owner is on file as a contact and renewal is 49 days away.",
+  "avoid": [
+   "Do not give a cause for the October errors or say they are fixed: the data does not show why they happened or what was changed.",
+   "Do not lead with the 9% price list change or a renewal pitch before the payroll problems are covered."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12528,
+  "output_tokens": 2789,
+  "cost_usd": 0.0711769,
+  "latency_s": 19.77433091698913,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

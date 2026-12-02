@@ -1,0 +1,264 @@
+{
+ "key": "A0399_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0399",
+   "name": "Linilris Clinic S.A.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Nowy Sącz",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2019-02-24",
+   "ARR, PLN": 4000,
+   "employees on payroll": 28,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 24.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 79,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), new contact person (1).",
+     "sources": [
+      "M02857",
+      "M02856"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 1 paid module used in the last 4 weeks; stopped: PPK.",
+     "sources": []
+    },
+    {
+     "label": "New contact person",
+     "points lost": 18.0,
+     "fact": "A new HR/payroll lead since 2026-09-13 (78 days ago); no hand-over or training on record.",
+     "sources": [
+      "A0399-C3"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.5,
+     "fact": "Renewal on 2027-02-24, in 86 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-24",
+   "days left": 86,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0399-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-09-13",
+    "until": null
+   },
+   {
+    "id": "A0399-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0399-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-09-13"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#55555",
+    "opened": "2026-10-06",
+    "closed": "2026-10-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 3 000 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#55556",
+    "opened": "2026-11-22",
+    "closed": "2026-11-23",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad, choć są w kartach pracowników.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02856",
+    "date": "2026-09-22",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu."
+   },
+   {
+    "id": "M02857",
+    "date": "2026-11-05",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Sąsiednia spółka z naszej branży przeszła na inną platformę kadrową i namawia nas do tego samego."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/008480",
+    "due": "2026-11-15",
+    "paid": "2026-11-25",
+    "amount, PLN": 351.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Linilris Clinic is At-risk (health 24.5, a 79% chance of notice in the next 90 days). The main reasons are a new HR/payroll lead with no hand-over on record, the PPK module no longer in use, and a mention of another platform before the 2027-02-24 renewal.",
+  "situation": [
+   {
+    "text": "Health is 24.5 and status is At-risk, with a 79% chance of notice in the next 90 days. The biggest losses in the score come from message topics (another tool, new contact person) and from module use.",
+    "sources": [
+     "score",
+     "M02857",
+     "M02856"
+    ]
+   },
+   {
+    "text": "The only paid module, PPK, was not used in the last 4 weeks (0 of 1 paid module used). The data does not show why it stopped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "A new HR and payroll lead has been in place since 2026-09-13 (78 days ago). No hand-over or training is on record. On 2026-09-22 the client wrote that the person who used to handle payroll no longer works there and that someone from management will handle it. The data does not show who that is.",
+    "sources": [
+     "A0399-C3",
+     "A0399-C1",
+     "M02856",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-11-05 the client wrote that a neighbouring company in their sector moved to another HR platform and is urging them to do the same. Renewal is on 2027-02-24 (86 days), with a 9% price list change. The client is served through an accounting office.",
+    "sources": [
+     "M02857",
+     "score"
+    ]
+   },
+   {
+    "text": "Operations look stable. Payroll for 2026-08, 2026-09 and 2026-10 ran on time and the ZUS declarations were accepted. Two tickets (#55555 on data import, #55556 on the leave calendar) were closed the next day. Invoice FV/008480 (351.0 PLN) was due 2026-11-15 and paid 2026-11-25.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#55555",
+     "#55556",
+     "FV/008480"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02857",
+    "quote": "Sąsiednia spółka z naszej branży przeszła na inną platformę kadrową i namawia nas do tego samego.",
+    "meaning": "A neighbouring company in our sector moved to another HR platform and is urging us to do the same.",
+    "why_it_matters": "This is the client naming a competing platform as an option, 86 days before renewal and with a 9% price list change coming."
+   },
+   {
+    "source": "M02856",
+    "quote": "Osoba, która do tej pory pisała do Was w sprawach płac, już u nas nie pracuje, więc sprawy poprowadzi ktoś z zarządu.",
+    "meaning": "The person who used to write to you about payroll no longer works here, so someone from management will handle it.",
+    "why_it_matters": "It confirms the contact change. It shows who now owns payroll on the client side is not clear from the data, so it is worth confirming."
+   },
+   {
+    "source": "#55556",
+    "quote": "Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad, choć są w kartach pracowników.",
+    "meaning": "Approved team leaves do not show in the November calendar view, although they are on the employee cards.",
+    "why_it_matters": "It is the most recent ticket (closed 2026-11-23). Check whether the client considers it fully solved."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on your side now runs payroll and HR day to day, and who decides on the renewal?",
+   "PPK was not used in the last 4 weeks. How is PPK handled now, and what is planned for it?",
+   "You mentioned a neighbouring company moved to another platform. Are you comparing options, and what would you need to see before the renewal on 2027-02-24?"
+  ],
+  "playbook_note": "New contact onboarding fits because a new HR and payroll lead started on 2026-09-13, which is inside the 120-day window, and no hand-over or training is on record. The playbook also adds a call with the decision-maker. The owner (A0399-C2) is still a contact, and the client wrote that management now handles payroll.",
+  "avoid": [
+   "Do not assume why PPK stopped or why the client mentioned another platform. The data does not show the reasons, so ask.",
+   "Do not open with the 9% price list change or the renewal terms before the new contact has had the setup walkthrough."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11361,
+  "output_tokens": 2071,
+  "cost_usd": 0.059328900000000004,
+  "latency_s": 14.421600791974925,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

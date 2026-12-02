@@ -1,0 +1,337 @@
+{
+ "key": "A0410_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0410",
+   "name": "Lumarnex Sady sp. z o.o.",
+   "size": "large",
+   "sector": "Agriculture & food",
+   "city": "Gliwice",
+   "plan": "Enterprise",
+   "licensed users": 12,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2019-09-13",
+   "ARR, PLN": 54400,
+   "employees on payroll": 684,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 24.2,
+     "fact": "25 logins a week in the last 4 weeks (the 12 weeks before: 54); 4.5 of 12 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2026-09-10.",
+     "sources": [
+      "M02938"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-13",
+   "days left": 287,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0410-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0410-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#55943",
+    "opened": "2026-08-05",
+    "closed": "2026-08-14",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 1119 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": [
+     {
+      "date": "2026-08-12",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #55943: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#55944",
+    "opened": "2026-08-05",
+    "closed": "2026-08-06",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 73 900 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": []
+   },
+   {
+    "id": "#55945",
+    "opened": "2026-08-18",
+    "closed": "2026-08-19",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 72 100 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": []
+   },
+   {
+    "id": "#55946",
+    "opened": "2026-08-24",
+    "closed": "2026-08-25",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 1076 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": []
+   },
+   {
+    "id": "#55947",
+    "opened": "2026-09-01",
+    "closed": "2026-09-02",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#55948",
+    "opened": "2026-09-26",
+    "closed": "2026-09-27",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#55949",
+    "opened": "2026-09-27",
+    "closed": "2026-09-28",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#55950",
+    "opened": "2026-09-29",
+    "closed": "2026-10-01",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku września. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#55951",
+    "opened": "2026-09-30",
+    "closed": "2026-10-01",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 934 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#55952",
+    "opened": "2026-10-03",
+    "closed": "2026-10-05",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#55954",
+    "opened": "2026-11-03",
+    "closed": "2026-11-09",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": [
+     {
+      "date": "2026-11-07",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#55955",
+    "opened": "2026-11-18",
+    "closed": "2026-11-24",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": [
+     {
+      "date": "2026-11-22",
+      "text": "Czy możemy prosić o status zgłoszenia #55955? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 6. dnia miesiąca."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02938",
+    "date": "2026-09-10",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 6
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Lumarnex Sady is At-risk (health 66.2, a 10% chance of notice in the next 90 days), mainly because logins fell to 25 a week from 54 before, and the client has twice chased support for answers.",
+  "situation": [
+   {
+    "text": "Usage is the biggest loss in the score. Logins are 25 a week over the last 4 weeks, against 54 in the 12 weeks before. 4.5 of 12 licensed users are active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client chased support twice in the last 60 days. On #55954 (seniority allowance, opened 2026-11-03, closed 2026-11-09) they wrote on 2026-11-07 asking to pass the case to a decision-maker. On #55955 (session logs users out, opened 2026-11-18, closed 2026-11-24) they wrote on 2026-11-22 that they had asked twice already and that payroll must be ready by the 6th day of the month.",
+    "sources": [
+     "#55954",
+     "#55955",
+     "score"
+    ]
+   },
+   {
+    "text": "The last NPS answer from the HR and payroll lead was 6 out of 10 on 2026-09-10. There is no comment with it.",
+    "sources": [
+     "M02938",
+     "score"
+    ]
+   },
+   {
+    "text": "From 2026-09-26 to 2026-10-03 the client opened several tickets in quick succession: spreadsheet export freezing (#55948), HR data changes not saving (#55949), and payslip e-mails not sent (#55952). All are closed and none was escalated.",
+    "sources": [
+     "#55948",
+     "#55949",
+     "#55952"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The runs for 2026-07 to 2026-10 were all on time and all ZUS declarations were accepted. The 2026-09 run had 1 correction after the run. No invoices are late. The account has 3 paid modules (PPK, e-files, employee portal). The data does not show which of them are in use. Renewal is 2027-09-13 (287 days left) with a 9% price list change.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#55954",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and no one has contacted us since.",
+    "why_it_matters": "It is a client reminder in the last 60 days and part of the 2 reminders counted in the score. They also asked to pass the case to a decision-maker."
+   },
+   {
+    "source": "#55955",
+    "quote": "Pytaliśmy już dwa razy, a lista płac musi być gotowa do 6. dnia miesiąca.",
+    "meaning": "We have already asked twice, and the payroll list must be ready by the 6th day of the month.",
+    "why_it_matters": "The issue affects the payroll deadline, and it is the most recent reminder."
+   },
+   {
+    "source": "#55943",
+    "quote": "nadal czekamy na pierwszą reakcję zespołu wsparcia",
+    "meaning": "We are still waiting for the support team's first reaction.",
+    "why_it_matters": "It shows that waiting for a first response was also raised earlier, on 2026-08-12."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of your 12 licensed users work in the system each week now, and what changed in who uses it since the earlier weeks?",
+   "Which of the paid modules (PPK, e-files, employee portal) do you use today, and which are not set up yet?",
+   "After the cases on the seniority allowance and the logging out, what is still open for the payroll that must be ready by the 6th day of the month, and who should be the contact for it?"
+  ],
+  "playbook_note": "Adoption plan fits because only 4.5 of 12 licensed users are active per week, logins fell to 25 a week from 54, and the client pays for PPK, e-files and the employee portal. The data does not show whether those modules are used, so the first playbook step (find what is open and why) comes first.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. The renewal is 287 days away, and the call is about usage and open support issues.",
+   "Do not promise a fix or a support response time for the earlier tickets. The data does not show why the replies were slow. Also do not blame any team for it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12806,
+  "output_tokens": 2286,
+  "cost_usd": 0.0672589,
+  "latency_s": 17.268412875011563,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

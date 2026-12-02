@@ -1,0 +1,57 @@
+# Health score rules. Weights are relative points; a signal at full risk takes weight x points_scale away.
+# v1 weights come from the research brief (signals of payroll/HR SaaS churn); they are a starting point,
+# not a standard. v2 (calibration round 2): logins instead of active users, employees compared with the
+# same sector, points x3. v1 is in config/history/. Changes are recorded in CHANGELOG.md and ADR 0003.
+
+version = "rules-v2"
+points_scale = 3      # v2: points lost count 3x, so At-risk starts below about 74 instead of 90 (ranking unchanged)
+
+[weights]
+usage = 12            # logins, last 4 weeks vs the 12 weeks before
+employees = 10        # employees on the payroll, now vs 13 weeks ago
+payroll_quality = 10  # payroll runs that needed corrections, were late or were not run
+payday_tickets = 8    # tickets on payroll days (25th-5th) vs the account's own normal
+open_tickets = 8      # tickets open more than 5 days, escalations, clients chasing an answer
+zus_import = 7        # ZUS declarations rejected, repeated import problems
+modules = 7           # modules the client pays for but stopped using
+overdue = 8           # days an invoice is overdue
+nps = 6               # last NPS answer in 12 months
+contact_change = 6    # new HR/payroll lead in the last 120 days
+risk_topics = 8       # topics in e-mails, call notes and NPS comments (price, competitor, export, notice...)
+onboarding = 4        # onboarding steps finished (first year only)
+meetings = 3          # no meeting in 12 months, declined meetings
+renewal = 3           # renewal within 120 days makes the other risks count more (see renewal_amplify)
+expansion = 4         # growth gives points back: more employees, a new module, a request to add one
+bureau = 2            # served through an accounting office (context)
+
+[usage]
+metric = "logins"     # v2: with 1-2 licences the count of active users jumps by chance; logins are steadier
+smooth = 2.0          # logins added to both periods before comparing (small numbers)
+
+[employees]
+peer_adjusted = true  # v2: compared with the median change of the same sector in the same weeks (seasonal staff)
+
+[renewal_amplify]
+max_share = 0.25      # at 30 days before renewal the other risk points count 25% more (up to `renewal` x 4)
+from_days = 120
+full_days = 30
+
+[topics]
+# how much one recent (90 days) message on the topic counts toward the risk_topics signal (1.0 = full)
+cancellation = 1.0
+export = 0.9
+competitor = 0.8
+outsourcing = 0.8
+ownership_change = 0.6
+price = 0.5
+downsizing = 0.5
+payroll_error = 0.4
+support_delay = 0.4
+zus_rejected = 0.3
+contact_change = 0.3
+
+[bands]
+# not used by the evals: `ahr calibrate` sets them on the calibration period and saves them with the model
+# (results/models/final.json). At-risk = lowest 7% (alert budget), Neutral = next 13% (watch list).
+at_risk_below = 73.7
+healthy_from = 86.3

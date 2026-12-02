@@ -1,0 +1,347 @@
+{
+ "key": "A0624_2026-02-09",
+ "facts": {
+  "date of the call": "2026-02-09",
+  "account": {
+   "id": "A0624",
+   "name": "Kelinia Handel sp. z o.o.",
+   "size": "mid",
+   "sector": "Retail",
+   "city": "Warszawa",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2022-07-18",
+   "ARR, PLN": 17700,
+   "employees on payroll": 194,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 52.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 26,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-01: 3 corrections).",
+     "sources": [
+      "payroll:2026-01"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-01"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M04501"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 2.2,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.7.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-18",
+   "days left": 159,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0624-C3",
+    "role": "HR and payroll lead",
+    "since": "2025-03-10",
+    "until": null
+   },
+   {
+    "id": "A0624-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0624-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-03-10"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#64114",
+    "opened": "2025-10-15",
+    "closed": "2025-10-16",
+    "category": "bug",
+    "escalated": false,
+    "text": "Filtr w zestawieniu pracowników nie działa. Filtrowanie listy pracowników po dziale zwraca wszystkie osoby bez względu na wybór. Wczoraj działało poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#64115",
+    "opened": "2025-10-27",
+    "closed": "2025-10-30",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie mogę się zalogować do systemu. Po wpisaniu hasła pojawia się komunikat o nieprawidłowych danych, choć nic nie zmienialiśmy. Prosimy o reset dostępu.",
+    "reminders": []
+   },
+   {
+    "id": "#64116",
+    "opened": "2025-12-29",
+    "closed": "2025-12-30",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop na żądanie liczy się podwójnie. Dni urlopu na żądanie odejmują się zarówno z puli na żądanie, jak i z puli ogólnej, co zawyża zużycie.",
+    "reminders": []
+   },
+   {
+    "id": "#64117",
+    "opened": "2026-01-04",
+    "closed": "2026-01-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Błąd w raporcie ZUS RCA. Raport imienny dla jednego pracownika zawiera zły kod tytułu ubezpieczenia. Chcemy go poprawić przed terminem, czyli do 15. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#64118",
+    "opened": "2026-01-17",
+    "closed": "2026-01-21",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nowy użytkownik z uprawnieniami do płac. Do zespołu dołącza nowa specjalistka ds. płac. Prosimy o założenie konta z dostępem do list płac, bez dostępu do ustawień firmy.",
+    "reminders": [
+     {
+      "date": "2026-01-20",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za styczeń."
+     }
+    ]
+   },
+   {
+    "id": "#64119",
+    "opened": "2026-01-29",
+    "closed": "2026-01-30",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   },
+   {
+    "id": "#64120",
+    "opened": "2026-02-04",
+    "closed": null,
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Wysyłka PIT-4R do urzędu skarbowego. Deklaracja roczna PIT-4R jest gotowa, ale przy wysyłce elektronicznej pojawia się błąd podpisu. Termin już minął, a deklaracja nadal nie jest wysłana.",
+    "reminders": [
+     {
+      "date": "2026-02-07",
+      "text": "Zgłoszenie #64120 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#64121",
+    "opened": "2026-02-05",
+    "closed": "2026-02-06",
+    "category": "user access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": []
+   },
+   {
+    "id": "#64122",
+    "opened": "2026-02-07",
+    "closed": null,
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem stycznia.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04497",
+    "date": "2025-10-22",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "growth"
+    ],
+    "text": "Kadrowa powiedziała, że przejęli mniejszą firmę i jej ludzie mają trafić do naszego systemu."
+   },
+   {
+    "id": "M04500",
+    "date": "2026-01-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Wypowiedzenie umowy jednego pracownika, jak to wprowadzić w systemie?"
+   },
+   {
+    "id": "M04501",
+    "date": "2026-02-01",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Pracownicy mówią mi, że na kontach mają mniej, niż wynikało z ich pasków. Zewnętrzny trener prowadzi u nas szkolenia na umowie zlecenia; jak wprowadzić go do systemu?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 3,
+    "ZUS declaration": "rejected"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelinia Handel is At-risk (health 52.5): the January payroll run needed corrections and had a rejected ZUS declaration, and two tickets are still open, including one that blocks the payroll team.",
+  "situation": [
+   {
+    "text": "Score is 52.5 and status is At-risk, with a 26% chance of notice in the next 90 days. Renewal is 2026-07-18 with a 9% price list change. The largest score losses are payroll runs (15.0 points) and ZUS and imports (14.7 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-01 payroll run (2026-01-29) was on time but had 3 corrections after the run, and its ZUS declaration was rejected. The earlier runs from 2025-10 to 2025-12 had 0 corrections and accepted ZUS declarations. Tickets #64117 (wrong insurance title code in the ZUS RCA report) and #64119 (a half-time employee paid below the proportional minimum) are in the same period. The data does not show whether they relate to the rejected declaration or the 3 corrections.",
+    "sources": [
+     "payroll:2026-01",
+     "payroll:2025-12",
+     "#64117",
+     "#64119"
+    ]
+   },
+   {
+    "text": "On 2026-02-01 the HR and payroll lead wrote that employees have less on their bank accounts than their payslips show. This is the only message in the last 90 days tagged as a payroll error. The data does not show whether it was investigated.",
+    "sources": [
+     "M04501",
+     "A0624-C3"
+    ]
+   },
+   {
+    "text": "Two tickets are open and not escalated. #64120 (opened 2026-02-04): the annual PIT-4R cannot be sent because of a signature error, and the deadline has passed. The client reminded us on 2026-02-07 and asked who is handling it. #64122 (opened 2026-02-07): the SMS verification code does not arrive, and the whole payroll department is blocked before the January close.",
+    "sources": [
+     "#64120",
+     "#64122"
+    ]
+   },
+   {
+    "text": "Access requests keep coming back. #64118 (new payroll user) took from 2026-01-17 to 2026-01-21, and the client wrote that it was the third message on the matter. #64121 (expired employee portal links) and #64122 are also access issues. The client has sent 2 reminders in the last 60 days. There is also a growth signal: on 2025-10-22 the HR lead said they had taken over a smaller company whose people are to move into the system.",
+    "sources": [
+     "#64118",
+     "#64121",
+     "#64122",
+     "score",
+     "M04497"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04501",
+    "quote": "Pracownicy mówią mi, że na kontach mają mniej, niż wynikało z ich pasków.",
+    "meaning": "Employees tell me they have less in their bank accounts than their payslips showed.",
+    "why_it_matters": "It is the only payroll-error message in the last 90 days. It follows the January run with 3 corrections, and the data does not show the cause."
+   },
+   {
+    "source": "#64122",
+    "quote": "Cały dział płac jest zablokowany przed zamknięciem stycznia.",
+    "meaning": "The whole payroll department is blocked before the January close.",
+    "why_it_matters": "The ticket is still open, and the client is blocked on a payroll close step."
+   },
+   {
+    "source": "#64120",
+    "quote": "Termin już minął, a deklaracja nadal nie jest wysłana.",
+    "meaning": "The deadline has already passed and the declaration is still not sent.",
+    "why_it_matters": "The PIT-4R ticket is open and not escalated. The client's reminder on 2026-02-07 asked who is handling it."
+   }
+  ],
+  "questions_for_the_call": [
+   "What exactly happened with the 3 corrections and the rejected ZUS declaration in the January run, and what has already been fixed?",
+   "Which employees received less than their payslips showed, and has that been checked or corrected yet?",
+   "Who on your side should we call on payroll days, and what do you need from us on #64120 and #64122 before the January close is finished?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the January run needed 3 corrections, its ZUS declaration was rejected, and 5 tickets landed on payroll days in the last 60 days. Open tickets and a payroll message about wrong payouts add to this. The playbook starts with a specialist reviewing the last runs and open tickets before the next pay date.",
+  "avoid": [
+   "Do not start with renewal, the price list change, or the new company's employees before the open tickets and the January payroll problems are covered.",
+   "Do not name a cause for the rejected ZUS declaration, the corrections, or the lower payouts. The data does not show why, so ask the client and the payroll specialist."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12859,
+  "output_tokens": 2454,
+  "cost_usd": 0.0691509,
+  "latency_s": 17.614480959018692,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "batch": "B0161",
+ "ids": [
+  "M04403",
+  "M04400",
+  "M04401",
+  "M04402",
+  "M04398",
+  "M04405",
+  "M04407",
+  "M04408",
+  "M04406",
+  "M04411",
+  "M04412",
+  "M04413",
+  "M04414",
+  "M04416",
+  "M04418",
+  "M04419",
+  "M04417",
+  "M04420",
+  "M04424",
+  "M04422",
+  "M04429",
+  "M04425",
+  "M04426",
+  "M04427",
+  "M04428"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04403",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04400",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04401",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04402",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04398",
+    "topics": []
+   },
+   {
+    "id": "M04405",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04407",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04408",
+    "topics": [
+     "ownership_change"
+    ]
+   },
+   {
+    "id": "M04406",
+    "topics": [
+     "ownership_change"
+    ]
+   },
+   {
+    "id": "M04411",
+    "topics": []
+   },
+   {
+    "id": "M04412",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04413",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04414",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04416",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04418",
+    "topics": []
+   },
+   {
+    "id": "M04419",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04417",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04420",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04424",
+    "topics": [
+     "expansion",
+     "training"
+    ]
+   },
+   {
+    "id": "M04422",
+    "topics": [
+     "training",
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04429",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04425",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04426",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M04427",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04428",
+    "topics": [
+     "billing"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11178,
+  "output_tokens": 505,
+  "cost_usd": 0.042379200000000006,
+  "latency_s": 3.911037000012584,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

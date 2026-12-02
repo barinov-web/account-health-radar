@@ -1,0 +1,209 @@
+{
+ "key": "A0031_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0031",
+   "name": "Praardor Produkcja sp.j.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Nowy Sącz",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave",
+    "e-files"
+   ],
+   "client since": "2020-12-12",
+   "ARR, PLN": 4400,
+   "employees on payroll": 31,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 52.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 26,
+   "reasons": [
+    {
+     "label": "Employees on payroll",
+     "points lost": 16.9,
+     "fact": "31 employees on the payroll, 42 thirteen weeks ago (-26%).",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: fewer employees (1).",
+     "sources": [
+      "M00235"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 9.2,
+     "fact": "8 logins a week in the last 4 weeks (the 12 weeks before: 13); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 9.5,
+     "fact": "Renewal on 2026-12-12, in 12 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-12",
+   "days left": 12,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Right-size the plan",
+   "when to use": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+   "steps": [
+    "Confirm the new headcount and plans for the year.",
+    "Prepare a plan option that fits the smaller team (with your manager's approval).",
+    "Show which modules still save them time at the new size."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0031-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0031-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#41445",
+    "opened": "2026-09-06",
+    "closed": "2026-09-07",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 4 500 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00235",
+    "date": "2026-09-24",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "fewer employees"
+    ],
+    "text": "Będziemy ograniczać zatrudnienie o około 15 procent do końca roku."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Praardor Produkcja is At-risk (health 52.4, a 26% chance of notice in the next 90 days): headcount fell from 42 to 31 and the client plans further cuts, with renewal on 2026-12-12 and a 9% price list change.",
+  "situation": [
+   {
+    "text": "Headcount is down: 31 employees on the payroll, 42 thirteen weeks ago (-26%). This is the largest loss of score points (16.9).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-24 the HR and payroll lead wrote that the company will cut employment by about 15 percent by the end of the year. This is the only message in the data. It does not say which roles or sites are affected.",
+    "sources": [
+     "M00235"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-12, in 12 days, with a 9% price list change. The plan is Start with 2 licensed users and the leave and e-files modules, ARR 4400 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is lower: 8 logins a week in the last 4 weeks, against 13 in the 12 weeks before. On average 1.2 of 2 licensed users are active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The service itself ran without problems. The August, September and October payroll runs were on time, with 0 corrections and ZUS declarations accepted. The only ticket (#41445, PIT-4R difference of 4 500 zł) was closed on 2026-09-07. There are no late invoices.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#41445"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00235",
+    "quote": "Będziemy ograniczać zatrudnienie o około 15 procent do końca roku.",
+    "meaning": "We will reduce employment by about 15 percent by the end of the year.",
+    "why_it_matters": "The client announced further cuts, and renewal falls right at the end of the year. The final headcount for the plan is not known yet."
+   },
+   {
+    "source": "#41445",
+    "quote": "Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "meaning": "We want to establish which months affect the difference.",
+    "why_it_matters": "This was the last support topic (PIT-4R vs payroll advances). The ticket is closed, but the data does not show whether the client was satisfied with the result."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the headcount now, and what do you expect it to be at the end of the year and during next year?",
+   "How many people will use the system after the cuts, and do you still need both licensed users?",
+   "Which of the two modules, leave or e-files, do you use most, and what is your plan for the renewal on 2026-12-12?"
+  ],
+  "playbook_note": "The playbook \"Right-size the plan\" fits because the payroll headcount fell from 42 to 31 and the client wrote about reducing employment by about 15 percent by year end. Renewal on 2026-12-12 is the moment to match the plan to the smaller team (with your manager's approval).",
+  "avoid": [
+   "Do not offer a specific plan or price on the call before your manager has approved it.",
+   "Do not assume the final headcount or which modules the client will keep: confirm both with the client."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10845,
+  "output_tokens": 1164,
+  "cost_usd": 0.0481949,
+  "latency_s": 8.751898084010463,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

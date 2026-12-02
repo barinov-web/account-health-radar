@@ -1,0 +1,153 @@
+{
+ "key": "A0073_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Galavel IT sp. k.",
+   "size": "large",
+   "sector": "IT & business services",
+   "plan": "Enterprise",
+   "client since": "2022-06-26"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 2080,
+    "employees on payroll now": 2159,
+    "licensed users": 6,
+    "active users per week, first quarter": 4.6,
+    "active users per week, last quarter": 5.2
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 74,
+    "tickets on payroll days (25th to 5th)": 41,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 18
+     },
+     {
+      "type": "payroll calculation",
+      "tickets": 10
+     },
+     {
+      "type": "bug",
+      "tickets": 8
+     }
+    ]
+   },
+   "NPS answers": [
+    {
+     "date": "2026-03-12",
+     "score (0-10)": 6
+    },
+    {
+     "date": "2026-09-07",
+     "score (0-10)": 8
+    }
+   ],
+   "Topics the client raised": [
+    {
+     "topic": "training",
+     "messages": 1
+    },
+    {
+     "topic": "slow support",
+     "messages": 1
+    },
+    {
+     "topic": "growth",
+     "messages": 1
+    },
+    {
+     "topic": "positive feedback",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Galavel IT finished without problems, and all 12 ZUS declarations were accepted. All four paid modules are in use, and the number of employees on payroll grew from 2080 to 2159. Support is where we can improve: most tickets came in on payroll days, and one message raised the speed of support.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably all year. All 12 payroll runs, from November 2025 to October 2026, finished without problems, and all 12 ZUS declarations were accepted. This held while the number of employees on payroll grew from 2080 to 2159.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "You use everything you pay for. PPK, leave, e-files and the employee portal were all in use in the last quarter, and none sat idle. Active users per week rose from 4.6 in the first quarter to 5.2 in the last quarter, out of 6 licensed users.",
+    "table_rows": [
+     "Modules",
+     "People and users"
+    ]
+   },
+   {
+    "text": "Your feedback moved up during the year. Your NPS score was 6 in March and 8 in September. You also sent us a message with positive feedback.",
+    "table_rows": [
+     "NPS answers",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Support load peaks around payroll days. Of 74 tickets, 41 were opened between the 25th and the 5th, and the median time to close a ticket was 2.0 days. You also raised slow support in one message. Closing times in this busy window are worth a closer look together.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   },
+   {
+    "text": "Many tickets were about using the system, not about faults. The most common type was how-to questions (18 tickets), followed by payroll calculation (10) and bugs (8). You also raised training in one message. Training could cut down the how-to questions.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Review the tickets opened between the 25th and the 5th together, and agree on how to close them faster. Track the median days to close a ticket in the Support table, starting from 2.0.",
+   "Hold at least one training session for your payroll team on the topics behind the how-to questions, and compare the number of how-to tickets with the 18 we saw this year.",
+   "Keep all payroll runs without problems and all ZUS declarations accepted, as in this year's Payroll table, while your headcount keeps growing."
+  ],
+  "questions_for_the_client": [
+   "Which how-to topics would you most like training on, and which of your team should attend?",
+   "When tickets pile up around payroll days, what would help most: faster first answers, a named contact, or something else?",
+   "You raised growth. Do you expect more employees, or do you plan to add users or modules next year?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9717,
+  "output_tokens": 1007,
+  "cost_usd": 0.011045500000000001,
+  "latency_s": 8.138857792015187,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "batch": "B0050",
+ "ids": [
+  "M01367",
+  "M01368",
+  "M01374",
+  "M01369",
+  "M01371",
+  "M01370",
+  "M01372",
+  "M01376",
+  "M01373",
+  "M01377",
+  "M01380",
+  "M01378",
+  "M01379",
+  "M01381",
+  "M01384",
+  "M01382",
+  "M01383",
+  "M01388",
+  "M01386",
+  "M01389",
+  "M01390",
+  "M01391",
+  "M01387",
+  "M01392",
+  "M01393"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M01367",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01368",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01374",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01369",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01371",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01370",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01372",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01376",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01373",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01377",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01380",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01378",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01379",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01381",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M01384",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01382",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01383",
+    "topics": []
+   },
+   {
+    "id": "M01388",
+    "topics": []
+   },
+   {
+    "id": "M01386",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01389",
+    "topics": []
+   },
+   {
+    "id": "M01390",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01391",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01387",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01392",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01393",
+    "topics": [
+     "payroll_error"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11130,
+  "output_tokens": 1493,
+  "cost_usd": 0.00261282,
+  "latency_s": 7.311588374956045,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

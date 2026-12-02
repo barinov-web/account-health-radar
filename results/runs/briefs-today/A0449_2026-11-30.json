@@ -1,0 +1,234 @@
+{
+ "key": "A0449_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0449",
+   "name": "Kelardor Spedycja S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Kraków",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "employee portal"
+   ],
+   "client since": "2019-02-26",
+   "ARR, PLN": 3000,
+   "employees on payroll": 18,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 15,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 36.0,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 8); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 3.2,
+     "fact": "Renewal on 2027-02-26, in 88 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-26",
+   "days left": 88,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0449-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0449-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#57407",
+    "opened": "2026-08-02",
+    "closed": "2026-08-07",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zmiana wysokości wpłaty PPK pracownika. Kilka osób złożyło oświadczenie o obniżeniu wpłaty do PPK. Prosimy o instrukcję, od kiedy zmiana zadziała w listach płac.",
+    "reminders": []
+   },
+   {
+    "id": "#57408",
+    "opened": "2026-08-23",
+    "closed": "2026-08-24",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku sierpnia. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#57409",
+    "opened": "2026-09-01",
+    "closed": "2026-09-02",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 2 100 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#57410",
+    "opened": "2026-09-02",
+    "closed": "2026-09-07",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#57411",
+    "opened": "2026-10-02",
+    "closed": "2026-10-04",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#57412",
+    "opened": "2026-10-17",
+    "closed": "2026-10-18",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelardor Spedycja is At-risk (health 60.8) mainly because logins fell sharply, with renewal on 2027-02-26 and payroll still running on time.",
+  "situation": [
+   {
+    "text": "Logins are the main loss in the score: 1 login a week in the last 4 weeks, against 8 in the 12 weeks before. On average 0.8 of 2 licensed users are active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-02-26, in 88 days, with a 9% price list change. The score shows a 15% chance of notice in the next 90 days. Plan is Start, ARR 3000 PLN, 18 employees on payroll.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself works. The August, September and October runs were on time, with no corrections after the run and ZUS declarations accepted. No late invoices.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Recent tickets were all closed and none escalated: PPK contribution change (#57407), new department (#57408), cost file import (#57409), read-only access for an accounting office (#57410), logouts during payroll work (#57411), and a garnishment deduction calculated above the allowed amount (#57412, 2026-10-17).",
+    "sources": [
+     "#57407",
+     "#57408",
+     "#57409",
+     "#57410",
+     "#57411",
+     "#57412"
+    ]
+   },
+   {
+    "text": "The only paid module is the employee portal. The data does not show whether it is used. Both contacts, the HR and payroll lead and the owner, are still listed.",
+    "sources": [
+     "score",
+     "A0449-C1",
+     "A0449-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#57410",
+    "quote": "Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji.",
+    "meaning": "We want to give the accounting office read-only access to payroll lists and declarations.",
+    "why_it_matters": "Part of the work may be done by an outside accounting office. The data does not show whether this changes who logs in."
+   },
+   {
+    "source": "#57411",
+    "quote": "W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "meaning": "While working on a payroll list, the system logs the user out every few minutes and unsaved changes are lost.",
+    "why_it_matters": "It is a recent product problem on payroll work (closed 2026-10-04). Check whether it came back."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on your side works in the system now, and who prepares payroll each month?",
+   "How do you use the employee portal today, and which tasks are still done outside the system?",
+   "What do you plan for the next 30 days in payroll and HR, and what should the system support?"
+  ],
+  "playbook_note": "The Adoption plan fits because only 0.8 of 2 licensed users are active per week, logins dropped to 1 a week, and the only paid module is the employee portal. Use the call to find what is open and agree on goals.",
+  "avoid": [
+   "Do not say the fall in logins is caused by the logout problem or the accounting office access. The data does not show the cause.",
+   "Do not lead with the renewal or the 9% price list change. Start with how they use the system."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11330,
+  "output_tokens": 2017,
+  "cost_usd": 0.058664900000000006,
+  "latency_s": 14.712368292035535,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

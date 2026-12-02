@@ -1,0 +1,242 @@
+{
+ "key": "A0535_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0535",
+   "name": "Helilrin Handel sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave",
+    "e-files"
+   ],
+   "client since": "2021-04-29",
+   "ARR, PLN": 2800,
+   "employees on payroll": 16,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 56.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 20,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 33.0,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 6); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-29",
+   "days left": 150,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0535-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0535-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#60287",
+    "opened": "2026-08-06",
+    "closed": "2026-08-08",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#60288",
+    "opened": "2026-10-04",
+    "closed": "2026-10-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03841",
+    "date": "2026-09-07",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "NPS score (0-10)": 8
+   },
+   {
+    "id": "M03838",
+    "date": "2026-10-19",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Zależy mi na godzinnej sesji, w której ktoś pokaże mi moduł e-akta."
+   },
+   {
+    "id": "M03839",
+    "date": "2026-11-29",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "W listopadzie dostaliśmy dwie takie same faktury, proszę to wyjaśnić. Czy mogę wcześniej wygenerować paski płacowe dla 16 pracowników, żeby przejrzeć je przed wypłatą?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Helilrin Handel is At-risk (health 56.5) mainly because product use has dropped, and the client has an open request for an e-files training session.",
+  "situation": [
+   {
+    "text": "Health score is 56.5, status At-risk, with a 20% chance of notice in the next 90 days. Logins cost the most points: 1 login a week in the last 4 weeks (6 in the 12 weeks before), and 0.5 of 1 licensed user active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-10-19 the HR and payroll lead asked for an hour-long session showing the e-files module, which the client pays for. The data does not show whether this session took place. On 2026-09-07 the same contact wrote that the deputy has not yet worked with the program.",
+    "sources": [
+     "M03838",
+     "M03841",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-11-29 the HR and payroll lead wrote that the client received two identical invoices in November and asked for an explanation. She also asked whether she can generate payslips early for 16 employees to review before payout. The data does not show the invoices themselves or a reply.",
+    "sources": [
+     "M03839"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: the runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and ZUS declarations accepted. The two tickets (expired PUE ZUS certificate, leave-allowance entry question) were both closed within days.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#60287",
+     "#60288"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-04-29, 150 days left, with a 9% price list change. The client is served through an accounting office and had no meetings in the last 12 months. Contacts are the HR and payroll lead and the owner.",
+    "sources": [
+     "score",
+     "A0535-C1",
+     "A0535-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03838",
+    "quote": "Zależy mi na godzinnej sesji, w której ktoś pokaże mi moduł e-akta.",
+    "meaning": "I want an hour-long session where someone shows me the e-files module.",
+    "why_it_matters": "It is a concrete request for training on a paid module, and it matches the adoption plan. The data does not show if it was answered."
+   },
+   {
+    "source": "M03841",
+    "quote": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "meaning": "The deputy has not yet had contact with the program, so it would be good to introduce him to it.",
+    "why_it_matters": "Only 1 user is licensed, and the client names a second person who needs training."
+   },
+   {
+    "source": "M03839",
+    "quote": "W listopadzie dostaliśmy dwie takie same faktury, proszę to wyjaśnić.",
+    "meaning": "In November we received two identical invoices, please explain this.",
+    "why_it_matters": "It is the latest open question from the client, sent 2026-11-29, and needs an answer or a clear owner on the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "Has anyone from our side already run the e-files session you asked for on 2026-10-19, and when would suit you for it?",
+   "Who besides you, for example the deputy, will work in the program, and what should they be able to do first?",
+   "Which two things in the product would you like working well over the next 30 days, and how are payslips for the 16 employees prepared before payout today?"
+  ],
+  "playbook_note": "The Adoption plan fits because only 1 user is licensed and logins have fallen, the client pays for leave and e-files, and she has asked for e-files training herself. The deputy also still needs an introduction to the program.",
+  "avoid": [
+   "Do not promise an invoice correction or early payslip generation on the call before checking both internally; the data does not show the cause of the duplicate invoices.",
+   "Do not bring up the 9% price list change or the renewal before the invoice question and the training request are dealt with."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11190,
+  "output_tokens": 2237,
+  "cost_usd": 0.060304899999999995,
+  "latency_s": 16.42624254099792,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "key": "A0801_2025-12-15",
+ "facts": {
+  "date of the call": "2025-12-15",
+  "account": {
+   "id": "A0801",
+   "name": "Galidor Clinic sp. z o.o.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Elbląg",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2022-05-27",
+   "ARR, PLN": 3700,
+   "employees on payroll": 24,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 51.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 28,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 30.7,
+     "fact": "1 logins a week in the last 4 weeks (the 12 weeks before: 5); 0.5 of 1 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Invoices overdue",
+     "points lost": 17.8,
+     "fact": "Invoice FV/017025 (due 2025-10-15) paid late: 36 days after the due date.",
+     "sources": [
+      "FV/017025"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-05-27",
+   "days left": 163,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR/payroll lead started and there is no hand-over or training on record.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0801-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0801-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-08",
+    "period": "2025-08",
+    "run date": "2025-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run date": "2025-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/017025",
+    "due": "2025-10-15",
+    "paid": "2025-11-20",
+    "amount, PLN": 315.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Galidor Clinic is At-risk (health 51.5): logins have dropped to 1 a week, and one invoice was paid late, but payroll runs are on time.",
+  "situation": [
+   {
+    "text": "Health score is 51.5 (At-risk), with a 28% chance of notice in the next 90 days. The biggest loss of points (30.7) is from logins.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Logins fell to 1 a week in the last 4 weeks, against 5 a week in the 12 weeks before. Only 0.5 of 1 licensed users is active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Invoice FV/017025 (315.0 PLN, due 2025-10-15) was paid on 2025-11-20, 36 days after the due date. This cost 17.8 points.",
+    "sources": [
+     "FV/017025",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll is running normally. The runs for 2025-08 to 2025-11 were all on time, with 0 corrections after the run and ZUS declarations accepted. The 2025-11 run was on 2025-11-27.",
+    "sources": [
+     "payroll:2025-08",
+     "payroll:2025-09",
+     "payroll:2025-10",
+     "payroll:2025-11"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-05-27, 163 days left, with a price list change of 9%. The account is on the Start plan with 1 licensed user and the PPK module, ARR 3700 PLN, 24 employees on payroll. There are two contacts on file: the HR and payroll lead and the owner. There are no tickets or messages on record.",
+    "sources": [
+     "score",
+     "A0801-C1",
+     "A0801-C2"
+    ]
+   }
+  ],
+  "client_words": [],
+  "questions_for_the_call": [
+   "Who runs payroll in the system now, and has anything changed in who does it since the autumn?",
+   "How is the payroll process set up at the moment, and which steps are done in our service and which outside it?",
+   "Who handles invoice approval and payment on your side, and is there anything we should change in how invoices reach them?"
+  ],
+  "playbook_note": "The playbook is New contact onboarding, which is meant for cases where a new HR or payroll lead has started and there is no hand-over or training on record. Use it to check who is working in the system now and to offer a walkthrough of the payroll setup. The data does not show whether the contact changed, so confirm it first.",
+  "avoid": [
+   "Do not assume the drop in logins is caused by a staff change or a problem with the product. The data does not show the reason.",
+   "Do not bring up the price list change or the late invoice as the opening topic of the call."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10600,
+  "output_tokens": 959,
+  "cost_usd": 0.0106538,
+  "latency_s": 7.80266141705215,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

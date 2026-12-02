@@ -1,0 +1,296 @@
+{
+ "key": "A0373_2025-06-02",
+ "facts": {
+  "as_of": "2025-06-02",
+  "account": {
+   "id": "A0373",
+   "name": "Tamirin Biuro sp.j.",
+   "segment": "small",
+   "sector": "professional",
+   "city": "Radom",
+   "plan": "Start",
+   "licensed_users": 1,
+   "modules_paid": [
+    "leave",
+    "portal"
+   ],
+   "customer_since": "2020-10-22",
+   "arr_pln": 3900,
+   "employees_on_payroll": 25,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 61.1,
+   "band": "At-risk",
+   "horizon_days": 90,
+   "chance_of_notice_90d_pct": 15,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points_lost": 19.2,
+     "fact": "Topics in the last 90 days of messages: moving payroll to an accounting office (1).",
+     "sources": [
+      "M02684"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points_lost": 12.0,
+     "fact": "0 tickets open for more than 5 days, 1 escalated and 1 reminders from the client in the last 60 days.",
+     "sources": [
+      "#54709"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points_lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points_lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-10-22",
+   "days_left": 142,
+   "price_change_pct": 0
+  },
+  "playbook": {
+   "id": "office_partnership",
+   "title": "Accounting office conversation",
+   "when": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+   "steps": [
+    "Ask which office and why (cost, time, a person who left).",
+    "Offer the accounting-office access, so the office can run payroll in the client's account.",
+    "If the decision is final, agree on the data export and the dates, and record the reason."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "id": "A0373-C1",
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0373-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#54707",
+    "opened": "2025-02-14",
+    "closed": "2025-02-18",
+    "category": "bug",
+    "escalated": false,
+    "text": "Filtr w zestawieniu pracowników nie działa. Filtrowanie listy pracowników po dziale zwraca wszystkie osoby bez względu na wybór. Wczoraj działało poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#54708",
+    "opened": "2025-04-18",
+    "closed": "2025-04-20",
+    "category": "access",
+    "escalated": false,
+    "text": "Nowy użytkownik z uprawnieniami do płac. Do zespołu dołącza nowa specjalistka ds. płac. Prosimy o założenie konta z dostępem do list płac, bez dostępu do ustawień firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#54709",
+    "opened": "2025-04-23",
+    "closed": "2025-04-27",
+    "category": "zus",
+    "escalated": true,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#54710",
+    "opened": "2025-05-09",
+    "closed": "2025-05-14",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona kartoteki pracownika się nie ładuje. Karta jednego pracownika zawiesza się na ładowaniu i nie pokazuje danych. Inne karty otwierają się poprawnie.",
+    "reminders": [
+     {
+      "date": "2025-05-12",
+      "text": "Zgłoszenie #54710 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#54711",
+    "opened": "2025-05-13",
+    "closed": "2025-05-14",
+    "category": "import",
+    "escalated": false,
+    "text": "Złe kodowanie polskich znaków w pliku. Imiona i nazwiska z polskimi literami po imporcie mają krzaczki. Plik zapisujemy z naszego systemu ewidencji.",
+    "reminders": []
+   },
+   {
+    "id": "#54712",
+    "opened": "2025-05-29",
+    "closed": null,
+    "category": "import",
+    "escalated": false,
+    "text": "Plik przelewów odrzucony przez bank. Wygenerowany plik z przelewami wynagrodzeń nie został przyjęty w bankowości. Bank wskazuje błąd formatu pliku.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02686",
+    "date": "2025-03-19",
+    "kind": "nps",
+    "from": "hr_lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Koleżanki z innej firmy pytały, czego używamy do płac, więc podałam im Wasz kontakt.",
+    "nps_score": 9
+   },
+   {
+    "id": "M02684",
+    "date": "2025-05-12",
+    "kind": "email",
+    "from": "owner",
+    "topics": [
+     "moving payroll to an accounting office"
+    ],
+    "text": "Nie chcemy już zatrudniać własnej osoby do płac; liczymy, że zrobi to za nas zewnętrzna firma."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-01",
+    "period": "2025-01",
+    "run_date": "2025-02-07",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-02",
+    "period": "2025-02",
+    "run_date": "2025-03-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run_date": "2025-04-07",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run_date": "2025-05-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": []
+ },
+ "raw": {
+  "headline": "Tamirin Biuro is At-risk (health 61.1): on 2025-05-12 the owner wrote that they want an external firm to do payroll, and renewal is 2025-10-22.",
+  "situation": [
+   {
+    "text": "On 2025-05-12 the owner emailed that they no longer want to employ their own payroll person and expect an external firm to do it. This is the largest score loss (19.2 points). The data does not show which firm, when, or whether the decision is final.",
+    "sources": [
+     "M02684",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll is still run in the system. Runs for 2025-01 to 2025-04 were on time, with 0 corrections and ZUS accepted. The latest run was on 2025-05-09.",
+    "sources": [
+     "payroll:2025-01",
+     "payroll:2025-02",
+     "payroll:2025-03",
+     "payroll:2025-04"
+    ]
+   },
+   {
+    "text": "Ticket #54712 (import) is open since 2025-05-29. The bank rejected the salary transfer file and points to a file format error. Ticket #54711 (import, Polish characters garbled) was closed on 2025-05-14. The score counts 2 tickets about imports in the last 60 days.",
+    "sources": [
+     "#54712",
+     "#54711",
+     "score"
+    ]
+   },
+   {
+    "text": "Support history: #54709 (e-ZLA not arriving) was escalated, opened 2025-04-23 and closed 2025-04-27. On #54710 the client sent a reminder on 2025-05-12 asking who was handling it; it was closed on 2025-05-14. Slow tickets cost 12.0 points.",
+    "sources": [
+     "#54709",
+     "#54710",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2025-04-18 the client asked for a new payroll user account, without access to company settings (#54708, closed 2025-04-20). On 2025-03-19 the hr_lead gave NPS 9 and said she passed our contact to colleagues from another firm. The data does not show how the account request relates to the owner's 2025-05-12 email. Plan is Start, 1 licensed user, ARR 3900 PLN, 25 employees on payroll.",
+    "sources": [
+     "#54708",
+     "M02686",
+     "A0373-C1",
+     "A0373-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02684",
+    "quote": "Nie chcemy już zatrudniać własnej osoby do płac; liczymy, że zrobi to za nas zewnętrzna firma.",
+    "meaning": "We no longer want to employ our own person for payroll; we expect an external company to do it for us.",
+    "why_it_matters": "This is the only stated plan to move payroll out. It is the base for the accounting office conversation."
+   },
+   {
+    "source": "#54712",
+    "quote": "Bank wskazuje błąd formatu pliku.",
+    "meaning": "The bank points to a file format error.",
+    "why_it_matters": "The transfer file ticket is still open, so payroll output is currently blocked at the bank step."
+   },
+   {
+    "source": "M02686",
+    "quote": "Koleżanki z innej firmy pytały, czego używamy do płac, więc podałam im Wasz kontakt.",
+    "meaning": "Colleagues from another firm asked what we use for payroll, so I gave them your contact.",
+    "why_it_matters": "On 2025-03-19 the hr_lead recommended the service to others (NPS 9). This is context from before the owner's email."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which accounting office or external firm are you considering, and when do you plan to hand payroll over?",
+   "What led to the decision not to employ your own payroll person, and who in the company is making the final decision?",
+   "What is the status of the bank transfer file in #54712, and what do you need from us to get a file the bank accepts?"
+  ],
+  "playbook_note": "Playbook \"Accounting office conversation\" fits because the owner's message M02684 (2025-05-12) says payroll is to be done by an external firm. The score reason \"moving payroll to an accounting office\" comes from the same message. Payroll is still run in the system, so the office could work in the client's account.",
+  "avoid": [
+   "Do not treat the move to an office as final or name an office. The data does not show which office or whether a decision was made.",
+   "Do not skip the open ticket #54712. Raise it and give a clear next step before the plan discussion."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11778,
+  "output_tokens": 2270,
+  "cost_usd": 0.0635095,
+  "latency_s": 17.1192704999703,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

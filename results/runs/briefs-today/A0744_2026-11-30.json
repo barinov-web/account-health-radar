@@ -1,0 +1,402 @@
+{
+ "key": "A0744_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0744",
+   "name": "Ostonex Systems sp.j.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Elbląg",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2020-01-22",
+   "ARR, PLN": 10700,
+   "employees on payroll": 122,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 30.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 70,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 1 escalated in the last 60 days; 4 reminders from the client in the last 60 days.",
+     "sources": [
+      "#68700",
+      "#68706"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-13.",
+     "sources": [
+      "M05473"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 10.9,
+     "fact": "7 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.7.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M05471"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 11.0,
+     "fact": "Renewal on 2027-01-22, in 53 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-22",
+   "days left": 53,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0744-C3",
+    "role": "HR and payroll lead",
+    "since": "2025-03-07",
+    "until": null
+   },
+   {
+    "id": "A0744-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0744-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-03-07"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#68692",
+    "opened": "2026-08-02",
+    "closed": "2026-08-12",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#68693",
+    "opened": "2026-08-05",
+    "closed": "2026-08-20",
+    "category": "PPK",
+    "escalated": true,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": [
+     {
+      "date": "2026-08-09",
+      "text": "Prosimy o odpowiedź na zgłoszenie #68693 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#68694",
+    "opened": "2026-08-09",
+    "closed": "2026-08-23",
+    "category": "user access",
+    "escalated": true,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#68695",
+    "opened": "2026-08-15",
+    "closed": "2026-08-24",
+    "category": "data import",
+    "escalated": true,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 1. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#68696",
+    "opened": "2026-08-17",
+    "closed": "2026-08-20",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#68697",
+    "opened": "2026-08-26",
+    "closed": "2026-09-04",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": [
+     {
+      "date": "2026-08-31",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#68698",
+    "opened": "2026-09-06",
+    "closed": "2026-09-13",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop wypoczynkowy po zmianie stażu. Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni, a według świadectw powinien być wyższy.",
+    "reminders": []
+   },
+   {
+    "id": "#68700",
+    "opened": "2026-10-02",
+    "closed": "2026-10-25",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 121 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": [
+     {
+      "date": "2026-10-10",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #68700: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#68702",
+    "opened": "2026-10-27",
+    "closed": "2026-11-03",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zmiana adresu e-mail do logowania. Użytkownik zmienił skrzynkę służbową i nie ma dostępu do starej. Jak zmienić login, żeby zachować historię działań?",
+    "reminders": [
+     {
+      "date": "2026-11-01",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #68702: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#68704",
+    "opened": "2026-11-01",
+    "closed": "2026-11-04",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 5% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#68705",
+    "opened": "2026-11-22",
+    "closed": "2026-11-26",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 10 200 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": [
+     {
+      "date": "2026-11-25",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#68707",
+    "opened": "2026-11-26",
+    "closed": null,
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": [
+     {
+      "date": "2026-11-29",
+      "text": "Prosimy o odpowiedź na zgłoszenie #68707 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05470",
+    "date": "2026-08-06",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Czy możecie przyspieszyć obsługę naszego zgłoszenia?"
+   },
+   {
+    "id": "M05473",
+    "date": "2026-09-13",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 3
+   },
+   {
+    "id": "M05471",
+    "date": "2026-10-10",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Odpowiedź na zgłoszenie #40001 przyszła dopiero po kilkunastu dniach."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/015864",
+    "due": "2026-08-15",
+    "paid": "2026-08-22",
+    "amount, PLN": 946.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ostonex Systems is At-risk (health 30.1, 70% chance of notice in the next 90 days), mainly because support answers are slow and overtime ticket #68707 is still open before renewal on 2027-01-22.",
+  "situation": [
+   {
+    "text": "Health score is 30.1 (At-risk) with a 70% chance of notice in the next 90 days. Renewal is on 2027-01-22, in 53 days, with a 9% price list change. The biggest score losses are slow tickets (24.0 points) and the NPS answer (14.4 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #68707 is open. It was opened on 2026-11-26: overtime hours for shift and part-time staff did not reach the payroll list, though they show correctly in the working-time report. On 2026-11-29 the client wrote that without an answer by the end of the day they would have to move the payout.",
+    "sources": [
+     "#68707"
+    ]
+   },
+   {
+    "text": "The slow-response pattern repeats. ZUS ticket #68700 (121 people failing validation) was opened on 2026-10-02, escalated, and closed on 2026-10-25. On 2026-10-10 the client wrote that they were still waiting for a first reaction. Reminders also came on #68702 (2026-11-01) and #68705 (2026-11-25), and on #68697 (2026-08-31). On #68705 and #68697 the client asked to pass the case to a decision-maker.",
+    "sources": [
+     "#68700",
+     "#68702",
+     "#68705",
+     "#68697"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead (in the role since 2025-03-07) wrote twice about slow support, on 2026-08-06 and 2026-10-10. The same role gave NPS 3 out of 10 on 2026-09-13, with no comment text. The score also shows 7 tickets on payroll days in the last 60 days, against a normal 2.7 for this client.",
+    "sources": [
+     "M05470",
+     "M05471",
+     "M05473",
+     "A0744-C3",
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll service itself ran fine. The last four payroll runs were on time, with 0 corrections and ZUS declarations accepted. One invoice, FV/015864, was due on 2026-08-15 and paid on 2026-08-22. The risk comes from support handling, not from payroll results.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "FV/015864"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#68707",
+    "quote": "W przeciwnym razie będziemy musieli przesunąć wypłatę.",
+    "meaning": "Otherwise we will have to postpone the payout.",
+    "why_it_matters": "The client links the open overtime ticket directly to a payout date. Know its status before you dial."
+   },
+   {
+    "source": "#68700",
+    "quote": "nadal czekamy na pierwszą reakcję zespołu wsparcia",
+    "meaning": "We are still waiting for the support team's first reaction.",
+    "why_it_matters": "It shows the ZUS ticket went days without a first reply. This is the core of the slow-support complaint."
+   },
+   {
+    "source": "M05471",
+    "quote": "Odpowiedź na zgłoszenie #40001 przyszła dopiero po kilkunastu dniach.",
+    "meaning": "The answer to ticket #40001 came only after more than ten days.",
+    "why_it_matters": "It is the client's own account of slow answers, sent by email on 2026-10-10. The data does not show ticket #40001, so ask which case they mean."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the exact deadline for the next payout, and what do you need on ticket #68707 to keep it on the planned date?",
+   "Which earlier tickets, including the one you mentioned in your email of 2026-10-10, still have anything unresolved on your side?",
+   "Who on your side should get status updates on open tickets, and who decides about the renewal on 2027-01-22?"
+  ],
+  "playbook_note": "Support recovery fits because ticket #68707 is open with a client reminder, several tickets were escalated, and the client has repeatedly chased answers (#68700, #68702, #68705, #68697). Payroll runs are fine, so the fix is ticket ownership and a clear plan, not a product change.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change while ticket #68707 is unresolved.",
+   "Do not promise a fix date for #68707 before the support lead confirms an owner and a time."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13638,
+  "output_tokens": 2621,
+  "cost_usd": 0.0739369,
+  "latency_s": 18.53737945802277,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "key": "A0932_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0932",
+   "name": "Raviran Market sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Elbląg",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2019-01-12",
+   "ARR, PLN": 6200,
+   "employees on payroll": 65,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 59.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 16,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 22.5,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 14); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 7.1,
+     "fact": "Renewal on 2027-01-12, in 43 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-12",
+   "days left": 43,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0932-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0932-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#75063",
+    "opened": "2026-10-21",
+    "closed": "2026-10-23",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 7 200 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": []
+   },
+   {
+    "id": "#75064",
+    "opened": "2026-10-24",
+    "closed": "2026-10-25",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#75065",
+    "opened": "2026-10-27",
+    "closed": "2026-10-28",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06835",
+    "date": "2026-08-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "We wrześniu startujemy z nowym zakładem produkcyjnym i zatrudnimy tam 59 pracowników. Jak ująć potrącenie z wynagrodzenia na rzecz komornika? Pytam, bo pierwszy raz mamy taki przypadek."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Raviran Market is At-risk (health 59.9) mainly because logins fell sharply, and renewal on 2027-01-12 comes with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Logins dropped: 6 logins a week in the last 4 weeks, against 14 in the 12 weeks before. 1.2 of 2 licensed users are active per week. This is the biggest loss of points in the score. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-12, in 43 days, with a 9% price list change. The score shows a 16% chance of notice in the next 90 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office, and no meetings were held in the last 12 months. Two contacts are on file: an HR and payroll lead and the owner.",
+    "sources": [
+     "score",
+     "A0932-C1",
+     "A0932-C2"
+    ]
+   },
+   {
+    "text": "Three tickets were opened and closed within days in October: a PPK contribution total that differs by 7 200 zł from the payslips, a missing parental tax relief note on PIT-11, and managers seeing data of the whole company instead of their team. None was escalated.",
+    "sources": [
+     "#75063",
+     "#75064",
+     "#75065"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead wrote on 2026-08-11 that a new production site would start in September with 59 pracowników hired, and asked how to record a bailiff deduction, a first case for them. Payroll for 2026-08, 2026-09 and 2026-10 ran on time, with 0 corrections and ZUS accepted. The client pays for PPK and leave, and 65 employees are on payroll.",
+    "sources": [
+     "M06835",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06835",
+    "quote": "Jak ująć potrącenie z wynagrodzenia na rzecz komornika?",
+    "meaning": "How should a salary deduction for a bailiff be recorded?",
+    "why_it_matters": "The client was dealing with a new payroll case as the company grew. The data does not show whether it was resolved or whether the answer came from the product."
+   },
+   {
+    "source": "#75063",
+    "quote": "Suma składek PPK w zestawieniu różni się o 7 200 zł od sumy z pasków.",
+    "meaning": "The PPK contribution total in the report differs by 7 200 zł from the total on the payslips.",
+    "why_it_matters": "PPK is a paid module. The ticket is closed, but the call should confirm the client considers the figures settled."
+   },
+   {
+    "source": "#75065",
+    "quote": "Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu.",
+    "meaning": "Department managers should see only the leave and working time of their own team.",
+    "why_it_matters": "It concerns the leave module they pay for and how access is set up. It is a good starting point for a setup session."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who uses the system day to day now, and has anything changed in who works in it since the new production site started?",
+   "Which parts of PPK and leave do you use today, and which would you like to set up properly, for example manager access to their own team's data?",
+   "Who decides on the renewal on 2027-01-12, and what do you need to see before then?"
+  ],
+  "playbook_note": "The Adoption plan fits because only 1.2 of 2 licensed users are active per week, logins fell, and the client pays for PPK and leave. Two of the three October tickets concerned PPK and leave-related access, which gives a concrete reason to offer a setup session. The data does not show which onboarding steps are open, so ask.",
+  "avoid": [
+   "Do not guess why logins fell. The data does not show the cause, so ask.",
+   "Do not open with the 9% price list change. Start with how they use the product and the modules they pay for."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11161,
+  "output_tokens": 2021,
+  "cost_usd": 0.058028899999999994,
+  "latency_s": 15.3559265829972,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

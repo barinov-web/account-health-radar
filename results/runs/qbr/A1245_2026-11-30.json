@@ -1,0 +1,153 @@
+{
+ "key": "A1245_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Wenarrin Budownictwo S.A.",
+   "size": "large",
+   "sector": "Construction",
+   "plan": "Enterprise",
+   "client since": "2025-04-16"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 1603,
+    "employees on payroll now": 1684,
+    "licensed users": 6,
+    "active users per week, first quarter": 3.1,
+    "active users per week, last quarter": 4.2
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "e-files",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "e-files",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 82,
+    "tickets on payroll days (25th to 5th)": 27,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 21
+     },
+     {
+      "type": "user access",
+      "tickets": 12
+     },
+     {
+      "type": "PIT forms",
+      "tickets": 8
+     }
+    ]
+   },
+   "NPS answers": [
+    {
+     "date": "2026-03-18",
+     "score (0-10)": 8
+    }
+   ],
+   "Topics the client raised": [
+    {
+     "topic": "growth",
+     "messages": 1
+    },
+    {
+     "topic": "positive feedback",
+     "messages": 1
+    },
+    {
+     "topic": "invoices",
+     "messages": 1
+    },
+    {
+     "topic": "training",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Wenarrin Budownictwo finished without problems, and all 12 ZUS declarations were accepted. The number of employees on payroll grew from 1603 to 1684, and all three paid modules are in use. Support tickets, especially around payroll days and user access, are where we can improve next.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably for the whole period: 12 payroll runs, all 12 finished without problems, and all 12 ZUS declarations were accepted. This held while the number of employees on payroll grew from 1603 to 1684.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "All three modules you pay for (PPK, e-files and the employee portal) were used in the last quarter, so none of the paid modules is sitting idle.",
+    "table_rows": [
+     "Modules"
+    ]
+   },
+   {
+    "text": "Use of the service grew: the average number of active users per week went from 3.1 in the first quarter to 4.2 in the last quarter. Support closed tickets in a median of 2.0 days, and your NPS answer of 8 (March 2026) along with your positive feedback shows the service is working for you.",
+    "table_rows": [
+     "People and users",
+     "Support",
+     "NPS answers",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Support load is concentrated in a few areas. Of 82 tickets, 21 were how-to questions, 12 were about user access and 8 were about PIT forms. You also raised training as a topic. Better training could reduce these repeated questions.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   },
+   {
+    "text": "27 of the 82 tickets came in on payroll days (25th to 5th), which is when a fast answer matters most. We should look at how to prepare your team so that routine questions are solved before these days.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "Only 6 licensed users work with the service for a company of 1684 employees on payroll, and about 4.2 of them are active in a given week. As the company grows, it is worth checking that the right people have access and know the system.",
+    "table_rows": [
+     "People and users"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Run a training session for your payroll team on the most common how-to topics and PIT forms, and then check in the Support table that tickets of these types go down compared with this period.",
+   "Review user access together: confirm who needs a licence and set up access before payroll days, so that access tickets (12 this period) go down.",
+   "Keep all payroll runs finished without problems and all ZUS declarations accepted, and keep all three paid modules in use."
+  ],
+  "questions_for_the_client": [
+   "Which topics would you like the training to cover first: general how-to questions, PIT forms or user access?",
+   "Do you plan to add more users or change who works in the system as the number of employees grows?",
+   "Are there tasks on payroll days (25th to 5th) where you would like more support or preparation from us?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9676,
+  "output_tokens": 1047,
+  "cost_usd": 0.011441400000000001,
+  "latency_s": 8.872836750000715,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "key": "A0148_2026-04-06",
+ "facts": {
+  "date of the call": "2026-04-06",
+  "account": {
+   "id": "A0148",
+   "name": "Velarnex Market sp. z o.o.",
+   "size": "large",
+   "sector": "Retail",
+   "city": "Rzeszów",
+   "plan": "Enterprise",
+   "licensed users": 12,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2023-09-14",
+   "ARR, PLN": 20600,
+   "employees on payroll": 306,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 43.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 44,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "6 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.3.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 3 escalated in the last 60 days; 4 reminders from the client in the last 60 days.",
+     "sources": [
+      "#45744",
+      "#45745",
+      "#45748"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M01084"
+     ]
+    },
+    {
+     "label": "Growth",
+     "points lost": -0.7,
+     "fact": "Growth: employees +6% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-09-14",
+   "days left": 161,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0148-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0148-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#45739",
+    "opened": "2025-12-28",
+    "closed": "2025-12-29",
+    "category": "bug",
+    "escalated": false,
+    "text": "Pusty raport listy płac. Po wybraniu grudnia raport listy płac otwiera się pusty, choć lista jest zatwierdzona. Inne miesiące działają.",
+    "reminders": []
+   },
+   {
+    "id": "#45740",
+    "opened": "2025-12-29",
+    "closed": "2025-12-31",
+    "category": "bug",
+    "escalated": false,
+    "text": "Pusty raport listy płac. Po wybraniu grudnia raport listy płac otwiera się pusty, choć lista jest zatwierdzona. Inne miesiące działają.",
+    "reminders": []
+   },
+   {
+    "id": "#45741",
+    "opened": "2026-02-05",
+    "closed": "2026-02-10",
+    "category": "user access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": [
+     {
+      "date": "2026-02-08",
+      "text": "Piszemy ponownie w sprawie zgłoszenia #45741. Nadal nie mamy odpowiedzi, a wypłaty są zaplanowane na 2. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#45742",
+    "opened": "2026-02-10",
+    "closed": "2026-02-13",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie mogę się zalogować do systemu. Po wpisaniu hasła pojawia się komunikat o nieprawidłowych danych, choć nic nie zmienialiśmy. Prosimy o reset dostępu.",
+    "reminders": []
+   },
+   {
+    "id": "#45743",
+    "opened": "2026-02-12",
+    "closed": "2026-02-13",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik przelewów odrzucony przez bank. Wygenerowany plik z przelewami wynagrodzeń nie został przyjęty w bankowości. Bank wskazuje błąd formatu pliku.",
+    "reminders": []
+   },
+   {
+    "id": "#45744",
+    "opened": "2026-03-02",
+    "closed": "2026-03-15",
+    "category": "bug",
+    "escalated": true,
+    "text": "Przycisk zatwierdzenia listy nie reaguje. Po kliknięciu zatwierdzenia listy płac nic się nie dzieje i nie ma komunikatu. Próbowaliśmy w dwóch przeglądarkach.",
+    "reminders": [
+     {
+      "date": "2026-03-09",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   },
+   {
+    "id": "#45745",
+    "opened": "2026-03-02",
+    "closed": "2026-03-07",
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#45746",
+    "opened": "2026-03-16",
+    "closed": "2026-03-23",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Ekwiwalent za niewykorzystany urlop. Przy rozwiązaniu umowy ekwiwalent policzył się za inną liczbę dni niż wynika z karty urlopowej. Chcemy poznać sposób wyliczenia.",
+    "reminders": []
+   },
+   {
+    "id": "#45747",
+    "opened": "2026-03-21",
+    "closed": "2026-03-27",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": [
+     {
+      "date": "2026-03-25",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   },
+   {
+    "id": "#45748",
+    "opened": "2026-03-25",
+    "closed": null,
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku marca. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#45749",
+    "opened": "2026-03-27",
+    "closed": "2026-04-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku marca. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": [
+     {
+      "date": "2026-04-01",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za marzec."
+     }
+    ]
+   },
+   {
+    "id": "#45750",
+    "opened": "2026-04-03",
+    "closed": null,
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zamknąć miesiąc rozliczeniowy. Pierwszy raz zamykamy listę płac samodzielnie. Jakie kroki trzeba wykonać przed zatwierdzeniem i w jakiej kolejności?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01078",
+    "date": "2026-02-26",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Klientka poprosiła o szkolenie dla nowej osoby w kadrach."
+   },
+   {
+    "id": "M01084",
+    "date": "2026-03-12",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Piszemy po raz trzeci w tej samej sprawie i nikt nie odpowiada."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-25",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/003181",
+    "due": "2026-03-15",
+    "paid": "2026-03-20",
+    "amount, PLN": 1727.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Velarnex Market is At-risk (health 43.1, a 44% chance of notice in the next 90 days), mainly because support tickets stay open and the client keeps chasing around payroll days.",
+  "situation": [
+   {
+    "text": "Health score is 43.1 (At-risk), with a 44% chance of notice in the next 90 days. The biggest losses come from tickets on payroll days (6 in the last 60 days; normal for this client is 1.3) and from slow tickets (3 escalated and 4 client reminders in the last 60 days).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #45748 (how to reduce one person's working time from the start of March without changing history) has been open since 2026-03-25 and is escalated. The same question was filed again as #45749 on 2026-03-27 and closed on 2026-04-03. On 2026-04-01 the client wrote there that it was their third message and that they need a solution before closing March payroll. The data does not show why #45748 is still open.",
+    "sources": [
+     "#45748",
+     "#45749"
+    ]
+   },
+   {
+    "text": "A new ticket, #45750, was opened on 2026-04-03 and is still open. The client says it is the first time they close the payroll list on their own and asks for the steps and their order. The March payroll ran on 2026-03-28, and its ZUS declaration is marked as not sent yet.",
+    "sources": [
+     "#45750",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "Earlier escalated tickets also took long. #45744 (the approve-list button does nothing) was open from 2026-03-02 to 2026-03-15, with a client reminder on 2026-03-09. #45745 (how to add a pay component) was escalated and closed on 2026-03-07. The leave request ticket #45747 had a reminder on 2026-03-25.",
+    "sources": [
+     "#45744",
+     "#45745",
+     "#45747"
+    ]
+   },
+   {
+    "text": "On 2026-03-12 the HR and payroll lead wrote by e-mail that this was the third time on the same matter and nobody answered. The renewal is on 2026-09-14 and the price list changes by 9%. Invoice FV/003181 was due on 2026-03-15 and paid on 2026-03-20.",
+    "sources": [
+     "M01084",
+     "score",
+     "FV/003181",
+     "A0148-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M01084",
+    "quote": "Piszemy po raz trzeci w tej samej sprawie i nikt nie odpowiada.",
+    "meaning": "We are writing for the third time about the same matter and nobody replies.",
+    "why_it_matters": "The client says they have had to repeat themselves. It is the only message in the last 90 days tagged as slow support. Ask which matter this was; the data does not name it."
+   },
+   {
+    "source": "#45750",
+    "quote": "Pierwszy raz zamykamy listę płac samodzielnie.",
+    "meaning": "This is the first time we are closing the payroll list on our own.",
+    "why_it_matters": "The client is doing a new step alone, and the ticket is open. Support needs to answer it before the March close is finished. The ZUS declaration for March is marked as not sent yet."
+   },
+   {
+    "source": "#45748",
+    "quote": "Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "meaning": "Please give us instructions on how to record this without changing history.",
+    "why_it_matters": "This request has been open since 2026-03-25 and is escalated. A duplicate ticket was closed, but this one was not."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of your requests are still unanswered right now, and which one must be solved first before the March close?",
+   "Where do you stand with closing the March payroll and sending the ZUS declaration, and what do you need from us to finish it?",
+   "Who on your side will close payroll in the coming months, and do you want the training for the new HR person that you asked about on 2026-02-26?"
+  ],
+  "playbook_note": "Support recovery fits because tickets stay open for days, 3 were escalated in the last 60 days, and the client has chased answers several times (4 reminders, plus the e-mail on 2026-03-12). Before the call, get a status and an owner for #45748 and #45750 from the support lead.",
+  "avoid": [
+   "Do not promise a solution date for #45748 or #45750 before the support lead has confirmed the status and an owner.",
+   "Do not bring up the 9% price list change or the renewal on 2026-09-14 on this call. The open tickets come first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13142,
+  "output_tokens": 2421,
+  "cost_usd": 0.0699529,
+  "latency_s": 17.99071320903022,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "key": "A0978_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0978",
+   "name": "Fenennex Biuro sp.j.",
+   "size": "small",
+   "sector": "Professional services",
+   "city": "Katowice",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [],
+   "client since": "2023-01-26",
+   "ARR, PLN": 2800,
+   "employees on payroll": 16,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 57.7,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 18,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), price (1).",
+     "sources": [
+      "M07149",
+      "M07148"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 6.0,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 6); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.3,
+     "fact": "Renewal on 2027-01-26, in 57 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-26",
+   "days left": 57,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0978-C3",
+    "role": "HR and payroll lead",
+    "since": "2025-04-28",
+    "until": null
+   },
+   {
+    "id": "A0978-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0978-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-04-28"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#76729",
+    "opened": "2026-08-20",
+    "closed": "2026-08-23",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#76730",
+    "opened": "2026-11-27",
+    "closed": null,
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07147",
+    "date": "2026-08-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Piszę w sprawie zgłoszenia #40001: znaleźliśmy odpowiedź w instrukcji, więc można je zamknąć po Państwa stronie."
+   },
+   {
+    "id": "M07148",
+    "date": "2026-11-05",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "price"
+    ],
+    "text": "Przy obecnych cięciach wydatków nie wiem, czy utrzymamy ten poziom opłat."
+   },
+   {
+    "id": "M07149",
+    "date": "2026-11-25",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Nowy dyrektor finansowy przyzwyczaił się do innego narzędzia i chciałby je u nas wprowadzić."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Fenennex Biuro is at risk: the owner mentioned a price concern on 2026-11-05 and a new finance director who wants another tool on 2026-11-25, with renewal on 2027-01-26.",
+  "situation": [
+   {
+    "text": "Health score is 57.7 (At-risk), with an 18% chance of notice in the next 90 days. The biggest loss of points (24.0) comes from message topics: price and another tool.",
+    "sources": [
+     "score",
+     "M07148",
+     "M07149"
+    ]
+   },
+   {
+    "text": "On 2026-11-05 the owner wrote about current spending cuts and said they did not know whether they would keep this level of fees. On 2026-11-25 the owner wrote that the new finance director is used to another tool and would like to bring it in.",
+    "sources": [
+     "M07148",
+     "M07149"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-26, in 57 days, with a 9% price list change. The plan is Start, ARR is PLN 2800, with 1 licensed user and no paid modules.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #76730, opened 2026-11-27, is still open: the session logs the user out after a few minutes while working on the payroll list, and unsaved changes are lost. It is not escalated and has no reminders. Logins fell to 4 a week in the last 4 weeks (6 in the 12 weeks before).",
+    "sources": [
+     "#76730",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll for 16 employees ran on time in August, September and October 2026, with 0 corrections after the run and ZUS declarations accepted. The client is served through an accounting office. The HR and payroll lead (contact since 2025-04-28) and the owner are the contacts on record.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score",
+     "A0978-C3",
+     "A0978-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07149",
+    "quote": "Nowy dyrektor finansowy przyzwyczaił się do innego narzędzia i chciałby je u nas wprowadzić.",
+    "meaning": "The new finance director is used to another tool and would like to introduce it at the company.",
+    "why_it_matters": "This is a direct mention of another tool close to renewal. The data does not show which tool it is or who decides."
+   },
+   {
+    "source": "M07148",
+    "quote": "Przy obecnych cięciach wydatków nie wiem, czy utrzymamy ten poziom opłat.",
+    "meaning": "With the current spending cuts, the owner does not know whether they will keep this level of fees.",
+    "why_it_matters": "It links price to the renewal, which comes with a 9% price list change."
+   },
+   {
+    "source": "#76730",
+    "quote": "System co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "meaning": "The system logs the user out every few minutes and unsaved changes are lost.",
+    "why_it_matters": "It is an open problem in daily payroll work, raised 2026-11-27, just before the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the new finance director's role in the decision on payroll software, and when is it to be made?",
+   "Which other tool has been named, and what does it do that they need and do not get from us today?",
+   "What budget or fee level would they need for the renewal, and which options (term, modules, payment schedule) should we look at?"
+  ],
+  "playbook_note": "Value review before renewal fits because the owner raised price on 2026-11-05 and another tool on 2026-11-25, and renewal is on 2027-01-26. The payroll runs, employee count and tickets give the data for a one-page value summary.",
+  "avoid": [
+   "Do not promise a discount or a price change on the call. Any discount needs approval.",
+   "Do not treat the open session ticket #76730 as solved. Check its status before the call, and do not give a cause or a fix date the data does not show."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11295,
+  "output_tokens": 1358,
+  "cost_usd": 0.051934900000000006,
+  "latency_s": 9.70411845901981,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "batch": "B0079",
+ "ids": [
+  "M02156",
+  "M02157",
+  "M02161",
+  "M02158",
+  "M02159",
+  "M02163",
+  "M02162",
+  "M02164",
+  "M02165",
+  "M02168",
+  "M02169",
+  "M02170",
+  "M02171",
+  "M02172",
+  "M02173",
+  "M02167",
+  "M02174",
+  "M02176",
+  "M02179",
+  "M02177",
+  "M02180",
+  "M02181",
+  "M02182",
+  "M02183",
+  "M02184"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M02156",
+    "topics": []
+   },
+   {
+    "id": "M02157",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M02161",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M02158",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M02159",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M02163",
+    "topics": [
+     "praise",
+     "training"
+    ]
+   },
+   {
+    "id": "M02162",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02164",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M02165",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M02168",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02169",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02170",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M02171",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02172",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M02173",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M02167",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M02174",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M02176",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M02179",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02177",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M02180",
+    "topics": []
+   },
+   {
+    "id": "M02181",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M02182",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M02183",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M02184",
+    "topics": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11112,
+  "output_tokens": 500,
+  "cost_usd": 0.042065200000000004,
+  "latency_s": 4.837803500005975,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

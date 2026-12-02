@@ -1,0 +1,210 @@
+{
+ "key": "A1051_2026-02-09",
+ "facts": {
+  "date of the call": "2026-02-09",
+  "account": {
+   "id": "A1051",
+   "name": "Solemon Budownictwo sp.j.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [],
+   "client since": "2019-06-29",
+   "ARR, PLN": 3200,
+   "employees on payroll": 11,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 51.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 28,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 18.8,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 10); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: fewer employees (1).",
+     "sources": [
+      "M07703"
+     ]
+    },
+    {
+     "label": "Employees on payroll",
+     "points lost": 12.0,
+     "fact": "11 employees on the payroll, 15 thirteen weeks ago (-27%; similar companies in the sector: -6%).",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-06-29",
+   "days left": 140,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Right-size the plan",
+   "when to use": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+   "steps": [
+    "Confirm the new headcount and plans for the year.",
+    "Prepare a plan option that fits the smaller team (with your manager's approval).",
+    "Show which modules still save them time at the new size."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1051-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1051-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#79599",
+    "opened": "2025-11-04",
+    "closed": "2025-11-05",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Plik do instytucji finansowej PPK. Przygotowany plik z wpłatami PPK za październik został odrzucony przez instytucję zarządzającą. Prosimy o wskazanie błędu.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07703",
+    "date": "2026-01-27",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "fewer employees"
+    ],
+    "text": "Likwidujemy zakład produkcyjny i proszę o informację, jak w systemie rozliczyć odejścia pracowników z tego zakładu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Solemon Budownictwo is At-risk (health 51.3, a 28% chance of notice in the next 90 days). The owner wrote that they are closing a production site, and payroll has dropped to 11 employees.",
+  "situation": [
+   {
+    "text": "On 2026-01-27 the owner emailed that the company is closing a production site. They asked how to process the departures of that site's employees in the system. This is the only topic in the last 90 days of messages.",
+    "sources": [
+     "M07703",
+     "A1051-C2"
+    ]
+   },
+   {
+    "text": "Employees on payroll: 11, against 15 thirteen weeks ago (-27%). Similar companies in the sector: -6%. The data does not show how many of the remaining 11 are tied to the closing site.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is down: 4 logins a week in the last 4 weeks, against 10 in the 12 weeks before. On average 0.8 of 2 licensed users are active per week. The client is served through an accounting office.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-06-29 (140 days left), with a 9% price list change. The account is on the Start plan with no paid modules, at 3200 PLN ARR.",
+    "sources": [
+     "A1051"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2025-10 to 2026-01 were all on time with no corrections. The ZUS declaration for 2026-01 is marked as not sent yet. The 2025-10 PPK file ticket #79599 was closed on 2025-11-05.",
+    "sources": [
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "#79599"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07703",
+    "quote": "Likwidujemy zakład produkcyjny i proszę o informację, jak w systemie rozliczyć odejścia pracowników z tego zakładu.",
+    "meaning": "We are closing down a production site. Please tell us how to process the departures of employees from that site in the system.",
+    "why_it_matters": "It is the client's own statement of a closure and an open how-to question. It confirms the fall in headcount and gives a concrete reason to call."
+   }
+  ],
+  "questions_for_the_call": [
+   "Has the owner's 2026-01-27 question about processing departures from the closing site been answered, and who is handling those departures in the system?",
+   "How many employees will be on payroll once the site is closed, and what are the plans for the rest of the year?",
+   "Who will process payroll and the ZUS declaration for 2026-01 and the following months: the company, the accounting office, or both?"
+  ],
+  "playbook_note": "The playbook is \"Right-size the plan\". It fits because payroll fell from 15 to 11 employees and the owner wrote about closing a production site, which is the playbook's trigger. Confirm the new headcount first, then prepare a smaller-team option with your manager's approval.",
+  "avoid": [
+   "Do not promise a cheaper plan or a price on the call. Any plan option needs your manager's approval first.",
+   "Do not assume how many employees leave with the site. Ask for the number."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10905,
+  "output_tokens": 1780,
+  "cost_usd": 0.0188943,
+  "latency_s": 13.402776457951404,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

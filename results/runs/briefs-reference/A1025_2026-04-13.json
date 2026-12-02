@@ -1,0 +1,223 @@
+{
+ "key": "A1025_2026-04-13",
+ "facts": {
+  "date of the call": "2026-04-13",
+  "account": {
+   "id": "A1025",
+   "name": "Heleris Fabryka sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Rzeszów",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2019-07-05",
+   "ARR, PLN": 5400,
+   "employees on payroll": 53,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": []
+  },
+  "renewal": {
+   "date": "2026-07-05",
+   "days left": 83,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1025-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1025-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#78603",
+    "opened": "2026-01-16",
+    "closed": "2026-01-18",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#78604",
+    "opened": "2026-01-18",
+    "closed": "2026-01-21",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Korekta PIT-11 po zmianie list płac. Po poprawieniu listy płac za styczeń trzeba skorygować już wysłany PIT-11. Jak wygenerować korektę?",
+    "reminders": []
+   },
+   {
+    "id": "#78605",
+    "opened": "2026-02-22",
+    "closed": "2026-02-26",
+    "category": "user access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": [
+     {
+      "date": "2026-02-25",
+      "text": "To trzecia wiadomość w tej sprawie. Potrzebujemy rozwiązania przed zamknięciem rozliczenia za luty."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07515",
+    "date": "2026-04-03",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Rozmówca chciał wiedzieć, czy stawki poniżej nowego minimum zostaną wychwycone automatycznie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Heleris Fabryka is healthy (score 100, a 1% chance of notice in the next 90 days), and the call is a routine check-in ahead of the 2026-07-05 renewal and the 9% price list change.",
+  "situation": [
+   {
+    "text": "The score is 100 (Healthy) with no negative reasons listed. The chance of a notice in the next 90 days is 1%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs from 2025-12 to 2026-03 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time. The latest run was on 2026-04-07. There are no late invoices.",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "The most recent contact is a call note from 2026-04-03 on 2026 law changes. The contact asked whether rates below the new minimum would be caught automatically. The data does not show the answer given or whether the question is still open.",
+    "sources": [
+     "M07515"
+    ]
+   },
+   {
+    "text": "Three tickets were raised in early 2026, all closed and none escalated: e-ZLA sick leave not arriving (#78603), a PIT-11 correction (#78604) and expired employee portal activation links (#78605). On #78605 the client sent a reminder on 2026-02-25 saying it was the third message on the matter and that they needed a fix before closing February payroll. The ticket closed on 2026-02-26.",
+    "sources": [
+     "#78603",
+     "#78604",
+     "#78605"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-05, 83 days away, and the price list changes by 9%. The account is Pro with 3 licensed users and 53 employees on payroll. ARR is 5400 PLN. The two known contacts are the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "score",
+     "A1025-C1",
+     "A1025-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07515",
+    "quote": "Rozmówca chciał wiedzieć, czy stawki poniżej nowego minimum zostaną wychwycone automatycznie.",
+    "meaning": "The contact wanted to know whether rates below the new minimum would be caught automatically.",
+    "why_it_matters": "It is the latest open topic on file and it concerns 2026 law changes. Confirm it was answered and whether it affects their payroll."
+   },
+   {
+    "source": "#78605",
+    "quote": "Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł.",
+    "meaning": "Several people report that the activation link to the employee portal has expired.",
+    "why_it_matters": "This ticket had a client reminder on 2026-02-25. Check that portal access is now working for employees."
+   },
+   {
+    "source": "#78603",
+    "quote": "Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie.",
+    "meaning": "Employees' sick leave certificates do not appear in the system even though they were issued electronically.",
+    "why_it_matters": "It concerned ZUS data intake. Confirm e-ZLA has arrived normally since the ticket closed on 2026-01-18."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and what would you change in how it was prepared or checked?",
+   "Which 2026 law changes, such as the new minimum rates, are you still working through, and what do you need from us on them?",
+   "Are any changes planned in the company, such as headcount, new locations or modules, before the 2026-07-05 renewal?"
+  ],
+  "playbook_note": "The Check-in call fits because there are only small signals and none dominates: a few closed tickets, one open law-change question and an upcoming renewal with a price list change. The score and payroll runs show no problem to fix, so the call is to learn what is changing and record it in the CRM.",
+  "avoid": [
+   "Do not treat this as a rescue or retention call. The data shows no risk signal, and the 1% chance of notice does not call for one.",
+   "Do not open with the 9% price list change or push the renewal. Ask about payroll and company plans first, and answer on pricing only if the client raises it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10985,
+  "output_tokens": 2015,
+  "cost_usd": 0.0212523,
+  "latency_s": 14.402998916979413,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

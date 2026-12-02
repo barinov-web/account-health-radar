@@ -1,0 +1,294 @@
+{
+ "key": "A0283_2026-08-10",
+ "facts": {
+  "date of the call": "2026-08-10",
+  "account": {
+   "id": "A0283",
+   "name": "Wenurin Produkcja sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Nowy Sącz",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2023-10-03",
+   "ARR, PLN": 16700,
+   "employees on payroll": 212,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": [
+    {
+     "label": "Growth",
+     "points lost": -8.5,
+     "fact": "Growth: employees +8% in 13 weeks; 1 message about adding people or modules.",
+     "sources": [
+      "M02057"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-10-03",
+   "days left": 54,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0283-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0283-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#51271",
+    "opened": "2026-04-15",
+    "closed": "2026-04-20",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": [
+     {
+      "date": "2026-04-18",
+      "text": "Prosimy o odpowiedź na zgłoszenie #51271 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#51272",
+    "opened": "2026-04-18",
+    "closed": "2026-04-22",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "ZUS zwrócił dokumenty z uwagami. W PUE ZUS widzimy komunikat o niezgodności składek w deklaracji za kwiecień. Różnica to 16 400 zł, nie wiemy, skąd się wzięła.",
+    "reminders": []
+   },
+   {
+    "id": "#51273",
+    "opened": "2026-05-01",
+    "closed": "2026-05-02",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   },
+   {
+    "id": "#51274",
+    "opened": "2026-05-17",
+    "closed": "2026-05-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#51275",
+    "opened": "2026-05-22",
+    "closed": "2026-05-24",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#51276",
+    "opened": "2026-05-29",
+    "closed": "2026-05-31",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#51277",
+    "opened": "2026-06-02",
+    "closed": "2026-06-03",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   },
+   {
+    "id": "#51278",
+    "opened": "2026-06-08",
+    "closed": "2026-06-15",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 16 500 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": [
+     {
+      "date": "2026-06-11",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #51278: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#51279",
+    "opened": "2026-06-15",
+    "closed": "2026-06-17",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02051",
+    "date": "2026-06-02",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Klientka pochwaliła szybkie odpowiedzi opiekuna konta."
+   },
+   {
+    "id": "M02057",
+    "date": "2026-07-15",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "Założyliśmy nową spółkę córkę i chcemy, by płace obu spółek były w jednym systemie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-07-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Wenurin Produkcja is healthy (score 100, 1% chance of notice in the next 90 days); the one thing to act on is growth: a new subsidiary the client wants in the same system.",
+  "situation": [
+   {
+    "text": "Health score is 100, status Healthy, with a 1% chance of notice in the next 90 days. The only listed score factor is Growth: employees +8% in 13 weeks and 1 message about adding people or modules.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-07-15 the HR and payroll lead e-mailed that the client has set up a new subsidiary and wants payroll for both companies in one system. The client is on the Pro plan with 3 licensed users and 212 employees on payroll. The data does not show the subsidiary's size or timing.",
+    "sources": [
+     "M02057",
+     "A0283"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-10-03, 54 days left, and the price list changes by 9%. The subsidiary request may affect what the client needs at renewal.",
+    "sources": [
+     "A0283"
+    ]
+   },
+   {
+    "text": "Payroll is stable: the runs for 2026-04, 2026-05, 2026-06 and 2026-07 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time. There are no late invoices.",
+    "sources": [
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06",
+     "payroll:2026-07"
+    ]
+   },
+   {
+    "text": "Support history from April to June covered access, ZUS, imports and how-to questions. The same question about a longer working-time settlement period was filed twice (#51274, #51275). On #51278 the client wrote a reminder on 2026-06-11 saying it was still waiting for a first reaction. The ticket closed on 2026-06-15. On 2026-06-02 a call note records that the client praised the account manager's quick replies.",
+    "sources": [
+     "#51274",
+     "#51275",
+     "#51278",
+     "M02051"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02057",
+    "quote": "Założyliśmy nową spółkę córkę i chcemy, by płace obu spółek były w jednym systemie.",
+    "meaning": "We have set up a new subsidiary and want the payroll of both companies in one system.",
+    "why_it_matters": "It is a concrete growth plan and the main reason for the call. It may mean more employees, users or a second company set-up before the 2026-10-03 renewal."
+   },
+   {
+    "source": "#51274",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than one month.",
+    "why_it_matters": "It shows a planned change in how the client organises working time. The same question was filed again in #51275, so check whether it is settled."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the 2026-07 payroll go, and is anything changing in the company in the coming months?",
+   "What is the plan for the new subsidiary: when should its payroll start in our system, and roughly how many employees will it have?",
+   "Who will work in the system for the second company, and has the longer working-time settlement period been set up yet?"
+  ],
+  "playbook_note": "Check-in call fits because the account is healthy and the signals are small, with none dominant: a growth message, 8% more employees and a renewal on 2026-10-03. The steps are to ask about the last payroll and any changes in the company, then record what you hear in the CRM.",
+  "avoid": [
+   "Do not turn the call into a sales pitch or quote prices for the subsidiary before you know its size and timing.",
+   "Do not open with the April to June support tickets as problems; they are closed and the last four payroll runs were clean."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12242,
+  "output_tokens": 2207,
+  "cost_usd": 0.0642129,
+  "latency_s": 16.36930370796472,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

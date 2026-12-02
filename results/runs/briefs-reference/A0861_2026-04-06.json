@@ -1,0 +1,241 @@
+{
+ "key": "A0861_2026-04-06",
+ "facts": {
+  "date of the call": "2026-04-06",
+  "account": {
+   "id": "A0861",
+   "name": "Vorordex Partners sp. k.",
+   "size": "mid",
+   "sector": "Professional services",
+   "city": "Płock",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2023-04-29",
+   "ARR, PLN": 12300,
+   "employees on payroll": 139,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 82.8,
+   "status": "Neutral",
+   "chance of a notice in the next 90 days, %": 3,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 13.8,
+     "fact": "8 logins a week in the last 4 weeks (the 12 weeks before: 15); 1.2 of 3 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 3.4,
+     "fact": "Renewal on 2026-04-29, in 23 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-04-29",
+   "days left": 23,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0861-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0861-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#72413",
+    "opened": "2025-12-31",
+    "closed": "2026-01-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#72414",
+    "opened": "2026-01-26",
+    "closed": "2026-01-27",
+    "category": "data import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#72415",
+    "opened": "2026-03-08",
+    "closed": "2026-03-10",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Korekta PIT-11 po zmianie list płac. Po poprawieniu listy płac za luty trzeba skorygować już wysłany PIT-11. Jak wygenerować korektę?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06297",
+    "date": "2026-01-04",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Według rozmówcy wdrożenie przebiegło bez problemów."
+   },
+   {
+    "id": "M06299",
+    "date": "2026-03-17",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chcę podziękować zespołowi wsparcia za szybką i rzetelną obsługę.",
+    "NPS score (0-10)": 9
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/018292",
+    "due": "2026-03-15",
+    "paid": "2026-03-24",
+    "amount, PLN": 1072.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Vorordex Partners is a stable account (health 82.8, Neutral) with a 3% chance of notice, but logins have dropped and renewal on 2026-04-29 comes with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Health score is 82.8 (Neutral), with a 3% chance of notice in the next 90 days. The biggest loss of points (13.8) is from logins: 8 logins a week in the last 4 weeks, against 15 in the 12 weeks before. 1.2 of 3 licensed users are active per week. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-04-29, 23 days after the call, with a 9% price list change. This costs 3.4 points in the score. ARR is 12300 PLN on the Pro plan.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2025-12, 2026-01, 2026-02 and 2026-03 were all on time with 0 corrections after the run. The ZUS declarations for the first three were accepted. The 2026-03 declaration is marked \"not sent yet\".",
+    "sources": [
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03"
+    ]
+   },
+   {
+    "text": "Three tickets since 2025-12-31, none escalated and all closed within 2 days: e-ZLA sick leave not arriving (#72413), duplicated employees after an import (#72414), and a PIT-11 correction after changing the February payroll (#72415).",
+    "sources": [
+     "#72413",
+     "#72414",
+     "#72415"
+    ]
+   },
+   {
+    "text": "Invoice FV/018292 was due 2026-03-15 and paid 2026-03-24. The HR and payroll lead gave an NPS of 9 on 2026-03-17.",
+    "sources": [
+     "FV/018292",
+     "M06299"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06299",
+    "quote": "Chcę podziękować zespołowi wsparcia za szybką i rzetelną obsługę.",
+    "meaning": "I want to thank the support team for fast and reliable service.",
+    "why_it_matters": "The HR and payroll lead gave NPS 9 and named support as a strength. This gives a good opening before the price change."
+   },
+   {
+    "source": "#72415",
+    "quote": "Po poprawieniu listy płac za luty trzeba skorygować już wysłany PIT-11.",
+    "meaning": "After correcting the February payroll, the already sent PIT-11 has to be corrected.",
+    "why_it_matters": "It is the latest ticket (opened 2026-03-08). It is a good starting point to ask how the last payroll went."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the March payroll go, and has the ZUS declaration for 2026-03 been sent?",
+   "Who in the team uses the system now, and are any changes planned in how the 3 licensed users work with it?",
+   "What do you need to decide before the renewal on 2026-04-29, and who is involved in that decision?"
+  ],
+  "playbook_note": "The Check-in call fits because there are several small signals (lower logins, renewal in 23 days with a 9% price list change, a late invoice that was paid) and none dominates. Payroll, NPS and tickets are otherwise in good order.",
+  "avoid": [
+   "Do not state a reason for the drop in logins; the data does not show one, so ask instead.",
+   "Do not lead with the late invoice or the price change as a problem; the invoice was paid on 2026-03-24 and the call is a check-in."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11232,
+  "output_tokens": 1255,
+  "cost_usd": 0.013677000000000002,
+  "latency_s": 9.015230209042784,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

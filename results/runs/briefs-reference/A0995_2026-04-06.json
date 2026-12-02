@@ -1,0 +1,263 @@
+{
+ "key": "A0995_2026-04-06",
+ "facts": {
+  "date of the call": "2026-04-06",
+  "account": {
+   "id": "A0995",
+   "name": "Doremon Produkcja sp.j.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Częstochowa",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2020-08-18",
+   "ARR, PLN": 6500,
+   "employees on payroll": 52,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 18.0,
+     "fact": "1 ticket open for more than 5 days; 1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#77266"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M07269"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-18",
+   "days left": 134,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0995-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0995-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#77262",
+    "opened": "2026-01-10",
+    "closed": "2026-01-12",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Ulga dla młodych w PIT-11. Dla pracowników poniżej 26 lat w PIT-11 nie widać zwolnienia z podatku. Nie wiemy, czy trzeba coś ustawić w kartotece.",
+    "reminders": []
+   },
+   {
+    "id": "#77263",
+    "opened": "2026-01-10",
+    "closed": "2026-01-12",
+    "category": "user access",
+    "escalated": false,
+    "text": "Blokada konta nieaktywnego użytkownika. Konto stażysty, którego umowa wygasła, nadal jest aktywne. Prosimy o instrukcję, jak je zablokować bez utraty historii działań.",
+    "reminders": []
+   },
+   {
+    "id": "#77265",
+    "opened": "2026-03-01",
+    "closed": "2026-03-10",
+    "category": "bug",
+    "escalated": false,
+    "text": "Filtr w zestawieniu pracowników nie działa. Filtrowanie listy pracowników po dziale zwraca wszystkie osoby bez względu na wybór. Wczoraj działało poprawnie.",
+    "reminders": [
+     {
+      "date": "2026-03-06",
+      "text": "Prosimy o eskalację zgłoszenia #77265. Bez odpowiedzi nie możemy zatwierdzić listy płac."
+     }
+    ]
+   },
+   {
+    "id": "#77264",
+    "opened": "2026-03-01",
+    "closed": "2026-03-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wprowadzić umowę zlecenie. Zatrudniamy osobę na zlecenie od 24. dnia miesiąca. Gdzie w programie ustawić ubezpieczenia i koszty uzyskania?",
+    "reminders": []
+   },
+   {
+    "id": "#77266",
+    "opened": "2026-03-15",
+    "closed": null,
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku marca. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07268",
+    "date": "2026-01-02",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Z powodu opóźnienia po stronie naszego klienta zapłacimy dopiero po 15. dniu miesiąca."
+   },
+   {
+    "id": "M07269",
+    "date": "2026-04-02",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Nasza sprawa leży u Was od dawna i nikt jej nie ruszył."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-12-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Doremon Produkcja is At-risk (health 72.4, a 6% chance of notice in the next 90 days) because one escalated how-to ticket is still open and the client wrote on 2026-04-02 that their case has been waiting.",
+  "situation": [
+   {
+    "text": "Ticket #77266 is the main issue. It was opened on 2026-03-15, is escalated and is still open. The client asks how to reduce one person's employment fraction without changing history. The score lost 18.0 points for slow tickets.",
+    "sources": [
+     "#77266",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-04-02 the HR and payroll lead emailed that their case has been with us for a long time and nobody has moved it. The data does not show which ticket this refers to. Slow support is the only topic in the last 90 days of messages, and it cost 9.6 points.",
+    "sources": [
+     "M07269",
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #77265 (a filter bug) was opened on 2026-03-01 and closed on 2026-03-10. On 2026-03-06 the client sent a reminder asking for escalation, saying that without an answer they could not approve the payroll. The ticket was not marked as escalated.",
+    "sources": [
+     "#77265",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. All four runs, for 2025-11 to 2026-02, were on time with 0 corrections after the run, and the ZUS declarations were accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02"
+    ]
+   },
+   {
+    "text": "The renewal is on 2026-08-18, with 134 days left, and a price list change of 9% is planned. The account is on the Start plan with ARR of 6500 PLN and 52 employees on payroll. Contacts are the HR and payroll lead and the owner.",
+    "sources": [
+     "score",
+     "A0995-C1",
+     "A0995-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07269",
+    "quote": "Nasza sprawa leży u Was od dawna i nikt jej nie ruszył.",
+    "meaning": "Our case has been with you for a long time and nobody has moved it.",
+    "why_it_matters": "This is the client's latest statement, dated 2026-04-02. It shows the open ticket is the topic of the call. The message does not name the ticket."
+   },
+   {
+    "source": "#77266",
+    "quote": "Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "meaning": "Please give us instructions on how to record this without changing the history.",
+    "why_it_matters": "This is the open escalated request. The client needs a concrete how-to answer, so the call should confirm who owns it and when the answer comes."
+   }
+  ],
+  "questions_for_the_call": [
+   "Is the case in your 2026-04-02 email ticket #77266 about the employment fraction change, or another one?",
+   "What do you need in the system for this employment fraction change, and by what date, so the next payroll run is not blocked?",
+   "Who on your side should be the single contact for open support cases, and how do you want to get status updates?"
+  ],
+  "playbook_note": "Support recovery fits because ticket #77266 has stayed open and is escalated. The client also wrote on 2026-04-02 that nobody has moved their case, and the reminder on #77265 shows they chase answers. Payroll runs are clean, so the problem is support response, not the product.",
+  "avoid": [
+   "Do not promise a resolution date before the support lead has confirmed the status and an owner for #77266.",
+   "Do not lead with the 2026-08-18 renewal or the 9% price list change. The open ticket comes first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11588,
+  "output_tokens": 1939,
+  "cost_usd": 0.0589169,
+  "latency_s": 14.889946667011827,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

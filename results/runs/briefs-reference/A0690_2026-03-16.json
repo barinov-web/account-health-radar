@@ -1,0 +1,269 @@
+{
+ "key": "A0690_2026-03-16",
+ "facts": {
+  "date of the call": "2026-03-16",
+  "account": {
+   "id": "A0690",
+   "name": "Zelubor Transport sp. z o.o.",
+   "size": "mid",
+   "sector": "Transport & logistics",
+   "city": "Olsztyn",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2022-07-30",
+   "ARR, PLN": 17100,
+   "employees on payroll": 194,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 18.0,
+     "fact": "Last NPS answer: 2 out of 10 on 2026-03-11.",
+     "sources": [
+      "M04999"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (2).",
+     "sources": [
+      "M04995",
+      "M04999"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-30",
+   "days left": 136,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0690-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0690-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#66335",
+    "opened": "2025-11-27",
+    "closed": "2025-12-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Połączenie z systemem rejestracji czasu pracy. Chcemy automatycznie przesyłać godziny z systemu kontroli wejść. Czy jest gotowe połączenie, czy potrzebny jest import plików?",
+    "reminders": []
+   },
+   {
+    "id": "#66336",
+    "opened": "2025-12-11",
+    "closed": "2025-12-13",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wypowiedzenie umowy pracownika. Jak w kartotece zapisać rozwiązanie umowy za wypowiedzeniem i okres, za który należy się ekwiwalent? Potrzebujemy kroków w systemie.",
+    "reminders": []
+   },
+   {
+    "id": "#66337",
+    "opened": "2026-01-05",
+    "closed": "2026-01-07",
+    "category": "user access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": []
+   },
+   {
+    "id": "#66338",
+    "opened": "2026-01-24",
+    "closed": "2026-01-25",
+    "category": "bug",
+    "escalated": false,
+    "text": "Raport absencji wyświetla niepoprawne sumy. Zestawienie absencji za styczeń pokazuje więcej dni chorobowych niż wprowadziliśmy. Podsumowanie nie zgadza się z listą.",
+    "reminders": []
+   },
+   {
+    "id": "#66339",
+    "opened": "2026-01-28",
+    "closed": "2026-01-29",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Korekta PIT-11 po zmianie list płac. Po poprawieniu listy płac za styczeń trzeba skorygować już wysłany PIT-11. Jak wygenerować korektę?",
+    "reminders": []
+   },
+   {
+    "id": "#66340",
+    "opened": "2026-02-04",
+    "closed": "2026-02-05",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Drugi PIT-11 dla zleceniobiorcy. System wygenerował dla jednej osoby dwa formularze, bo miała umowę o pracę i zlecenie. Czy tak ma być?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04995",
+    "date": "2026-03-04",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Lista płac za luty zamknęła się z błędami i musimy ją poprawiać."
+   },
+   {
+    "id": "M04999",
+    "date": "2026-03-11",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Na paskach pojawiły się źle naliczone potrącenia.",
+    "NPS score (0-10)": 2
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Zelubor Transport is At-risk (health 72.4) because the HR and payroll lead reported payroll errors twice in March and gave NPS 2 out of 10.",
+  "situation": [
+   {
+    "text": "The last NPS answer was 2 out of 10 on 2026-03-11. It cost the most points in the health score. The chance of a notice in the next 90 days is 6%.",
+    "sources": [
+     "score",
+     "M04999"
+    ]
+   },
+   {
+    "text": "On 2026-03-04 the HR and payroll lead wrote that the February payroll closed with errors and has to be corrected. On 2026-03-11 the same person wrote in the NPS answer that deductions on payslips were calculated wrongly.",
+    "sources": [
+     "M04995",
+     "M04999"
+    ]
+   },
+   {
+    "text": "The payroll record for 2026-02 does not match the client's message. It shows the run on 2026-02-27, on time, 0 corrections after the run and the ZUS declaration accepted. The data does not show why the client reports errors. Check this with a payroll specialist before the call.",
+    "sources": [
+     "payroll:2026-02",
+     "M04995"
+    ]
+   },
+   {
+    "text": "All runs from 2025-11 to 2026-01 were also on time, with 0 corrections and ZUS accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01"
+    ]
+   },
+   {
+    "text": "The client has no ticket about payroll errors. The latest ticket, #66340, was opened on 2026-02-04 and closed on 2026-02-05. It was a PIT-11 question. The payroll complaints came through an e-mail and the NPS answer.",
+    "sources": [
+     "#66340",
+     "M04995",
+     "M04999"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04995",
+    "quote": "Lista płac za luty zamknęła się z błędami i musimy ją poprawiać.",
+    "meaning": "The February payroll closed with errors and we have to correct it.",
+    "why_it_matters": "It is the client's own account of the February run. Our payroll record shows 0 corrections for that run, so ask what exactly was wrong."
+   },
+   {
+    "source": "M04999",
+    "quote": "Na paskach pojawiły się źle naliczone potrącenia.",
+    "meaning": "Wrongly calculated deductions appeared on the payslips.",
+    "why_it_matters": "It is the only detail on what went wrong, and it came with the NPS score of 2. Ask which deductions and which employees."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which payslips and which deductions were wrong in the February payroll, and how many employees did it affect?",
+   "What did you correct after the run, and is the correction finished?",
+   "When is the next pay date, and who should we call on that day if something goes wrong?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the client reports a payroll that closed with errors and needed corrections (2026-03-04), and wrongly calculated deductions on payslips (2026-03-11). The playbook starts with a payroll specialist reviewing the recent runs, then a call to the payroll lead.",
+  "avoid": [
+   "Do not say the February run had no problems because our record shows 0 corrections. The client reports errors, so ask for details first.",
+   "Do not raise the renewal on 2026-07-30 or the 9% price list change on this call. The call is about the payroll errors."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11708,
+  "output_tokens": 1812,
+  "cost_usd": 0.019294600000000002,
+  "latency_s": 14.437231542018708,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,356 @@
+{
+ "key": "A0556_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0556",
+   "name": "Ostalia Akademia sp. z o.o.",
+   "size": "large",
+   "sector": "Private education",
+   "city": "Gdańsk",
+   "plan": "Enterprise",
+   "licensed users": 11,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-05-27",
+   "ARR, PLN": 19100,
+   "employees on payroll": 308,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "6 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#61292"
+     ]
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.3,
+     "fact": "Growth: employees +13% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-27",
+   "days left": 178,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0556-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0556-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#61281",
+    "opened": "2026-08-20",
+    "closed": "2026-08-21",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#61282",
+    "opened": "2026-08-20",
+    "closed": "2026-08-22",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za sierpień, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#61283",
+    "opened": "2026-09-09",
+    "closed": "2026-09-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#61284",
+    "opened": "2026-10-07",
+    "closed": "2026-10-16",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#61285",
+    "opened": "2026-10-10",
+    "closed": "2026-10-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#61286",
+    "opened": "2026-10-26",
+    "closed": "2026-10-28",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za październik, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#61287",
+    "opened": "2026-10-30",
+    "closed": "2026-11-02",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 298 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#61288",
+    "opened": "2026-11-01",
+    "closed": "2026-11-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#61289",
+    "opened": "2026-11-05",
+    "closed": "2026-11-07",
+    "category": "bug",
+    "escalated": false,
+    "text": "Komunikat o błędzie przy otwarciu zestawienia. Przy wejściu w zestawienie kosztów pojawia się okno z kodem błędu i trzeba się wylogować. Zgłaszamy to po raz pierwszy.",
+    "reminders": []
+   },
+   {
+    "id": "#61290",
+    "opened": "2026-11-13",
+    "closed": "2026-11-17",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": [
+     {
+      "date": "2026-11-16",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #61290: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#61292",
+    "opened": "2026-11-21",
+    "closed": "2026-11-29",
+    "category": "bug",
+    "escalated": true,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#61291",
+    "opened": "2026-11-21",
+    "closed": "2026-11-22",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03999",
+    "date": "2026-08-28",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Klientka pochwaliła szybkie odpowiedzi opiekuna konta."
+   },
+   {
+    "id": "M04003",
+    "date": "2026-09-15",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 8
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/011821",
+    "due": "2026-08-15",
+    "paid": "2026-08-25",
+    "amount, PLN": 1567.5
+   },
+   {
+    "id": "FV/011824",
+    "due": "2026-11-15",
+    "paid": "2026-11-18",
+    "amount, PLN": 1743.5
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ostalia Akademia is At-risk (health 70.3) because of support: 6 tickets on payroll days against a normal of 1, plus an escalated payslip email bug, while payroll runs themselves were on time.",
+  "situation": [
+   {
+    "text": "Score is At-risk at 70.3, with a 7% chance of notice in the next 90 days. The biggest loss is tickets on payroll days: 6 in the last 60 days, where normal for this client is 1. Slow tickets are the second loss: 1 escalated and 1 reminder from the client.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #61292 (bug) was escalated. It was opened 2026-11-21 and closed 2026-11-29. Payslip emails were not sent to employees although sending was switched on, for the last two months of payroll lists. The data does not show the cause or whether the client confirmed the fix.",
+    "sources": [
+     "#61292",
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #61290 (a how-to question) was opened 2026-11-13 and closed 2026-11-17. On 2026-11-16 the client added a comment that they were still waiting for a first reaction from support.",
+    "sources": [
+     "#61290"
+    ]
+   },
+   {
+    "text": "The same questions keep coming back. How to set a longer settlement period for working time, and what happens to existing schedules, was asked in #61281, #61288, #61290 and #61291. The cost-by-department report was asked in #61283 and #61285. The leave calendar not showing approved leave came back in #61282 and #61286. On 2026-11-05 the cost summary also threw an error code (#61289).",
+    "sources": [
+     "#61281",
+     "#61288",
+     "#61290",
+     "#61291",
+     "#61283",
+     "#61285",
+     "#61282",
+     "#61286",
+     "#61289"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable: runs for 2026-07 to 2026-10 were on time, with 0 corrections and ZUS declarations accepted. Employees grew +13% in 13 weeks. Renewal is 2027-05-27 with a 9% price list change. Invoice FV/011824 (due 2026-11-15) was paid 2026-11-18. NPS was 8 on 2026-09-15.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score",
+     "FV/011824",
+     "M04003"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#61292",
+    "quote": "System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona.",
+    "meaning": "The system does not send employees emails with payslips, even though sending is switched on.",
+    "why_it_matters": "This is the escalated ticket. It affects every employee who should get a payslip, and the data does not show whether it is fully fixed."
+   },
+   {
+    "source": "#61291",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than a month.",
+    "why_it_matters": "This is a planned change on the client's side. The same question was filed in several tickets, so they may still lack a clear answer."
+   },
+   {
+    "source": "#61289",
+    "quote": "Przy wejściu w zestawienie kosztów pojawia się okno z kodem błędu i trzeba się wylogować.",
+    "meaning": "Opening the cost summary shows an error code window and the user has to log out.",
+    "why_it_matters": "The client also asked for a cost-by-department report in earlier tickets, so the cost report is a topic they return to."
+   }
+  ],
+  "questions_for_the_call": [
+   "After the closing of #61292 on 2026-11-29, have the payslip emails for the last two months reached employees, and who on your side checked it?",
+   "Which of your open topics still has no clear answer: the longer settlement period, the cost-by-department report, or the leave calendar?",
+   "When do you plan to switch to the longer settlement period, and what do you need from us before the next payroll run?"
+  ],
+  "playbook_note": "Support recovery fits because the score loss comes from tickets on payroll days, an escalation and a client reminder, while payroll runs were on time. The same questions were filed more than once, so each needs a named owner and a date.",
+  "avoid": [
+   "Do not discuss the renewal or the 9% price list change on this call. The open support problems come first.",
+   "Do not tell the client that the payslip email problem is fully solved. The data only shows that the ticket was closed."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12899,
+  "output_tokens": 2502,
+  "cost_usd": 0.0697909,
+  "latency_s": 17.154463416954968,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

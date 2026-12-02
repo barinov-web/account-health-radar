@@ -1,0 +1,300 @@
+{
+ "key": "A0757_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0757",
+   "name": "Voranlia Fabryka S.A.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Wrocław",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2019-01-31",
+   "ARR, PLN": 16700,
+   "employees on payroll": 200,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 65.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 11,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 24.0,
+     "fact": "Invoice FV/016148 (due 2026-08-15) paid late: 49 days after the due date.",
+     "sources": [
+      "FV/016148"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "1 escalated in the last 60 days.",
+     "sources": [
+      "#69186"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 4.8,
+     "fact": "Renewal on 2027-01-31, in 62 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-31",
+   "days left": 62,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0757-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0757-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#69185",
+    "opened": "2026-08-05",
+    "closed": "2026-08-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#69186",
+    "opened": "2026-10-12",
+    "closed": "2026-10-22",
+    "category": "PPK",
+    "escalated": true,
+    "text": "Wpłaty PPK po przekroczeniu limitu. Przy wysokich wynagrodzeniach nie wiemy, czy system uwzględnia limit podstawy składek. Prosimy o potwierdzenie ustawień.",
+    "reminders": []
+   },
+   {
+    "id": "#69187",
+    "opened": "2026-10-25",
+    "closed": "2026-10-26",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#69188",
+    "opened": "2026-11-16",
+    "closed": "2026-11-19",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#69189",
+    "opened": "2026-11-23",
+    "closed": "2026-11-25",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#69190",
+    "opened": "2026-11-27",
+    "closed": "2026-11-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 200 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05559",
+    "date": "2026-08-24",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Czy możemy dostawać faktury w formie elektronicznej na dodatkowy adres? Czy wypowiedzenie zmieniające warunki płacy trzeba dodać jako osobny dokument w aktach pracownika?"
+   },
+   {
+    "id": "M05562",
+    "date": "2026-09-16",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "NPS score (0-10)": 9
+   },
+   {
+    "id": "M05555",
+    "date": "2026-10-11",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Główna księgowa wspomniała, że odkąd używają programu, koniec miesiąca przestał być nerwowy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/016148",
+    "due": "2026-08-15",
+    "paid": "2026-10-03",
+    "amount, PLN": 1478.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Voranlia Fabryka is At-risk (health 65.2) mainly because invoice FV/016148 was paid late. Payroll runs are on time and the client has given positive feedback.",
+  "situation": [
+   {
+    "text": "Invoice FV/016148 (1478.0 PLN) was due 2026-08-15 and paid 2026-10-03. This is the biggest loss in the health score (24.0 points). The data does not show why it was late.",
+    "sources": [
+     "FV/016148",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-08-24 the chief accountant asked whether invoices can be sent in electronic form to an additional address. The data does not show whether this was set up.",
+    "sources": [
+     "M05559",
+     "A0757-C2"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-31, in 62 days, with a 9% price list change. The chance of a notice in the next 90 days is 11%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Support: ticket #69186 (PPK contributions above the limit) was escalated and ran from 2026-10-12 to 2026-10-22. Four later tickets (#69187, #69188, #69189, #69190) were closed within 1 to 3 days.",
+    "sources": [
+     "#69186",
+     "#69187",
+     "#69188",
+     "#69189",
+     "#69190"
+    ]
+   },
+   {
+    "text": "Product use is stable: the payroll runs for 2026-07 to 2026-10 were on time, with 0 corrections and ZUS declarations accepted. The HR and payroll lead gave NPS 9 on 2026-09-16 and wants to recommend us to a sister company.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M05562",
+     "A0757-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M05559",
+    "quote": "Czy możemy dostawać faktury w formie elektronicznej na dodatkowy adres?",
+    "meaning": "Can we receive invoices electronically at an additional address?",
+    "why_it_matters": "It points to a possible invoice delivery issue on our side. It fits the billing check, but the data does not confirm it caused the late payment."
+   },
+   {
+    "source": "M05562",
+    "quote": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "meaning": "I would like to recommend you to our sister company.",
+    "why_it_matters": "The client is open to a referral. It is a point to raise after the invoice question is settled."
+   },
+   {
+    "source": "M05555",
+    "quote": "koniec miesiąca przestał być nerwowy",
+    "meaning": "Month-end has stopped being stressful (the chief accountant's words, as noted by our CSM).",
+    "why_it_matters": "It shows the chief accountant sees value in the product. That helps a renewal talk with a 9% price list change."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with invoice FV/016148 between the due date 2026-08-15 and the payment on 2026-10-03? Was there a change in who approves or pays invoices, a missing PO number, a wrong address or a budget decision?",
+   "Did the additional e-mail address for electronic invoices, asked about on 2026-08-24, get set up, and who should receive our invoices now?",
+   "What does the client need to see before the renewal on 2027-01-31, and who decides on it, given the 9% price list change?"
+  ],
+  "playbook_note": "Billing check fits because the only late-payment fact is invoice FV/016148, paid late. Nothing in the data points to a price complaint or another tool. Use it to find the cause with finance and fix our invoice data. If the cause is budget, plan a value review before the renewal.",
+  "avoid": [
+   "Do not assume the reason for the late payment. Ask finance, and do not link it to the 2026-08-05 e-mail ticket or to the price change without evidence.",
+   "Do not start the renewal and price discussion before the invoice question is clarified."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12022,
+  "output_tokens": 1369,
+  "cost_usd": 0.054952900000000006,
+  "latency_s": 10.463365375006106,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "key": "A0199_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Vorulia Transport sp. k.",
+   "size": "large",
+   "sector": "Transport & logistics",
+   "plan": "Enterprise",
+   "client since": "2019-10-19"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 11
+   },
+   "People and users": {
+    "employees on payroll at the start": 1276,
+    "employees on payroll now": 1330,
+    "licensed users": 7,
+    "active users per week, first quarter": 6.0,
+    "active users per week, last quarter": 6.3
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "e-files",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 61,
+    "tickets on payroll days (25th to 5th)": 30,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 12
+     },
+     {
+      "type": "user access",
+      "tickets": 8
+     },
+     {
+      "type": "payroll calculation",
+      "tickets": 7
+     }
+    ]
+   },
+   "NPS answers": [
+    {
+     "date": "2026-03-17",
+     "score (0-10)": 8
+    },
+    {
+     "date": "2026-09-12",
+     "score (0-10)": 9
+    }
+   ],
+   "Topics the client raised": [
+    {
+     "topic": "growth",
+     "messages": 1
+    },
+    {
+     "topic": "invoices",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs finished without problems, and 11 ZUS declarations were accepted. The number of employees on payroll grew from 1276 to 1330, and every module you pay for was in use in the last quarter. The main points to work on are the one ZUS declaration that was not accepted and the high share of support tickets that come on payroll days.",
+  "went_well": [
+   {
+    "text": "All 12 payroll runs, from November 2025 to October 2026, finished without problems. This held while the number of employees on payroll grew from 1276 to 1330. Of the ZUS declarations, 11 were accepted.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "All four modules you pay for (PPK, leave, e-files and the employee portal) were in use in the last quarter, and none sat unused. Active users per week were 6.0 in the first quarter and 6.3 in the last quarter, out of 7 licensed users.",
+    "table_rows": [
+     "Modules",
+     "People and users"
+    ]
+   },
+   {
+    "text": "Support closed tickets with a median of 2.0 days across 61 tickets. You rated the service 8 in March and 9 in September.",
+    "table_rows": [
+     "Support",
+     "NPS answers"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "One ZUS declaration was not accepted, so 11 of the 12 payroll runs ended with an accepted declaration. We should look together at what happened in that month and what we can check before submission so it does not repeat.",
+    "table_rows": [
+     "Payroll"
+    ]
+   },
+   {
+    "text": "Of 61 tickets, 30 came on payroll days (25th to 5th), when time is most limited. The most common ticket types were how-to questions (12), user access (8) and payroll calculation (7). Short guides or a short training on the how-to and access topics could reduce the load in those days.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "You raised growth as a topic, and your payroll now covers 1330 employees with 7 licensed users, of whom 6.3 are active per week. We should check whether the current set-up of users and access still fits your team's way of working.",
+    "table_rows": [
+     "Topics the client raised",
+     "People and users"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "All payroll runs in the quarter finish without problems and all ZUS declarations are accepted, checked in the payroll data.",
+   "Fewer tickets on payroll days (25th to 5th) than the 30 in this period, with how-to questions and user access as the main topics to reduce.",
+   "Keep the median time to close a ticket at 2.0 days or less, and keep all four paid modules in use."
+  ],
+  "questions_for_the_client": [
+   "Do you know what caused the one ZUS declaration that was not accepted, and was there a step in your process that we could check earlier?",
+   "Which how-to topics and user access requests come up most on payroll days, and would a short training or guide for your team help?",
+   "What does growth mean for your plans in the coming months (more employees, more users, other modules), and what do you need from us for it?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9671,
+  "output_tokens": 1381,
+  "cost_usd": 0.014780900000000001,
+  "latency_s": 12.069703083019704,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

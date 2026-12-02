@@ -1,0 +1,246 @@
+{
+ "key": "A0416_2026-02-23",
+ "facts": {
+  "date of the call": "2026-02-23",
+  "account": {
+   "id": "A0416",
+   "name": "Mirorrin Transport S.A.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2021-08-02",
+   "ARR, PLN": 3600,
+   "employees on payroll": 22,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 22.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 82,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 36.0,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 10); 0.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "New contact person",
+     "points lost": 18.0,
+     "fact": "A new HR/payroll lead since 2026-01-15 (39 days ago); no hand-over or training on record.",
+     "sources": [
+      "A0416-C3"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 10.5,
+     "fact": "1 of 2 paid modules used in the last 4 weeks; stopped: leave.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 7.2,
+     "fact": "Topics in the last 90 days of messages: new contact person (1).",
+     "sources": [
+      "M02980"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-02",
+   "days left": 160,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0416-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-01-15",
+    "until": null
+   },
+   {
+    "id": "A0416-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0416-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-01-15"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#56128",
+    "opened": "2026-01-04",
+    "closed": "2026-01-05",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#56129",
+    "opened": "2026-02-16",
+    "closed": "2026-02-17",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02980",
+    "date": "2026-01-25",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Dotychczasowa kadrowa została przeniesiona do oddziału w innym mieście, więc na razie proszę pisać do mnie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Mirorrin Transport is At-risk (health 22.3, 82% chance of notice in the next 90 days), mainly because logins have dropped since a new HR and payroll lead took over on 2026-01-15.",
+  "situation": [
+   {
+    "text": "Health score is 22.3 and status is At-risk, with an 82% chance of a notice in the next 90 days. The biggest losses are logins (36.0 points) and the new contact person (18.0 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Logins: 2 a week in the last 4 weeks, against 10 in the 12 weeks before. On average 0.5 of 2 licensed users are active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "A new HR and payroll lead has been in place since 2026-01-15 (39 days ago). The previous lead's contact ended on that date. There is no hand-over or training on record. On 2026-01-25 the new lead wrote that the former HR person moved to a branch in another city and asked to be contacted directly.",
+    "sources": [
+     "A0416-C3",
+     "A0416-C1",
+     "M02980",
+     "score"
+    ]
+   },
+   {
+    "text": "Only 1 of 2 paid modules was used in the last 4 weeks. Leave has stopped. The data does not show why. The client also works through an accounting office.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is working. The runs for 2025-10 to 2026-01 were on time, with 0 corrections and accepted ZUS declarations. The latest ticket (2026-02-16, closed 2026-02-17) was a how-to question about issuing a work certificate. Renewal is 2026-08-02, with a 9% price list change.",
+    "sources": [
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "#56129",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02980",
+    "quote": "Dotychczasowa kadrowa została przeniesiona do oddziału w innym mieście, więc na razie proszę pisać do mnie.",
+    "meaning": "The previous HR person was moved to a branch in another city, so for now please write to me.",
+    "why_it_matters": "The new lead asked to be the contact, so the call should go to them. It also confirms the change of contact and that nothing in the data shows a hand-over."
+   },
+   {
+    "source": "#56129",
+    "quote": "Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "meaning": "Where can the work certificate be generated, and will the length-of-service data fill in automatically?",
+    "why_it_matters": "The new lead is still learning basic tasks in the system. This is a concrete topic for the walkthrough."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which payroll tasks have you done in the system yourself so far, and which are still done by someone else, for example the accounting office?",
+   "Who at the company and at the accounting office works in the system now, and who should get release notes and law-change updates?",
+   "What are your plans for leave handling, and where is it being managed at the moment?"
+  ],
+  "playbook_note": "The playbook is New contact onboarding. It fits because the new HR and payroll lead started on 2026-01-15, which is inside the 120-day window. The data also shows no hand-over or training, and logins and module use have dropped since then.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. The call is for onboarding the new lead.",
+   "Do not assume why leave stopped being used or why logins fell. The data does not show the reason, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11311,
+  "output_tokens": 1889,
+  "cost_usd": 0.0200249,
+  "latency_s": 13.817008792015258,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

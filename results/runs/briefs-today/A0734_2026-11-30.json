@@ -1,0 +1,340 @@
+{
+ "key": "A0734_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0734",
+   "name": "Wenenrin Zakłady sp.j.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "city": "Poznań",
+   "plan": "Enterprise",
+   "licensed users": 12,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-09-16",
+   "ARR, PLN": 43600,
+   "employees on payroll": 693,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.7,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-09"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M05375"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2026-09-16.",
+     "sources": [
+      "M05375"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-16",
+   "days left": 290,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0734-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0734-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#68178",
+    "opened": "2026-08-08",
+    "closed": "2026-08-10",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#68179",
+    "opened": "2026-08-12",
+    "closed": "2026-08-14",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#68180",
+    "opened": "2026-08-27",
+    "closed": "2026-08-29",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Raport urlopów niewykorzystanych w firmie. Zestawienie niewykorzystanych dni dla 687 osób pokazuje wartości ujemne. Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "reminders": []
+   },
+   {
+    "id": "#68181",
+    "opened": "2026-09-04",
+    "closed": "2026-09-09",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": [
+     {
+      "date": "2026-09-07",
+      "text": "Prosimy o odpowiedź na zgłoszenie #68181 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#68182",
+    "opened": "2026-09-05",
+    "closed": "2026-09-07",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku sierpnia. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#68183",
+    "opened": "2026-09-08",
+    "closed": "2026-09-09",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#68184",
+    "opened": "2026-09-10",
+    "closed": "2026-09-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#68185",
+    "opened": "2026-09-11",
+    "closed": "2026-09-13",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zmiana adresu pracownika w PIT-11. Pracownik zmienił adres zamieszkania w sierpniu, a w PIT-11 widnieje stary. Czy da się poprawić przed wysyłką?",
+    "reminders": []
+   },
+   {
+    "id": "#68188",
+    "opened": "2026-10-11",
+    "closed": "2026-10-13",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   },
+   {
+    "id": "#68189",
+    "opened": "2026-10-22",
+    "closed": "2026-10-23",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 9% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#68190",
+    "opened": "2026-10-26",
+    "closed": "2026-10-27",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#68191",
+    "opened": "2026-11-17",
+    "closed": "2026-11-18",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za listopad.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05373",
+    "date": "2026-08-16",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chciałabym polecić Was naszej spółce siostrzanej."
+   },
+   {
+    "id": "M05375",
+    "date": "2026-09-16",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "price"
+    ],
+    "text": "Podwyżka ceny o 12% jest dla nas trudna do przyjęcia.",
+    "NPS score (0-10)": 6
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Wenenrin Zakłady is At-risk (health score 69.7), mainly because the HR and payroll lead objected to a price increase in the NPS answer on 2026-09-16, and payroll calculation tickets have continued since then.",
+  "situation": [
+   {
+    "text": "On 2026-09-16 the HR and payroll lead gave an NPS of 6 out of 10 and wrote that a 12% price increase is hard for them to accept. The price list change in our data is 9%. The data does not show where the 12% comes from. Renewal is 2027-09-16, with 290 days left. The score gives a 8% chance of notice in the next 90 days.",
+    "sources": [
+     "M05375",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll calculation tickets kept coming after the NPS answer. #68189 (2026-10-22): old amounts stayed on the payroll list after a rate rise, and the client asked for a recalculation of the whole list. #68190 (2026-10-26): overtime hours were not on the payroll list, with the same text as #68178 from 2026-08-08. #68191 (2026-11-17): Sunday allowances were missing, and the client asked for a correction of November. All three are closed and none was escalated.",
+    "sources": [
+     "#68189",
+     "#68190",
+     "#68178",
+     "#68191"
+    ]
+   },
+   {
+    "text": "ZUS: the declaration for 2026-09 was rejected, which is the biggest loss in the score. The 2026-08 and 2026-10 declarations were accepted. Ticket #68188 (2026-10-11) was about a ZUS document changing payer data, rejected because of an error in the address field.",
+    "sources": [
+     "payroll:2026-09",
+     "payroll:2026-08",
+     "payroll:2026-10",
+     "#68188",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run. There are no late invoices. The client has 693 employees on payroll, 12 licensed users, and pays for PPK, leave and the employee portal on the Enterprise plan (ARR 43600 PLN).",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-08-16 the HR and payroll lead wrote by e-mail that she would like to recommend us to their sister company. Contacts on file are the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "M05373",
+     "A0734-C1",
+     "A0734-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M05375",
+    "quote": "Podwyżka ceny o 12% jest dla nas trudna do przyjęcia.",
+    "meaning": "A 12% price increase is hard for us to accept.",
+    "why_it_matters": "This is the only price objection in the data. It is close to the renewal topic, and the 12% differs from the 9% price list change in our data."
+   },
+   {
+    "source": "M05373",
+    "quote": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "meaning": "I would like to recommend you to our sister company.",
+    "why_it_matters": "She offered a referral to a sister company. It is a base for the value discussion, and the data does not show whether she acted on it."
+   },
+   {
+    "source": "#68190",
+    "quote": "Godziny ponadwymiarowe nie weszły na listę płac.",
+    "meaning": "Overtime hours did not get onto the payroll list.",
+    "why_it_matters": "The same issue was reported in #68178 on 2026-08-08 and again in #68190 on 2026-10-26. The data does not show why it came back."
+   }
+  ],
+  "questions_for_the_call": [
+   "Where does the 12% figure in your NPS answer come from, and which price or offer have you seen so far?",
+   "Who besides you takes part in the decision on the renewal on 2027-09-16, and by what date and on what criteria will you decide?",
+   "Which payroll calculation issues (overtime hours, rate changes, Sunday allowances) cost your team the most work, and what do you need from us to have them closed for good?"
+  ],
+  "playbook_note": "The playbook \"Value review before renewal\" fits because the client raised price in the NPS answer on 2026-09-16 and the renewal is 2027-09-16. Use the call to collect decision criteria and the decision date, and to plan a one-page value summary from their own data.",
+  "avoid": [
+   "Do not promise or hint at a discount on the call. Any discount needs approval.",
+   "Do not state the price increase as 9% or 12% as a settled fact, and do not correct the client on the number, until you have asked where the 12% comes from."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12863,
+  "output_tokens": 2360,
+  "cost_usd": 0.024890100000000005,
+  "latency_s": 16.643978416046593,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

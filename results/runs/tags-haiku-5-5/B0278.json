@@ -1,0 +1,181 @@
+{
+ "batch": "B0278",
+ "ids": [
+  "M07606",
+  "M07607",
+  "M07603",
+  "M07608",
+  "M07610",
+  "M07611",
+  "M07609",
+  "M07612",
+  "M07613",
+  "M07614",
+  "M07615",
+  "M07616",
+  "M07617",
+  "M07618",
+  "M07619",
+  "M07620",
+  "M07621",
+  "M07622",
+  "M07623",
+  "M07625",
+  "M07629",
+  "M07626",
+  "M07627",
+  "M07628",
+  "M07631"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M07606",
+    "topics": []
+   },
+   {
+    "id": "M07607",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07603",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07608",
+    "topics": []
+   },
+   {
+    "id": "M07610",
+    "topics": []
+   },
+   {
+    "id": "M07611",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07609",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M07612",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M07613",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M07614",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M07615",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M07616",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07617",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07618",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07619",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M07620",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M07621",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07622",
+    "topics": []
+   },
+   {
+    "id": "M07623",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07625",
+    "topics": []
+   },
+   {
+    "id": "M07629",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M07626",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M07627",
+    "topics": []
+   },
+   {
+    "id": "M07628",
+    "topics": []
+   },
+   {
+    "id": "M07631",
+    "topics": [
+     "praise"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11156,
+  "output_tokens": 2126,
+  "cost_usd": 0.0029345199999999995,
+  "latency_s": 10.691705833014566,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

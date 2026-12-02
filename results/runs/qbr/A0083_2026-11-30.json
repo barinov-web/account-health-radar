@@ -1,0 +1,149 @@
+{
+ "key": "A0083_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Davepol Hotele sp. k.",
+   "size": "large",
+   "sector": "Hotels & restaurants",
+   "plan": "Enterprise",
+   "client since": "2023-10-09"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 1821,
+    "employees on payroll now": 2091,
+    "licensed users": 10,
+    "active users per week, first quarter": 9.3,
+    "active users per week, last quarter": 9.3
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "e-files",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "e-files",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 85,
+    "tickets on payroll days (25th to 5th)": 43,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 13
+     },
+     {
+      "type": "bug",
+      "tickets": 13
+     },
+     {
+      "type": "PPK",
+      "tickets": 9
+     }
+    ]
+   },
+   "NPS answers": [],
+   "Topics the client raised": [
+    {
+     "topic": "positive feedback",
+     "messages": 2
+    },
+    {
+     "topic": "training",
+     "messages": 1
+    },
+    {
+     "topic": "invoices",
+     "messages": 1
+    },
+    {
+     "topic": "growth",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Davepol Hotele finished without problems, and all 12 ZUS declarations were accepted. The number of employees on payroll grew from 1821 to 2091, and all three paid modules are in use. The main areas to improve are support requests around payroll days, bug reports, and training for your team.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably every month from November 2025 to October 2026. All 12 payroll runs finished without problems, and all 12 ZUS declarations were accepted. This was while the number of employees on payroll grew from 1821 to 2091.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "You use everything you have. PPK, e-files and the employee portal were all in use in the last quarter, and none of the paid modules was left idle. Active users per week held at 9.3 out of 10 licensed users in both the first and the last quarter.",
+    "table_rows": [
+     "Modules",
+     "People and users"
+    ]
+   },
+   {
+    "text": "Support closed tickets in a median of 2.0 days across 85 tickets. In your messages, you shared positive feedback twice.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "Support demand is concentrated around payroll days. 43 of the 85 tickets came between the 25th and the 5th, when your team has the least time. Bug reports (13 tickets) and PPK questions (9 tickets) are among the most common ticket types. We should look at what repeats in these tickets and fix the causes.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "How-to questions were as common as bug reports, at 13 tickets each. You also raised training. Targeted training for the people who run payroll should reduce routine questions.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   },
+   {
+    "text": "Your headcount is growing, which you also raised as a topic. The number of licensed users is 10, and weekly activity is already 9.3. We should check together whether this setup still fits as the team grows. We also have no NPS answers from your team for this period, so we lack a direct rating of the service.",
+    "table_rows": [
+     "People and users",
+     "Topics the client raised",
+     "NPS answers"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Keep every payroll run finishing without problems and every ZUS declaration accepted, checked in the payroll figures for next quarter.",
+   "Hold a training session on the topics behind the most frequent how-to and PPK questions. Then check that how-to tickets are fewer than the 13 in this period.",
+   "Review the bug tickets together and reduce payroll-day tickets from the current 43, while keeping the median time to close at 2.0 days or better."
+  ],
+  "questions_for_the_client": [
+   "Which tasks or modules would you like training on, and who in your team should attend?",
+   "What are the biggest pressures on your team around payroll days, and when would support be most useful to you?",
+   "As headcount keeps growing, do you expect more people in HR or payroll to work in the system, and should we plan for that?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9643,
+  "output_tokens": 1527,
+  "cost_usd": 0.0162381,
+  "latency_s": 12.486757749982644,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

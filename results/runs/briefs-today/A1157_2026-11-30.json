@@ -1,0 +1,223 @@
+{
+ "key": "A1157_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1157",
+   "name": "Kelenmon Sklepy S.A.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Radom",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [],
+   "client since": "2021-05-09",
+   "ARR, PLN": 2800,
+   "employees on payroll": 16,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 19.2,
+     "fact": "Topics in the last 90 days of messages: moving payroll to an accounting office (1).",
+     "sources": [
+      "M08498"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 14.2,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 11); 1 of 2 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-09",
+   "days left": 160,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Accounting office conversation",
+   "when to use": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+   "steps": [
+    "Ask which office and why (cost, time, a person who left).",
+    "Offer the accounting-office access, so the office can run payroll in the client's account.",
+    "If the decision is final, agree on the data export and the dates, and record the reason."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1157-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1157-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#83555",
+    "opened": "2026-08-29",
+    "closed": "2026-08-31",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M08498",
+    "date": "2026-09-10",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "moving payroll to an accounting office"
+    ],
+    "text": "Księgowe z biura rachunkowego, które prowadzi nasze księgi od lat, proszą o dostęp do raportów tylko do odczytu."
+   },
+   {
+    "id": "M08499",
+    "date": "2026-10-30",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Proszę o materiały do samodzielnej nauki dla nowej osoby w dziale kadr."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelenmon Sklepy is At-risk (health 66.6) mainly because of one message in which the client's accounting office asked for access. Payroll is still run on time in the system.",
+  "situation": [
+   {
+    "text": "Health score is 66.6, status At-risk, with a 10% chance of notice in the next 90 days. The biggest loss (19.2 points) comes from the topic of moving payroll to an accounting office, found in one message. The second (14.2 points) comes from logins.",
+    "sources": [
+     "score",
+     "M08498"
+    ]
+   },
+   {
+    "text": "On 2026-09-10 the HR and payroll lead wrote that the accounting office, which has kept the company's books for years, asks for read-only access to reports. The message asks for report access only. The data does not show whether payroll is to be handed over.",
+    "sources": [
+     "M08498",
+     "A1157-C1"
+    ]
+   },
+   {
+    "text": "Payroll is still run in the system. Runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and the ZUS declaration accepted. The latest run was on 2026-11-07.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Logins fell to 6 a week in the last 4 weeks (the 12 weeks before: 11). 1 of 2 licensed users is active per week. On 2026-10-30 the HR and payroll lead asked for self-study materials for a new person in the HR department. The data does not show if this person will run payroll.",
+    "sources": [
+     "score",
+     "M08499",
+     "A1157-C1"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-05-09 (160 days left), and the price list changes by 9%. The plan is Start with ARR of 2800 PLN and 16 employees on payroll. The only ticket, an absence import problem (#83555), was closed on 2026-08-31. No invoices are late.",
+    "sources": [
+     "score",
+     "#83555"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M08498",
+    "quote": "Księgowe z biura rachunkowego, które prowadzi nasze księgi od lat, proszą o dostęp do raportów tylko do odczytu.",
+    "meaning": "The accountants from the accounting office that has kept our books for years ask for read-only access to reports.",
+    "why_it_matters": "This is the only message behind the accounting-office topic. It asks for read-only report access, not a handover of payroll."
+   },
+   {
+    "source": "M08499",
+    "quote": "Proszę o materiały do samodzielnej nauki dla nowej osoby w dziale kadr.",
+    "meaning": "Please send materials for self-study for a new person in the HR department.",
+    "why_it_matters": "A new HR person is joining. It may matter for who uses the system, but the data does not say what role they will have."
+   },
+   {
+    "source": "#83555",
+    "quote": "Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło.",
+    "meaning": "We loaded the absence file, and nothing changed in the employees' calendars.",
+    "why_it_matters": "This is the only past problem in the data. The ticket was closed on 2026-08-31, and it is worth checking that import now works."
+   }
+  ],
+  "questions_for_the_call": [
+   "What does the accounting office need from the system today, and what reports are they using?",
+   "Who will run payroll in the coming months, and what will the new HR person be responsible for?",
+   "Are there plans or decisions about where payroll will be run after the contract renewal on 2027-05-09?"
+  ],
+  "playbook_note": "The playbook is \"Accounting office conversation\". It fits because the score flags the topic of moving payroll to an accounting office, and the client's accounting office has already asked for access. The first step is to ask what role the office will have. Payroll is still run in the system, so this is a check of plans, not a confirmed handover.",
+  "avoid": [
+   "Do not treat the client as leaving. The data shows a request for read-only report access, not a decision to move payroll.",
+   "Do not start with the price list change or the renewal. First learn the role of the accounting office and who will run payroll."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10903,
+  "output_tokens": 2174,
+  "cost_usd": 0.05852690000000001,
+  "latency_s": 15.76444908301346,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "key": "A0087_2026-08-24",
+ "facts": {
+  "date of the call": "2026-08-24",
+  "account": {
+   "id": "A0087",
+   "name": "Linanmon Edukacja sp.j.",
+   "size": "small",
+   "sector": "Private education",
+   "city": "Zielona Góra",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2019-11-14",
+   "ARR, PLN": 5000,
+   "employees on payroll": 35,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 62.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 13,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 19.2,
+     "fact": "Topics in the last 90 days of messages: price (1), new contact person (1).",
+     "sources": [
+      "M00648",
+      "M00646"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-03-09.",
+     "sources": [
+      "M00652"
+     ]
+    },
+    {
+     "label": "New contact person",
+     "points lost": 7.2,
+     "fact": "A new HR/payroll lead since 2026-07-08 (47 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A0087-C3"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 3.5,
+     "fact": "Renewal on 2026-11-14, in 82 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-11-14",
+   "days left": 82,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0087-C4",
+    "role": "HR and payroll lead",
+    "since": "2025-02-04",
+    "until": "2026-07-08"
+   },
+   {
+    "id": "A0087-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0087-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-02-04"
+   },
+   {
+    "id": "A0087-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-07-08",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#43557",
+    "opened": "2026-06-25",
+    "closed": "2026-06-27",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": []
+   },
+   {
+    "id": "#43558",
+    "opened": "2026-07-18",
+    "closed": "2026-07-22",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za lipiec. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   },
+   {
+    "id": "#43559",
+    "opened": "2026-07-26",
+    "closed": "2026-07-27",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 3 700 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00646",
+    "date": "2026-06-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Proszę o kontakt z nową osobą odpowiedzialną za płace, której dane przekażę osobno."
+   },
+   {
+    "id": "M00647",
+    "date": "2026-07-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać."
+   },
+   {
+    "id": "M00648",
+    "date": "2026-08-20",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "price"
+    ],
+    "text": "Proszę o informację, czy cennik na przyszły rok ulegnie obniżeniu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-07-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Linanmon Edukacja is At-risk (health 62.9): a new payroll lead since 2026-07-08, a price question from the owner, and renewal on 2026-11-14 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "The health score is 62.9 (At-risk), with a 13% chance of notice in the next 90 days. The biggest loss of points comes from message topics: price and new contact person.",
+    "sources": [
+     "score",
+     "M00648",
+     "M00646"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead changed. A0087-C4 held the role until 2026-07-08, and A0087-C3 has held it since then. On 2026-06-27 the client asked us to contact the new person responsible for payroll. On 2026-07-27 a message said the deputy had not yet used the program and should be shown it. The data does not show whether any training has taken place.",
+    "sources": [
+     "A0087-C3",
+     "A0087-C4",
+     "M00646",
+     "M00647",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-08-20 the owner asked whether next year's price list will be lowered. Renewal is on 2026-11-14, in 82 days, and the price list changes by 9%. The plan is Start, with the PPK module and 2 licensed users. ARR is 5000 PLN.",
+    "sources": [
+     "M00648",
+     "score",
+     "A0087-C2"
+    ]
+   },
+   {
+    "text": "Three tickets were opened between 2026-06-25 and 2026-07-26, and all are closed with no escalation: PPK re-enrolment (#43557), an incomplete JPK file for July pay data (#43558), and a costs file rejected on import because of the amount format (#43559).",
+    "sources": [
+     "#43557",
+     "#43558",
+     "#43559"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well. The runs for 2026-04 to 2026-07 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The last NPS answer was 5 out of 10 on 2026-03-09.",
+    "sources": [
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06",
+     "payroll:2026-07",
+     "M00652",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00648",
+    "quote": "Proszę o informację, czy cennik na przyszły rok ulegnie obniżeniu.",
+    "meaning": "Please tell us whether next year's price list will be lowered.",
+    "why_it_matters": "The owner asked this before the renewal on 2026-11-14, and the price list is due to change by 9%. This is the commercial question the call needs to be ready for."
+   },
+   {
+    "source": "M00647",
+    "quote": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "meaning": "The deputy has not yet worked with the program, so it would help to introduce them to it.",
+    "why_it_matters": "The client asked for an introduction to the program. This matches the first step of the playbook, the walkthrough."
+   },
+   {
+    "source": "M00646",
+    "quote": "Proszę o kontakt z nową osobą odpowiedzialną za płace, której dane przekażę osobno.",
+    "meaning": "Please contact the new person responsible for payroll. Their details will be sent separately.",
+    "why_it_matters": "The client asked us to contact the new payroll person directly."
+   }
+  ],
+  "questions_for_the_call": [
+   "What do you need from the program in the coming payroll runs, and who will run them from now on?",
+   "Which parts of the setup should we walk through with the new lead and the deputy, and when could a 45-minute session take place?",
+   "What is the owner expecting for next year's price list, and who will take part in the decision on the 2026-11-14 renewal?"
+  ],
+  "playbook_note": "The playbook is New contact onboarding. It fits because A0087-C3 became the HR and payroll lead on 2026-07-08, and the client asked for contact with the new person and for the deputy to be introduced to the program. The walkthrough and setup summary answer those requests directly.",
+  "avoid": [
+   "Do not promise or hint at a price cut or any change to the 9% price list change. The data does not show what has been decided.",
+   "Do not make the call only about the price. The training request and the new lead's setup are still open, and the data does not show if they were done."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11621,
+  "output_tokens": 2230,
+  "cost_usd": 0.0619589,
+  "latency_s": 16.144243250018917,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

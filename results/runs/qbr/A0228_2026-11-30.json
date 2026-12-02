@@ -1,0 +1,144 @@
+{
+ "key": "A0228_2026-11-30",
+ "facts": {
+  "client": {
+   "name": "Talelia Consulting sp.j.",
+   "size": "large",
+   "sector": "Professional services",
+   "plan": "Enterprise",
+   "client since": "2022-03-05"
+  },
+  "tables": {
+   "period": "2025-11-30 to 2026-11-29 (12 months)",
+   "Payroll": {
+    "pay months": "2025-11 to 2026-10",
+    "payroll runs": 12,
+    "runs without problems": 12,
+    "ZUS declarations accepted": 12
+   },
+   "People and users": {
+    "employees on payroll at the start": 2285,
+    "employees on payroll now": 2738,
+    "licensed users": 12,
+    "active users per week, first quarter": 10.2,
+    "active users per week, last quarter": 9.7
+   },
+   "Modules": {
+    "paid for": [
+     "PPK",
+     "leave",
+     "employee portal"
+    ],
+    "used in the last quarter": [
+     "PPK",
+     "leave",
+     "employee portal"
+    ],
+    "not used in the last quarter": []
+   },
+   "Support": {
+    "tickets": 70,
+    "tickets on payroll days (25th to 5th)": 31,
+    "median days to close a ticket": 2.0,
+    "most common ticket types": [
+     {
+      "type": "how-to question",
+      "tickets": 18
+     },
+     {
+      "type": "bug",
+      "tickets": 10
+     },
+     {
+      "type": "PPK",
+      "tickets": 8
+     }
+    ]
+   },
+   "NPS answers": [
+    {
+     "date": "2026-09-08",
+     "score (0-10)": 10
+    }
+   ],
+   "Topics the client raised": [
+    {
+     "topic": "invoices",
+     "messages": 1
+    },
+    {
+     "topic": "training",
+     "messages": 1
+    }
+   ]
+  }
+ },
+ "raw": {
+  "summary": "Over the last 12 months, all 12 payroll runs for Talelia Consulting finished without problems, and all 12 ZUS declarations were accepted. The number of employees on payroll grew from 2285 to 2738, and all three modules you pay for are still in use. The main areas to improve are the number of how-to questions and bugs in support, and the busy payroll days.",
+  "went_well": [
+   {
+    "text": "Payroll ran reliably for the whole period. All 12 payroll runs, from 2025-11 to 2026-10, finished without problems, and all 12 ZUS declarations were accepted. This held while the number of employees on payroll grew from 2285 to 2738.",
+    "table_rows": [
+     "Payroll",
+     "People and users"
+    ]
+   },
+   {
+    "text": "You use everything you have. PPK, leave and the employee portal were all used in the last quarter, and no paid module sat idle.",
+    "table_rows": [
+     "Modules"
+    ]
+   },
+   {
+    "text": "Support closed tickets in a median of 2.0 days across 70 tickets. In the one NPS answer we received, on 2026-09-08, the score was 10. One answer is a small sample, so we treat it as a positive signal and nothing more.",
+    "table_rows": [
+     "Support",
+     "NPS answers"
+    ]
+   }
+  ],
+  "needs_attention": [
+   {
+    "text": "The most common ticket type was the how-to question, with 18 tickets. You also raised training as a topic. Questions on how to do routine tasks in the system suggest that more training or short guides could help your team.",
+    "table_rows": [
+     "Support",
+     "Topics the client raised"
+    ]
+   },
+   {
+    "text": "Of the 70 tickets, 10 were bugs and 8 were about PPK. We should review these together to find repeating causes and decide what needs fixing or explaining.",
+    "table_rows": [
+     "Support"
+    ]
+   },
+   {
+    "text": "31 of the 70 tickets came on payroll days (25th to 5th). Weekly active users went from 10.2 in the first quarter to 9.7 in the last quarter, out of 12 licensed users. We should check whether the right people use the system in the busy days and whether the questions can be answered before those days.",
+    "table_rows": [
+     "Support",
+     "People and users"
+    ]
+   }
+  ],
+  "goals_next_quarter": [
+   "Keep all payroll runs without problems and all ZUS declarations accepted, as in this period (12 of 12).",
+   "Hold a training session for your team and bring the number of how-to tickets below 18 over the next period.",
+   "Bring weekly active users back to at least 10.2 and keep the median time to close a ticket at 2.0 days or better."
+  ],
+  "questions_for_the_client": [
+   "Which tasks in the system cause the most how-to questions in your team, and who would benefit most from training?",
+   "Do the 10 bugs and 8 PPK tickets include any issues that still affect your work today?",
+   "Which of the 12 licensed users do not use the system every week, and is that expected for their roles?"
+  ]
+ },
+ "usage": {
+  "input_tokens": 9619,
+  "output_tokens": 1382,
+  "cost_usd": 0.014785699999999999,
+  "latency_s": 10.239749000000302,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

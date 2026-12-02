@@ -1,0 +1,256 @@
+{
+ "key": "A0297_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0297",
+   "name": "Kelabor Zakłady sp. k.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Olsztyn",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2019-12-13",
+   "ARR, PLN": 2500,
+   "employees on payroll": 13,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 18.6,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 8); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.2,
+     "fact": "Renewal on 2026-12-13, in 13 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-13",
+   "days left": 13,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0297-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-03-25",
+    "until": null
+   },
+   {
+    "id": "A0297-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0297-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-03-25"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#51982",
+    "opened": "2026-09-06",
+    "closed": "2026-09-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#51983",
+    "opened": "2026-10-05",
+    "closed": "2026-10-08",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   },
+   {
+    "id": "#51984",
+    "opened": "2026-10-16",
+    "closed": "2026-10-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02188",
+    "date": "2026-08-23",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Dane nabywcy na fakturze nie są aktualne, proszę o wystawienie faktury korygującej."
+   },
+   {
+    "id": "M02178",
+    "date": "2026-11-25",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Właścicielka powiedziała, że audytor pochwalił porządek w ich dokumentacji kadrowej."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelabor Zakłady is At-risk (health 69.2) mainly because logins fell, and its renewal on 2026-12-13 comes with a 9% price list change. Payroll runs are clean.",
+  "situation": [
+   {
+    "text": "Logins dropped: 3 logins a week in the last 4 weeks, against 8 in the 12 weeks before. 0.8 of the 1 licensed user is active per week. This is the biggest loss in the score (18.6 points). The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-13, in 13 days, with a 9% price list change. The model gives an 8% chance of notice in the next 90 days. ARR is 2500 PLN on the Start plan.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll is stable. The four runs for 2026-07 to 2026-10 were all on time, with 0 corrections after the run and the ZUS declaration accepted. On 2026-11-25 a CSM call note recorded that the owner said an auditor praised their HR documentation.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M02178"
+    ]
+   },
+   {
+    "text": "Three tickets, none escalated: a contract print cut off text (#51982, closed 2026-09-08), absence data from a file did not load (#51983, closed 2026-10-08), and a locked account on a payroll approval day (#51984, opened 2026-10-16, closed 2026-10-23). The last ticket in the data was opened on 2026-10-16.",
+    "sources": [
+     "#51982",
+     "#51983",
+     "#51984"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office. The HR and payroll lead changed on 2026-03-25: A0297-C3 replaced A0297-C1. The owner (A0297-C2) is still a contact. On 2026-08-23 the HR and payroll lead asked by e-mail for a corrective invoice because the buyer details were out of date. The data does not show how that ended.",
+    "sources": [
+     "score",
+     "A0297-C3",
+     "A0297-C1",
+     "A0297-C2",
+     "M02188"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#51984",
+    "quote": "Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac.",
+    "meaning": "After three failed password attempts the account is locked, and today we have to approve the payroll.",
+    "why_it_matters": "The client needed access on a payroll approval day. The ticket was closed on 2026-10-23, a week after it opened on 2026-10-16. Ask whether access has worked since."
+   },
+   {
+    "source": "#51983",
+    "quote": "Nie ma żadnego komunikatu o błędzie.",
+    "meaning": "There is no error message at all.",
+    "why_it_matters": "The absence import changed nothing in the employee calendars and gave no error. Check that imports work now."
+   },
+   {
+    "source": "M02178",
+    "quote": "audytor pochwalił porządek w ich dokumentacji kadrowej",
+    "meaning": "The auditor praised the order in their HR documentation.",
+    "why_it_matters": "This is the owner's report, recorded in a CSM call note. It shows the client uses the e-files module in practice. It is a useful point to open the renewal talk."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and has anything changed in how your team or the accounting office uses the system?",
+   "Who runs the payroll and logs in at the moment, and has that changed since the HR and payroll lead changed in March?",
+   "What do you know about the 9% price list change before the renewal on 2026-12-13, and who decides on the renewal?"
+  ],
+  "playbook_note": "The Check-in call fits because the account has several small signals and none dominates: lower logins, renewal in 13 days with a price change, service through an accounting office. Payroll runs are clean and the tickets are closed. The playbook is to ask how the last payroll went and whether anything is changing in the company, then note the answers in the CRM.",
+  "avoid": [
+   "Do not open with the price change or push the renewal before you have asked how payroll and daily work are going.",
+   "Do not treat the lower logins as a known problem. The data does not show why, so ask what changed."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11287,
+  "output_tokens": 2226,
+  "cost_usd": 0.060582899999999995,
+  "latency_s": 15.86113320797449,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

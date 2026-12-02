@@ -1,0 +1,236 @@
+{
+ "key": "A1256_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1256",
+   "name": "Dorerin Partners sp. z o.o.",
+   "size": "small",
+   "sector": "Professional services",
+   "city": "Radom",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "e-files"
+   ],
+   "client since": "2025-05-19",
+   "ARR, PLN": 3900,
+   "employees on payroll": 27,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: 2 corrections).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M09230"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "1 escalated in the last 60 days.",
+     "sources": [
+      "#87374"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-19",
+   "days left": 170,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1256-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1256-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#87373",
+    "opened": "2026-09-30",
+    "closed": "2026-10-02",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#87374",
+    "opened": "2026-11-09",
+    "closed": "2026-11-13",
+    "category": "payroll calculation",
+    "escalated": true,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za październik.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09230",
+    "date": "2026-10-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Wynagrodzenie za urlop zostało przeliczone błędnie, brakuje 2 900 zł."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 2,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Dorerin Partners is At-risk (health 69.4, an 8% chance of notice in the next 90 days), mainly because the October payroll run needed 2 corrections and the client reported calculation errors twice.",
+  "situation": [
+   {
+    "text": "The 2026-10 payroll run (run date 2026-11-08) was on time and the ZUS declaration was accepted, but it needed 2 corrections after the run. The three runs before it (2026-07, 2026-08, 2026-09) had 0 corrections.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-09",
+     "payroll:2026-08",
+     "payroll:2026-07"
+    ]
+   },
+   {
+    "text": "Ticket #87374 (opened 2026-11-09, closed 2026-11-13) was escalated. It says the Sunday work allowance was not calculated for store employees, and asks for a fix to the October calculations. The data does not show whether the 2 corrections were this issue.",
+    "sources": [
+     "#87374",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "On 2026-10-18 the HR and payroll lead wrote by e-mail that holiday pay was recalculated wrongly and 2 900 zł is missing. The data shows no ticket for this and does not show whether it was fixed.",
+    "sources": [
+     "M09230"
+    ]
+   },
+   {
+    "text": "Score reasons: payroll runs (15.0 points lost), topics in messages (9.6) and slow tickets (6.0, 1 escalated in the last 60 days). There are no late invoices.",
+    "sources": [
+     "score",
+     "#87374",
+     "M09230"
+    ]
+   },
+   {
+    "text": "Small account: Start plan, 1 licensed user, e-files module, 27 employees on payroll, ARR 3900 PLN. Renewal is 2027-05-19 (170 days left) with a 9% price list change. Contacts are the HR and payroll lead and the owner. Earlier ticket #87373 (PPK, 2026-09-30 to 2026-10-02) was not escalated.",
+    "sources": [
+     "A1256-C1",
+     "A1256-C2",
+     "#87373",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#87374",
+    "quote": "Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków.",
+    "meaning": "Store employees who worked on Sundays have only base pay on their payslips, with no allowances.",
+    "why_it_matters": "It names the exact October calculation problem behind the escalated ticket. Confirm it is fully fixed."
+   },
+   {
+    "source": "#87374",
+    "quote": "Prosimy o poprawę naliczeń za październik.",
+    "meaning": "We ask for the October calculations to be corrected.",
+    "why_it_matters": "The request covers the October run, which is the run that had 2 corrections. Check what was corrected and what was not."
+   },
+   {
+    "source": "M09230",
+    "quote": "Wynagrodzenie za urlop zostało przeliczone błędnie, brakuje 2 900 zł.",
+    "meaning": "Holiday pay was recalculated wrongly, 2 900 zł is missing.",
+    "why_it_matters": "It is a second, separate calculation error with a concrete amount. The data does not show whether it was resolved."
+   }
+  ],
+  "questions_for_the_call": [
+   "What was corrected in the October payroll after the run, and is anything still open on the Sunday allowances?",
+   "Was the missing 2 900 zł of holiday pay from your 2026-10-18 e-mail paid out or corrected, and if so, when?",
+   "Who handles payroll on pay days, and who should we call first if a calculation looks wrong before the next run?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-10 run needed 2 corrections after the run, there was an escalated payroll calculation ticket, and the client reported a missing holiday pay amount. The first step is a specialist review of the last two runs and the tickets. The playbook does not add a call with the decision-maker.",
+  "avoid": [
+   "Do not raise the renewal or the 9% price list change as a topic. The call is about the payroll errors.",
+   "Do not state a cause for the errors or promise a fix date before the payroll specialist has reviewed the runs. The data does not show why the errors happened."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11038,
+  "output_tokens": 2217,
+  "cost_usd": 0.0594969,
+  "latency_s": 15.36673783295555,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

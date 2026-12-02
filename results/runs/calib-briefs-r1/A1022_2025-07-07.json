@@ -1,0 +1,222 @@
+{
+ "key": "A1022_2025-07-07",
+ "facts": {
+  "as_of": "2025-07-07",
+  "account": {
+   "id": "A1022",
+   "name": "Korilnex Med sp. z o.o.",
+   "segment": "small",
+   "sector": "healthcare",
+   "city": "Olsztyn",
+   "plan": "Start",
+   "licensed_users": 2,
+   "modules_paid": [
+    "ppk",
+    "e_files"
+   ],
+   "customer_since": "2023-01-30",
+   "arr_pln": 3500,
+   "employees_on_payroll": 21,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 69.3,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 8,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points_lost": 14.7,
+     "fact": "1 ZUS declarations rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2025-03"
+     ]
+    },
+    {
+     "label": "Active users",
+     "points_lost": 11.5,
+     "fact": "9 logins a week in the last 4 weeks (the 12 weeks before: 16); 1.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points_lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-01-30",
+   "days_left": 207,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "payroll_stabilisation",
+   "title": "Payroll stabilisation",
+   "when": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#78490",
+    "opened": "2025-04-11",
+    "closed": "2025-04-15",
+    "category": "zus",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#78491",
+    "opened": "2025-05-29",
+    "closed": "2025-05-31",
+    "category": "zus",
+    "escalated": false,
+    "text": "Korekta deklaracji ZUS nie wysyła się. Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje. Termin korekty jest bliski.",
+    "reminders": []
+   },
+   {
+    "id": "#78492",
+    "opened": "2025-06-01",
+    "closed": "2025-06-03",
+    "category": "pit",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07491",
+    "date": "2025-04-08",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run_date": "2025-04-08",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "rejected"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run_date": "2025-05-07",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run_date": "2025-06-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": []
+ },
+ "raw": {
+  "headline": "Korilnex Med is At-risk (health 69.3): the main reasons are one rejected ZUS declaration (payroll:2025-03), fewer logins and no meetings in 12 months. Data is as of 2025-07-07.",
+  "situation": [
+   {
+    "text": "Health score is 69.3 (At-risk), with an 8% chance of notice in 90 days. The biggest loss is 14.7 points under \"ZUS and imports\". Renewal date in the data is 2026-01-30 (days_left 207), with a price change of 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The March payroll (run 2025-04-08) was on time with 0 corrections, but its ZUS declaration was rejected. The April and May runs were on time, with 0 corrections and ZUS accepted. The data does not show why March was rejected.",
+    "sources": [
+     "payroll:2025-03",
+     "payroll:2025-04",
+     "payroll:2025-05"
+    ]
+   },
+   {
+    "text": "Three tickets were opened in the ZUS and PIT categories: e-ZLA sick leave not arriving (opened 2025-04-11), a ZUS correction that would not send (opened 2025-05-29), and PIT-11 missing some employees who left during the year (opened 2025-06-01). All are closed and none was escalated. The data does not show how they were solved.",
+    "sources": [
+     "#78490",
+     "#78491",
+     "#78492"
+    ]
+   },
+   {
+    "text": "Usage is down: 9 logins a week in the last 4 weeks, against 16 in the 12 weeks before. 1.5 of 2 licensed users are active per week. 0 meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2025-04-08 the HR lead wrote that payroll preparation had become twice as fast. There are no late invoices in the data.",
+    "sources": [
+     "M07491"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#78491",
+    "quote": "Korekta deklaracji ZUS nie wysyła się.",
+    "meaning": "The ZUS declaration correction does not send.",
+    "why_it_matters": "It is the second ZUS-related problem after the rejected March declaration. Ask whether the correction was filed and accepted."
+   },
+   {
+    "source": "M07491",
+    "quote": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę.",
+    "meaning": "Thanks to you, preparing payroll lists has become half as short for us.",
+    "why_it_matters": "It is the client's own statement of value from the payroll product. Use it to anchor the talk on what works."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the March ZUS declaration that was rejected, and what was done to fix it?",
+   "After the e-ZLA, ZUS correction and PIT-11 tickets, what still does not work for your payroll team?",
+   "Who uses the system each week, and who should we call on payroll days?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because a ZUS declaration was rejected (payroll:2025-03) and two of the three recent tickets were in the ZUS category (#78490, #78491). The playbook starts with a payroll specialist reviewing the last two runs and the tickets, then a call to the payroll lead.",
+  "avoid": [
+   "Do not state a cause for the March ZUS rejection or the drop in logins. The data does not show either.",
+   "Do not open with the 9% price change or the renewal date before the ZUS and ticket topics are covered."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10941,
+  "output_tokens": 2180,
+  "cost_usd": 0.06556000000000001,
+  "latency_s": 16.555801624956075,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "key": "A0377_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0377",
+   "name": "Dorormar Inwestycje sp. k.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Kielce",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2022-02-27",
+   "ARR, PLN": 2600,
+   "employees on payroll": 13,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 67.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.3.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 2.6,
+     "fact": "Renewal on 2027-02-27, in 89 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-27",
+   "days left": 89,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0377-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0377-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#54905",
+    "opened": "2026-09-14",
+    "closed": "2026-09-16",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 9% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   },
+   {
+    "id": "#54906",
+    "opened": "2026-10-03",
+    "closed": "2026-10-05",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#54907",
+    "opened": "2026-10-09",
+    "closed": "2026-10-11",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#54908",
+    "opened": "2026-11-03",
+    "closed": "2026-11-05",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#54909",
+    "opened": "2026-11-04",
+    "closed": "2026-11-05",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02710",
+    "date": "2026-08-12",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "W lipcu dostaliśmy dwie takie same faktury, proszę to wyjaśnić."
+   },
+   {
+    "id": "M02711",
+    "date": "2026-08-17",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej, a przecież prowadzimy ją u Was. Mamy ofertę innego dostawcy usług cateringowych; jak rozliczyć dopłaty do posiłków dla pracowników?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Dorormar Inwestycje is At-risk (67.4), mainly because of 3 tickets on payroll days. The last three payroll runs were clean, and the tickets are mostly how-to questions.",
+  "situation": [
+   {
+    "text": "Health score is 67.4, status At-risk, with a 9% chance of notice in the next 90 days. The biggest loss comes from 3 tickets on payroll days (25th to 5th) in the last 60 days. Normal for this client is 0.3. Serving the client through an accounting office and the coming renewal also lower the score.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The last three payroll runs (August, September, October) were on time, with 0 corrections after the run and the ZUS declaration accepted. The data does not show payroll errors in these runs.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The only calculation ticket was #54905, opened 2026-09-14 and closed 2026-09-16. The client had raised rates by 9% for a group of employees, but the payroll list kept the old amounts, and they asked for the whole list to be recalculated. The September run had 0 corrections afterwards.",
+    "sources": [
+     "#54905",
+     "payroll:2026-09"
+    ]
+   },
+   {
+    "text": "Recent tickets are how-to and access questions, all closed and none escalated. #54908 (2026-11-03): read-only access to payroll lists and declarations for the accounting office. #54909 (2026-11-04): an employee recalled from leave did not get the days back in the balance after the request was cancelled. Earlier: seniority allowance (#54906) and extra leave for people with a disability certificate (#54907).",
+    "sources": [
+     "#54908",
+     "#54909",
+     "#54906",
+     "#54907"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-02-27, in 89 days, with a 9% price list change. In August the HR and payroll lead asked us to explain two identical invoices received in July. The data does not show how this was resolved, and there are no late invoices.",
+    "sources": [
+     "score",
+     "M02710"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#54908",
+    "quote": "Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji.",
+    "meaning": "We want to give the accounting office read-only access to payroll lists and declarations.",
+    "why_it_matters": "The client is served through an accounting office, and the plan has 2 licensed users. This is a concrete access need to confirm is working."
+   },
+   {
+    "source": "M02710",
+    "quote": "W lipcu dostaliśmy dwie takie same faktury, proszę to wyjaśnić.",
+    "meaning": "In July we received two identical invoices, please explain this.",
+    "why_it_matters": "It is a billing request from the payroll lead. The data does not show whether it was answered, and the renewal with a price change is ahead."
+   },
+   {
+    "source": "M02711",
+    "quote": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej",
+    "meaning": "An external auditor praised the order in our HR documentation.",
+    "why_it_matters": "The client says its HR records are kept in our service and passed an external audit. This is a factual point to use in the renewal talk."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which payroll-day questions are still open, and who on your side or at the accounting office should we contact on payroll days?",
+   "How is the accounting office's read-only access working now, and what else does it need from the system before the next payroll?",
+   "How are the leave balance after a cancelled request (#54909) and the extra leave days for people with a disability certificate (#54907) being handled today, and what do you plan to do about them?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the score loss comes from tickets on payroll days (3 in the last 60 days against a normal 0.3). The recent runs had no corrections, so the call is mainly about open tickets and who to contact on payroll days.",
+  "avoid": [
+   "Do not say there are payroll errors or ZUS problems. The last three runs had 0 corrections and accepted declarations.",
+   "Do not promise anything about the July duplicate invoices or the price change without checking billing first. The data does not show how the invoice request ended."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11598,
+  "output_tokens": 2679,
+  "cost_usd": 0.0663569,
+  "latency_s": 19.671978415979538,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

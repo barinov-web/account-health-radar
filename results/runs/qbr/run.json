@@ -1,0 +1,6 @@
+{
+ "brain": "claude-code-cli",
+ "model": "claude-sonnet-5-5",
+ "prompt": "v3",
+ "drafts": 8
+}

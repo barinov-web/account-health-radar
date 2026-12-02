@@ -1,0 +1,192 @@
+{
+ "batch": "B0150",
+ "ids": [
+  "M04101",
+  "M04102",
+  "M04103",
+  "M04104",
+  "M04105",
+  "M04106",
+  "M04111",
+  "M04107",
+  "M04108",
+  "M04112",
+  "M04109",
+  "M04110",
+  "M04113",
+  "M04114",
+  "M04115",
+  "M04118",
+  "M04117",
+  "M04119",
+  "M04120",
+  "M04121",
+  "M04122",
+  "M04128",
+  "M04123",
+  "M04124",
+  "M04125"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04101",
+    "topics": [
+     "downsizing"
+    ]
+   },
+   {
+    "id": "M04102",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04103",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04104",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04105",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04106",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04111",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04107",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04108",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04112",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04109",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04110",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04113",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04114",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04115",
+    "topics": [
+     "expansion",
+     "praise"
+    ]
+   },
+   {
+    "id": "M04118",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04117",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04119",
+    "topics": []
+   },
+   {
+    "id": "M04120",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04121",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04122",
+    "topics": []
+   },
+   {
+    "id": "M04128",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04123",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M04124",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04125",
+    "topics": [
+     "export"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11221,
+  "output_tokens": 1780,
+  "cost_usd": 0.00277452,
+  "latency_s": 8.897197167039849,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

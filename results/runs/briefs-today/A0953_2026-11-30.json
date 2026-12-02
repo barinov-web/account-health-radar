@@ -1,0 +1,273 @@
+{
+ "key": "A0953_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0953",
+   "name": "Galovel Fabryka S.A.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Toruń",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2020-12-09",
+   "ARR, PLN": 3900,
+   "employees on payroll": 27,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: 2 corrections, run after the pay date).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M06972"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.2,
+     "fact": "Renewal on 2026-12-09, in 9 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-09",
+   "days left": 9,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0953-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0953-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#75624",
+    "opened": "2026-08-11",
+    "closed": "2026-08-13",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 2 900 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": []
+   },
+   {
+    "id": "#75625",
+    "opened": "2026-08-16",
+    "closed": "2026-08-17",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 2 900 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#75626",
+    "opened": "2026-08-30",
+    "closed": "2026-09-01",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Plik PIT-11 dla 27 osób nie otwiera się. Pobrany zbiorczy plik z formularzami nie otwiera się w czytniku. Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "reminders": []
+   },
+   {
+    "id": "#75627",
+    "opened": "2026-11-01",
+    "closed": "2026-11-03",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za październik.",
+    "reminders": []
+   },
+   {
+    "id": "#75628",
+    "opened": "2026-11-02",
+    "closed": "2026-11-03",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 10% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06971",
+    "date": "2026-08-08",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Przed sezonem PIT-11 chcielibyśmy odświeżyć wiedzę całego zespołu."
+   },
+   {
+    "id": "M06972",
+    "date": "2026-10-17",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "System źle policzył podstawę składek od premii."
+   },
+   {
+    "id": "M06967",
+    "date": "2026-10-30",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Według właściciela firma chce wiedzieć, czy minimalne wynagrodzenie 2027 jest już w programie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "run after the pay date",
+    "corrections after the run": 2,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Galovel Fabryka is At-risk (health 69.2) because October payroll was run after the pay date with 2 corrections, and renewal is on 2026-12-09 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "October 2026 payroll was run after the pay date and needed 2 corrections after the run. The ZUS declaration was accepted. August and September were on time with 0 corrections. The data does not show why October was late.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "score"
+    ]
+   },
+   {
+    "text": "Two payroll calculation tickets were opened on 2026-11-01 and 2026-11-02, both closed on 2026-11-03. One: the Sunday work allowance was not calculated for October. Two: after a 10% rate rise for a group of employees, the payroll list kept the old amounts and the client asked for the whole list to be recalculated.",
+    "sources": [
+     "#75627",
+     "#75628"
+    ]
+   },
+   {
+    "text": "On 2026-10-17 the HR and payroll lead wrote by e-mail that the system calculated the contribution base on bonuses wrongly. This is the only message topic in the last 90 days that the score counts. The data does not show how it was resolved.",
+    "sources": [
+     "M06972",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-09, in 9 days, with a 9% price list change. The chance of a notice in the next 90 days is 8%. The plan is Start with the PPK module, and ARR is 3900 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Earlier tickets in August: PPK contribution rounding (#75624), duplicate documents in the finance program after re-approval (#75625), and a PIT-11 file that would not open (#75626). On 2026-08-08 the HR lead asked for training before the PIT-11 season. On 2026-10-30 a call note recorded the owner asking whether the 2027 minimum wage is already in the program.",
+    "sources": [
+     "#75624",
+     "#75625",
+     "#75626",
+     "M06971",
+     "M06967"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06972",
+    "quote": "System źle policzył podstawę składek od premii.",
+    "meaning": "The system calculated the contribution base on bonuses wrongly.",
+    "why_it_matters": "It is a payroll calculation error reported by the HR and payroll lead before the late October run. It is the only message topic in the score."
+   },
+   {
+    "source": "#75628",
+    "quote": "Od początku miesiąca podnieśliśmy stawki o 10% dla grupy pracowników, ale w liście płac zostały stare kwoty.",
+    "meaning": "Since the start of the month we raised rates by 10% for a group of employees, but the payroll list kept the old amounts.",
+    "why_it_matters": "This is a second calculation problem in the same month. The client asked for the whole list to be recalculated, so ask whether the amounts are now correct."
+   },
+   {
+    "source": "M06967",
+    "quote": "czy minimalne wynagrodzenie 2027 jest już w programie",
+    "meaning": "whether the 2027 minimum wage is already in the program",
+    "why_it_matters": "The owner has an open question before renewal. The data does not show whether it was answered."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the October payroll, from your side: what was corrected, and is anything still open on the bonus contribution base, the Sunday allowance or the new rates?",
+   "Who should we call on payroll days, and when is the next pay date and run you are planning?",
+   "What do you need to decide before the renewal on 2026-12-09, and what would you like to see for the 2027 minimum wage and for the team training you asked about in August?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because October payroll was run after the pay date and needed 2 corrections. Two payroll calculation tickets were opened in November, and the HR lead reported a contribution base error. The playbook's steps (review the last runs, talk to the payroll lead, offer a checked test run) address these facts directly.",
+  "avoid": [
+   "Do not state a cause for the late October run or the corrections. The data does not show one.",
+   "Do not promise an answer on the 2027 minimum wage, or discuss the 9% price list change as settled, before you have confirmed the facts with the product and payroll teams."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11676,
+  "output_tokens": 2381,
+  "cost_usd": 0.06368889999999999,
+  "latency_s": 16.143373167025857,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

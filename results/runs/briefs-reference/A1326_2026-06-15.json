@@ -1,0 +1,346 @@
+{
+ "key": "A1326_2026-06-15",
+ "facts": {
+  "date of the call": "2026-06-15",
+  "account": {
+   "id": "A1326",
+   "name": "Jasonex Fabryka sp.j.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "city": "Zielona Góra",
+   "plan": "Enterprise",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2025-12-28",
+   "ARR, PLN": 133200,
+   "employees on payroll": 2122,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 33.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 63,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 26.1,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 10); 1.2 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 3 paid modules used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 10.2,
+     "fact": "3 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 9.0,
+     "fact": "2 meetings held in the last 12 months; 3 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 5.8,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.2.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.0,
+     "fact": "Growth: 1 message about adding people or modules.",
+     "sources": [
+      "M09557"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-28",
+   "days left": 196,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1326-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1326-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88869",
+    "opened": "2026-02-23",
+    "closed": "2026-02-26",
+    "category": "integration",
+    "escalated": false,
+    "text": "Integracja z bankiem nie pobiera potwierdzeń. Przelewy wychodzą, ale status zapłaty wynagrodzeń nie wraca do systemu. Chcemy widzieć potwierdzenia przy listach.",
+    "reminders": []
+   },
+   {
+    "id": "#88870",
+    "opened": "2026-02-24",
+    "closed": "2026-02-26",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   },
+   {
+    "id": "#88871",
+    "opened": "2026-02-25",
+    "closed": "2026-02-27",
+    "category": "bug",
+    "escalated": false,
+    "text": "Pusty raport listy płac. Po wybraniu lutego raport listy płac otwiera się pusty, choć lista jest zatwierdzona. Inne miesiące działają.",
+    "reminders": []
+   },
+   {
+    "id": "#88872",
+    "opened": "2026-03-09",
+    "closed": "2026-03-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku lutego. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#88873",
+    "opened": "2026-04-01",
+    "closed": "2026-04-05",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zamknąć miesiąc rozliczeniowy. Pierwszy raz zamykamy listę płac samodzielnie. Jakie kroki trzeba wykonać przed zatwierdzeniem i w jakiej kolejności?",
+    "reminders": []
+   },
+   {
+    "id": "#88874",
+    "opened": "2026-04-18",
+    "closed": "2026-04-19",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#88875",
+    "opened": "2026-04-26",
+    "closed": "2026-04-27",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za kwiecień. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#88876",
+    "opened": "2026-05-04",
+    "closed": "2026-05-07",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#88877",
+    "opened": "2026-05-07",
+    "closed": "2026-05-09",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#88878",
+    "opened": "2026-05-09",
+    "closed": "2026-05-11",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#88880",
+    "opened": "2026-05-26",
+    "closed": "2026-05-28",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#88882",
+    "opened": "2026-05-30",
+    "closed": "2026-06-04",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": [
+     {
+      "date": "2026-06-02",
+      "text": "Wracamy do zgłoszenia #88882, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09557",
+    "date": "2026-06-02",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "growth"
+    ],
+    "text": "Rośniemy i potrzebujemy rozszerzyć nasz pakiet o dodatkowe funkcje. Jak wyeksportować zestawienie godzin nadliczbowych do arkusza kalkulacyjnego dla kierowników działów?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Jasonex Fabryka is At-risk (health 33.9, a 63% chance of notice in the next 90 days) mainly because the paid modules are unused and logins are low, even though payroll runs are on time.",
+  "situation": [
+   {
+    "text": "Health score is 33.9 (At-risk), with a 63% chance of notice in the next 90 days. Renewal is 2026-12-28 (196 days left), and the price list change is 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Product use is the biggest loss. 0 of 3 paid modules (PPK, leave, employee portal) were used in the last 4 weeks. Logins are 4 a week in the last 4 weeks, against 10 in the 12 weeks before. 1.2 of 4 licensed users are active per week. 3 of 8 onboarding steps are finished. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself works. The runs for 2026-02, 2026-03, 2026-04 and 2026-05 were on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   },
+   {
+    "text": "Support load is on payroll days: 5 tickets between the 25th and the 5th in the last 60 days, where normal for this client is 2.2. Recent topics: a wrong garnishment calculation (#88880), an expired PUE ZUS certificate (#88877), a missing PPK date field (#88874) and a working-time settlement period change (#88882). Ticket #88882 got a reminder on 2026-06-02 asking for a first reply, and it closed on 2026-06-04.",
+    "sources": [
+     "score",
+     "#88880",
+     "#88877",
+     "#88874",
+     "#88882"
+    ]
+   },
+   {
+    "text": "On 2026-06-02 the chief accountant wrote that the company is growing and wants to extend the package. This is the one growth signal. The score also shows 2 meetings held in the last 12 months and 3 declined in the last 6 months.",
+    "sources": [
+     "M09557",
+     "score",
+     "A1326-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09557",
+    "quote": "Rośniemy i potrzebujemy rozszerzyć nasz pakiet o dodatkowe funkcje.",
+    "meaning": "We are growing and need to extend our package with additional functions.",
+    "why_it_matters": "The client is asking for more while 0 of 3 paid modules are in use. This is the opening to link any extension to the setup of the modules they already pay for."
+   },
+   {
+    "source": "#88882",
+    "quote": "Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "meaning": "Please tell us where to set this and what will happen to the existing schedules.",
+    "why_it_matters": "It is an open working-time change with a reminder on 2026-06-02. Confirm it is solved before talking about adoption."
+   },
+   {
+    "source": "#88874",
+    "quote": "W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK.",
+    "meaning": "There is no field in the employee card for the date the PPK agreement was signed.",
+    "why_it_matters": "PPK is a paid module that was not used in the last 4 weeks. This is a concrete PPK setup topic to bring up."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the 5 unfinished onboarding steps are still open on your side, and who owns each one?",
+   "Which extra functions do you want in the package as the company grows, and who would use PPK, leave or the employee portal first?",
+   "Is the change to the working-time settlement period (#88882) solved in practice, and what is planned for the schedules and for the renewal on 2026-12-28?"
+  ],
+  "playbook_note": "The Adoption plan fits because 3 of 8 onboarding steps are finished, only 1.2 of 4 licensed users are active per week, and 0 of 3 paid modules are used. The client also asks for more functions, so a setup session for the modules they already pay for is the natural next step.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change, and do not sell extra functions before the unused paid modules are discussed.",
+   "Do not suggest a reason for the low use or the declined meetings. The data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12984,
+  "output_tokens": 2362,
+  "cost_usd": 0.0687309,
+  "latency_s": 16.490452542027924,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

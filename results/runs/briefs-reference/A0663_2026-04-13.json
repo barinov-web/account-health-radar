@@ -1,0 +1,286 @@
+{
+ "key": "A0663_2026-04-13",
+ "facts": {
+  "date of the call": "2026-04-13",
+  "account": {
+   "id": "A0663",
+   "name": "Kelensta Opieka sp. k.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Opole",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2022-07-04",
+   "ARR, PLN": 2700,
+   "employees on payroll": 17,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 69.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 8,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-02"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 5.4,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 5); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2025-09-10.",
+     "sources": [
+      "M04781"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 3.6,
+     "fact": "Renewal on 2026-07-04, in 82 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -7.0,
+     "fact": "Growth: employees +6% in 13 weeks; 1 message about adding people or modules.",
+     "sources": [
+      "M04778"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-04",
+   "days left": 82,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0663-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0663-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#65320",
+    "opened": "2026-01-03",
+    "closed": "2026-01-07",
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem grudnia.",
+    "reminders": []
+   },
+   {
+    "id": "#65321",
+    "opened": "2026-01-16",
+    "closed": "2026-01-17",
+    "category": "data import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#65322",
+    "opened": "2026-03-15",
+    "closed": "2026-03-17",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#65323",
+    "opened": "2026-04-01",
+    "closed": "2026-04-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wprowadzić umowę zlecenie. Zatrudniamy osobę na zlecenie od 14. dnia miesiąca. Gdzie w programie ustawić ubezpieczenia i koszty uzyskania?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04777",
+    "date": "2026-02-24",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Czy cena obiadów w naszej stołówce wlicza się do podstawy składek?"
+   },
+   {
+    "id": "M04778",
+    "date": "2026-03-19",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "Czy możecie rozszerzyć nasz pakiet, bo załoga rośnie o 10 procent?"
+   },
+   {
+    "id": "M04779",
+    "date": "2026-03-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Proszę o wskazówkę, jak zredukować liczbę miejsc po przecinku w raporcie kosztów wynagrodzeń."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-02-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelensta Opieka is At-risk (health 69.2), mainly because the ZUS declaration for the 2026-02 payroll run was rejected. The client has also asked to expand the package, and renewal is on 2026-07-04.",
+  "situation": [
+   {
+    "text": "The ZUS declaration for the 2026-02 period (run on 2026-03-09) was rejected. The run was on time with 0 corrections after it. The declarations for 2025-12 and 2026-01 were accepted. The data does not show why the 2026-02 one was rejected or whether it was resubmitted.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-03-19 the HR and payroll lead asked by e-mail whether we can expand the package because staff is growing by 10 percent. The score also shows employees +6% in 13 weeks. The data does not show a reply or any follow-up.",
+    "sources": [
+     "M04778",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-04, in 82 days, with a 9% price list change. The score gives a 8% chance of a notice in the next 90 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office. No meetings were held in the last 12 months. Logins are 3 a week in the last 4 weeks (the 12 weeks before: 5), with 0.5 of 1 licensed user active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Support tickets were closed within days and none was escalated. The latest are #65322 (e-ZLA sick leave not arriving, 2026-03-15) and #65323 (how to enter a zlecenie contract, 2026-04-01). The last NPS answer was 6 out of 10 on 2025-09-10.",
+    "sources": [
+     "#65322",
+     "#65323",
+     "#65320",
+     "#65321",
+     "M04781"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04778",
+    "quote": "Czy możecie rozszerzyć nasz pakiet, bo załoga rośnie o 10 procent?",
+    "meaning": "Can you expand our package, because our staff is growing by 10 percent?",
+    "why_it_matters": "It is a concrete growth request ahead of renewal. The data does not show that it was answered."
+   },
+   {
+    "source": "#65322",
+    "quote": "Zwolnienia lekarskie pracowników nie pojawiają się w systemie",
+    "meaning": "Employees' sick leave certificates do not appear in the system.",
+    "why_it_matters": "It is a ZUS-related problem reported in March 2026. The ticket was closed on 2026-03-17. Ask whether it is fully resolved."
+   },
+   {
+    "source": "#65320",
+    "quote": "Cały dział płac jest zablokowany przed zamknięciem grudnia.",
+    "meaning": "The whole payroll department is blocked before the December close.",
+    "why_it_matters": "It shows that a login problem stops payroll work. The client has one licensed user."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the ZUS declaration for February, and has it been corrected and accepted since?",
+   "Who handles payroll on pay days: your team or the accounting office? Who should we call if a filing is rejected?",
+   "Which modules or how many users do you plan to add as staff grows, and by when do you need it?"
+  ],
+  "playbook_note": "The playbook is Payroll stabilisation. It fits because a ZUS declaration was rejected (2026-02) and that is the largest loss in the score. The playbook is for cases where ZUS filings are rejected. Its steps are to review the last runs, ask what went wrong and offer a checked test run before the next payroll. The playbook does not add a call with the decision-maker.",
+  "avoid": [
+   "Do not state a cause for the ZUS rejection or blame the accounting office. The data does not show the cause.",
+   "Do not open with the 9% price list change or the renewal. Cover the rejected declaration and the package request first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11810,
+  "output_tokens": 2424,
+  "cost_usd": 0.0646549,
+  "latency_s": 16.904228832980152,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

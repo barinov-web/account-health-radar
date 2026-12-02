@@ -1,0 +1,119 @@
+{
+  "version": "playbooks-v2",
+  "note": "Chosen by rules from the score's reasons (ahr.playbooks.choose). The AI never picks a playbook; it only explains the chosen one in the pre-call brief. Every step that contacts the client is done by a person.",
+  "playbooks": {
+    "payroll_stabilisation": {
+      "title": "Payroll stabilisation",
+      "when": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+      "steps": [
+        "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+        "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+        "Offer a checked test run before the next payroll.",
+        "Follow up the day after the next pay date."
+      ],
+      "owner": "CSM + payroll specialist",
+      "within_days": 5
+    },
+    "new_contact_onboarding": {
+      "title": "New contact onboarding",
+      "when": "A new HR or payroll lead started in the last 120 days.",
+      "steps": [
+        "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+        "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+        "Book a short check-in after their first payroll run.",
+        "Ask who else should get release notes and law-change updates."
+      ],
+      "owner": "CSM",
+      "within_days": 10
+    },
+    "right_size": {
+      "title": "Right-size the plan",
+      "when": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+      "steps": [
+        "Confirm the new headcount and plans for the year.",
+        "Prepare a plan option that fits the smaller team (with your manager's approval).",
+        "Show which modules still save them time at the new size."
+      ],
+      "owner": "CSM + account manager",
+      "within_days": 14
+    },
+    "value_review": {
+      "title": "Value review before renewal",
+      "when": "The client raises price or budget, or mentions another tool, close to renewal.",
+      "steps": [
+        "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+        "Book a call with the decision maker before the notice date.",
+        "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+        "Write down their decision criteria and the date they decide."
+      ],
+      "owner": "CSM + account manager",
+      "within_days": 7
+    },
+    "billing_check": {
+      "title": "Billing check",
+      "when": "Invoices are paid late and nothing else points to price or another tool.",
+      "steps": [
+        "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+        "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+        "If it is a budget problem, plan a value review before the renewal."
+      ],
+      "owner": "CSM + billing",
+      "within_days": 7
+    },
+    "adoption_plan": {
+      "title": "Adoption plan",
+      "when": "Onboarding steps unfinished, few active users or paid modules unused.",
+      "steps": [
+        "Find which onboarding steps are open and why.",
+        "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+        "Agree on two goals for the next 30 days and check them in the product data."
+      ],
+      "owner": "CSM + onboarding specialist",
+      "within_days": 10
+    },
+    "support_recovery": {
+      "title": "Support recovery",
+      "when": "Tickets stay open for days, escalations, the client chases answers.",
+      "steps": [
+        "Ask the support lead for a status of every open ticket and an owner for each.",
+        "Tell the client what will be solved and by when; give one direct contact.",
+        "Check in after the next payroll run that nothing is open."
+      ],
+      "owner": "CSM + support lead",
+      "within_days": 3
+    },
+    "office_partnership": {
+      "title": "Accounting office conversation",
+      "when": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+      "steps": [
+        "Ask which office and why (cost, time, a person who left).",
+        "Offer the accounting-office access, so the office can run payroll in the client's account.",
+        "If the decision is final, agree on the data export and the dates, and record the reason."
+      ],
+      "owner": "CSM + partner manager",
+      "within_days": 7
+    },
+    "save_call": {
+      "title": "Renewal at risk: decision-maker call",
+      "when": "The client asked about notice, a full data export or another tool.",
+      "steps": [
+        "Tell your manager the same day.",
+        "Book a call with the decision maker; listen first: what made them look elsewhere?",
+        "Agree on a plan for the main issue (use the playbook for that reason) with dates.",
+        "Do not argue the contract terms on the call; answer export and notice questions in writing."
+      ],
+      "owner": "CSM + CS lead",
+      "within_days": 2
+    },
+    "check_in": {
+      "title": "Check-in call",
+      "when": "Several small signals, none dominant.",
+      "steps": [
+        "Call the main contact: how did the last payroll go, anything changing in the company?",
+        "Note what you heard in the CRM so the next score has it."
+      ],
+      "owner": "CSM",
+      "within_days": 14
+    }
+  }
+}

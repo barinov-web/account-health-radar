@@ -1,0 +1,231 @@
+{
+ "key": "A0509_2026-02-09",
+ "facts": {
+  "date of the call": "2026-02-09",
+  "account": {
+   "id": "A0509",
+   "name": "Korilran Sady sp. z o.o.",
+   "size": "small",
+   "sector": "Agriculture & food",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2020-07-07",
+   "ARR, PLN": 6200,
+   "employees on payroll": 34,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 68.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "New contact person",
+     "points lost": 18.0,
+     "fact": "A new HR/payroll lead since 2026-02-02 (7 days ago); no hand-over or training on record.",
+     "sources": [
+      "A0509-C3"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 7.9,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 11); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-07",
+   "days left": 148,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0509-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-02-02",
+    "until": null
+   },
+   {
+    "id": "A0509-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0509-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-02-02"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#59337",
+    "opened": "2025-11-20",
+    "closed": "2025-11-21",
+    "category": "data import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#59338",
+    "opened": "2025-12-26",
+    "closed": "2025-12-27",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03638",
+    "date": "2025-11-20",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Prosimy o krótkie szkolenie z tego, jak wyeksportować paczkę przelewów do banku."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Korilran Sady is At-risk (health 68.1, 9% chance of notice in the next 90 days), mainly because the HR and payroll lead changed on 2026-02-02 and no hand-over or training is on record.",
+  "situation": [
+   {
+    "text": "A new HR and payroll lead (A0509-C3) started on 2026-02-02, replacing the previous lead (A0509-C1). The score lost 18.0 points for this, and the data shows no hand-over or training.",
+    "sources": [
+     "A0509-C3",
+     "A0509-C1",
+     "score"
+    ]
+   },
+   {
+    "text": "The January payroll (run 2026-01-30) was on time with 0 corrections after the run, but its ZUS declaration is marked as not sent yet. The data does not show why. All earlier runs from 2025-10 to 2025-12 were on time, with accepted ZUS declarations.",
+    "sources": [
+     "payroll:2026-01",
+     "payroll:2025-12",
+     "payroll:2025-11",
+     "payroll:2025-10"
+    ]
+   },
+   {
+    "text": "Usage is lower: 6 logins a week in the last 4 weeks, against 11 in the 12 weeks before. On average 1.2 of 2 licensed users are active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office (6.0 points lost). The client pays for the PPK and employee portal modules and has 34 employees on payroll.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-07-07 (148 days left), with a 9% price list change. There are no late invoices. The last two tickets (#59337 on a data import, #59338 on adding a pay component) were closed within a day and were not escalated.",
+    "sources": [
+     "score",
+     "#59337",
+     "#59338"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03638",
+    "quote": "Prosimy o krótkie szkolenie z tego, jak wyeksportować paczkę przelewów do banku.",
+    "meaning": "We ask for a short training on how to export the bank transfer package.",
+    "why_it_matters": "Sent on 2025-11-20 by the HR and payroll lead role, before the new lead started. The data does not show whether the training happened. Check whether the new lead knows this step."
+   },
+   {
+    "source": "#59338",
+    "quote": "Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "meaning": "We ask for instructions on how to add it (a fixed function allowance) and assign it to employees.",
+    "why_it_matters": "It shows the client's past need for how-to help on pay components. The pay component summary in the playbook can cover this."
+   }
+  ],
+  "questions_for_the_call": [
+   "What does your payroll setup look like now, and which parts did you get from the previous lead?",
+   "What is the status of the ZUS declaration for January, and who handles it: you or the accounting office?",
+   "Who else, in your company or at the accounting office, should receive release notes and law-change updates?"
+  ],
+  "playbook_note": "The playbook \"New contact onboarding\" fits because a new HR and payroll lead started on 2026-02-02, which is within the last 120 days, and the data shows no hand-over or training. This is also the biggest reason for the lost score points.",
+  "avoid": [
+   "Do not raise the renewal or the 9% price list change. The call is about onboarding the new lead.",
+   "Do not assume the new lead wrote the earlier tickets and message, or knows their history. The data does not show who wrote them."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11102,
+  "output_tokens": 1744,
+  "cost_usd": 0.018554,
+  "latency_s": 13.223251916002482,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

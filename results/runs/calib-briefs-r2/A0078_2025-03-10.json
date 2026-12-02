@@ -1,0 +1,341 @@
+{
+ "key": "A0078_2025-03-10",
+ "facts": {
+  "as_of": "2025-03-10",
+  "account": {
+   "id": "A0078",
+   "name": "Brenordex Med sp.j.",
+   "segment": "mid",
+   "sector": "healthcare",
+   "city": "Lublin",
+   "plan": "Pro",
+   "licensed_users": 5,
+   "modules_paid": [
+    "ppk",
+    "leave",
+    "e_files"
+   ],
+   "customer_since": "2019-06-16",
+   "arr_pln": 12300,
+   "employees_on_payroll": 133,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 50.6,
+   "band": "At-risk",
+   "horizon_days": 90,
+   "chance_of_notice_90d_pct": 29,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points_lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (2), new contact person (2).",
+     "sources": [
+      "M00586",
+      "M00584",
+      "M00585",
+      "M00584"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points_lost": 21.0,
+     "fact": "1 of 3 paid modules used in the last 4 weeks; stopped: leave, e-files.",
+     "sources": []
+    },
+    {
+     "label": "New contact person",
+     "points_lost": 7.2,
+     "fact": "A new HR/payroll lead since 2024-12-21 (79 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A0078-C3"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points_lost": 3.2,
+     "fact": "Renewal on 2025-06-16, in 98 days.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points_lost": -6.0,
+     "fact": "Growth: 1 messages about adding people or modules.",
+     "sources": [
+      "M00587"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-06-16",
+   "days_left": 98,
+   "price_change_pct": 0
+  },
+  "playbook": {
+   "id": "new_contact_onboarding",
+   "title": "New contact onboarding",
+   "when": "A new HR/payroll lead started and there is no hand-over or training on record.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "urgent_decision_maker_call": true
+  },
+  "contacts": [
+   {
+    "id": "A0078-C3",
+    "role": "hr_lead",
+    "since": "2024-12-21",
+    "until": null
+   },
+   {
+    "id": "A0078-C2",
+    "role": "finance",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0078-C1",
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": "2024-12-21"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#43146",
+    "opened": "2024-12-26",
+    "closed": "2024-12-28",
+    "category": "how_to",
+    "escalated": false,
+    "text": "Jak wprowadzić umowę zlecenie. Zatrudniamy osobę na zlecenie od 26. dnia miesiąca. Gdzie w programie ustawić ubezpieczenia i koszty uzyskania?",
+    "reminders": []
+   },
+   {
+    "id": "#43147",
+    "opened": "2024-12-31",
+    "closed": "2025-01-02",
+    "category": "access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": []
+   },
+   {
+    "id": "#43148",
+    "opened": "2025-01-19",
+    "closed": "2025-01-24",
+    "category": "import",
+    "escalated": false,
+    "text": "Złe kodowanie polskich znaków w pliku. Imiona i nazwiska z polskimi literami po imporcie mają krzaczki. Plik zapisujemy z naszego systemu ewidencji.",
+    "reminders": [
+     {
+      "date": "2025-01-22",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #43148 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#43149",
+    "opened": "2025-01-22",
+    "closed": "2025-01-25",
+    "category": "zus",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#43150",
+    "opened": "2025-02-09",
+    "closed": "2025-02-10",
+    "category": "payroll_calc",
+    "escalated": false,
+    "text": "Zaniżony dodatek za pracę w nocy. Dodatek nocny dla 133 osób na zmianach liczy się według stawki sprzed zmiany płacy minimalnej do 4806 zł. Prosimy o zmianę parametrów i przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#43151",
+    "opened": "2025-02-23",
+    "closed": "2025-02-24",
+    "category": "how_to",
+    "escalated": false,
+    "text": "Wypowiedzenie umowy pracownika. Jak w kartotece zapisać rozwiązanie umowy za wypowiedzeniem i okres, za który należy się ekwiwalent? Potrzebujemy kroków w systemie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00585",
+    "date": "2024-12-11",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Człowiek, który znał nasz system od podszewki, przeszedł do innej spółki, a ja zostałam z tym sama."
+   },
+   {
+    "id": "M00586",
+    "date": "2025-02-11",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Dostaliśmy ofertę od innego dostawcy systemu płacowego."
+   },
+   {
+    "id": "M00584",
+    "date": "2025-02-21",
+    "kind": "note",
+    "from": "csm",
+    "topics": [
+     "another tool",
+     "new contact person"
+    ],
+    "text": "Główna księgowa wspomniała, że nowa osoba w dziale zna inny system i chciałaby go wprowadzić."
+   },
+   {
+    "id": "M00587",
+    "date": "2025-03-07",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "growth",
+     "2026 law changes"
+    ],
+    "text": "Otwieramy nową spółkę w grupie i chcemy ją dodać do naszego konta. Nowa wersja programu do faktur, z którego korzysta nasza księgowość, zmienia format pliku; czy plik z płacami nadal się zaimportuje?"
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2024-12",
+    "period": "2024-12",
+    "run_date": "2024-12-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-01",
+    "period": "2025-01",
+    "run_date": "2025-01-29",
+    "status": "on_time",
+    "corrections": 1,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-02",
+    "period": "2025-02",
+    "run_date": "2025-02-27",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/001671",
+    "due": "2025-01-15",
+    "paid": "2025-01-22",
+    "amount_pln": 1023.0
+   },
+   {
+    "id": "FV/001672",
+    "due": "2025-02-15",
+    "paid": "2025-02-20",
+    "amount_pln": 1030.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Brenordex Med is At-risk (health 50.6): the HR lead reported an offer from another payroll provider, and renewal is on 2025-06-16.",
+  "situation": [
+   {
+    "text": "On 2025-02-11 the HR lead wrote that they received an offer from another payroll provider. On 2025-02-21 a CSM note records that the chief accountant said a new person in the department knows another system and would like to introduce it. The score gives a 29% chance of notice within 90 days. Renewal is on 2025-06-16, 98 days left, with price_change_pct 0.",
+    "sources": [
+     "M00586",
+     "M00584",
+     "score"
+    ]
+   },
+   {
+    "text": "A new HR lead (A0078-C3) has been in place since 2024-12-21; the previous HR lead (A0078-C1) left on that date. On 2024-12-11 the HR lead wrote that the person who knew the system moved to another company and she was left on her own with it. The score says a hand-over or training is on record, but the data does not show what it covered.",
+    "sources": [
+     "A0078-C3",
+     "A0078-C1",
+     "M00585",
+     "score"
+    ]
+   },
+   {
+    "text": "Only 1 of 3 paid modules was used in the last 4 weeks. Leave and e-files stopped; PPK is the one still in use. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Growth signal: on 2025-03-07 the HR lead wrote that they are opening a new company in the group and want to add it to the account. She also asked whether the payroll file will still import after the invoicing program their accounting uses changes its file format. The data does not show an answer.",
+    "sources": [
+     "M00587"
+    ]
+   },
+   {
+    "text": "Service delivery is stable: payroll runs for 2024-12, 2025-01 and 2025-02 were on time with ZUS accepted. Tickets include an import encoding problem (#43148, reminder on 2025-01-22 saying no message had arrived) and a night-allowance calculation (#43150); none was escalated. Invoices FV/001671 and FV/001672 were paid after the due date.",
+    "sources": [
+     "payroll:2024-12",
+     "payroll:2025-01",
+     "payroll:2025-02",
+     "#43148",
+     "#43150",
+     "FV/001671",
+     "FV/001672"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00586",
+    "quote": "Dostaliśmy ofertę od innego dostawcy systemu płacowego.",
+    "meaning": "We received an offer from another payroll system provider.",
+    "why_it_matters": "It is a direct statement of a competing offer, 98 days before renewal. The data does not show whether they are evaluating it."
+   },
+   {
+    "source": "M00585",
+    "quote": "Człowiek, który znał nasz system od podszewki, przeszedł do innej spółki, a ja zostałam z tym sama.",
+    "meaning": "The person who knew our system inside out moved to another company, and I was left with it alone.",
+    "why_it_matters": "It shows the knowledge of the setup left with the previous contact, which matches the new HR lead and the playbook."
+   },
+   {
+    "source": "M00587",
+    "quote": "czy plik z płacami nadal się zaimportuje?",
+    "meaning": "Will the payroll file still import?",
+    "why_it_matters": "It is an open technical question tied to the new company they want to add. An answer is a concrete way to support the growth."
+   }
+  ],
+  "questions_for_the_call": [
+   "What did the hand-over or training for you after 2024-12-21 cover, and which parts of the payroll setup are still unclear?",
+   "Which system or provider is in the offer you received, and what decision process or timeline do you have for it?",
+   "What is the plan for the new company in the group: when should it start on payroll, and who will be its contact?"
+  ],
+  "playbook_note": "The new HR lead started on 2024-12-21, and in M00585 the HR lead wrote that the person who knew the system had left. This fits new contact onboarding: a walkthrough of her payroll setup, the modules paid for and who gets updates. The score lists a hand-over or training on record, so confirm what it covered. The playbook also flags an urgent call to the decision-maker.",
+  "avoid": [
+   "Do not promise that the payroll file will import after the invoicing program's format change; the data does not show whether it will.",
+   "Do not treat the CSM note about the new person in the department as something the client said to you; it is an internal note, so ask open questions instead."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12335,
+  "output_tokens": 2701,
+  "cost_usd": 0.0733157,
+  "latency_s": 22.184651540999766,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

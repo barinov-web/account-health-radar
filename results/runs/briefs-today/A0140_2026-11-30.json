@@ -1,0 +1,335 @@
+{
+ "key": "A0140_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0140",
+   "name": "Praensta Fabryka sp. z o.o.",
+   "size": "large",
+   "sector": "Manufacturing",
+   "city": "Kraków",
+   "plan": "Enterprise",
+   "licensed users": 10,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2020-05-15",
+   "ARR, PLN": 23800,
+   "employees on payroll": 369,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 1 escalated in the last 60 days; 2 reminders from the client in the last 60 days.",
+     "sources": [
+      "#45518"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-15",
+   "days left": 166,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0140-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0140-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#45507",
+    "opened": "2026-08-04",
+    "closed": "2026-08-05",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 24 100 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#45508",
+    "opened": "2026-08-11",
+    "closed": "2026-08-12",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 24 100 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#45509",
+    "opened": "2026-08-22",
+    "closed": "2026-08-25",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku sierpnia. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#45510",
+    "opened": "2026-09-03",
+    "closed": "2026-09-06",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   },
+   {
+    "id": "#45511",
+    "opened": "2026-09-29",
+    "closed": "2026-10-02",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#45512",
+    "opened": "2026-10-02",
+    "closed": "2026-10-04",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 10% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#45513",
+    "opened": "2026-10-05",
+    "closed": "2026-10-06",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 24 200 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#45514",
+    "opened": "2026-10-11",
+    "closed": "2026-10-13",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 367 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#45516",
+    "opened": "2026-11-02",
+    "closed": "2026-11-04",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#45517",
+    "opened": "2026-11-08",
+    "closed": "2026-11-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za październik. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": [
+     {
+      "date": "2026-11-11",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #45517: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#45518",
+    "opened": "2026-11-21",
+    "closed": null,
+    "category": "data import",
+    "escalated": true,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 369 osób.",
+    "reminders": [
+     {
+      "date": "2026-11-29",
+      "text": "Zgłosiliśmy ten problem tydzień temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#45519",
+    "opened": "2026-11-29",
+    "closed": null,
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu listopada sumy w zestawieniu płac różnią się o 24 400 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01026",
+    "date": "2026-11-27",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "training"
+    ],
+    "text": "Prosimy o szkolenie dla nowych użytkowników w naszej firmie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/003031",
+    "due": "2026-09-15",
+    "paid": "2026-09-22",
+    "amount, PLN": 2112.0
+   },
+   {
+    "id": "FV/003032",
+    "due": "2026-10-15",
+    "paid": "2026-10-24",
+    "amount, PLN": 2117.5
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Praensta Fabryka is At-risk (health score 72.8) mainly because of slow support: the escalated time-recorder import ticket #45518 is still open, and a new payroll difference ticket #45519 was opened on 2026-11-29.",
+  "situation": [
+   {
+    "text": "Health score is 72.8, status At-risk, with a 6% chance of notice in the next 90 days. Slow tickets account for 24.0 lost points: one ticket open for more than 5 days, one escalated, and 2 reminders from the client in the last 60 days.",
+    "sources": [
+     "score",
+     "#45518"
+    ]
+   },
+   {
+    "text": "Ticket #45518 (time-recorder hours import, covers 369 people) was opened 2026-11-21, is escalated and still open. On 2026-11-29 the client added a reminder asking to pass the case to a decision-maker.",
+    "sources": [
+     "#45518"
+    ]
+   },
+   {
+    "text": "Ticket #45519, opened 2026-11-29 and still open: after the November close, the payroll totals differ by 24 400 zł from the client's own calculations, and the client does not know which item is wrong. The data does not show the cause.",
+    "sources": [
+     "#45519"
+    ]
+   },
+   {
+    "text": "Earlier in November, #45517 (Sunday pay supplement not calculated for October) was opened 2026-11-08 and closed 2026-11-13. On 2026-11-11 the client reminded that they were still waiting for a first reaction. #45516 (overtime hours missing from payroll) was closed 2026-11-04. Import tickets have recurred: #45507, #45508 and #45513 report the same file-format rejection.",
+    "sources": [
+     "#45517",
+     "#45516",
+     "#45507",
+     "#45508",
+     "#45513"
+    ]
+   },
+   {
+    "text": "The payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and accepted ZUS declarations. Invoices FV/003031 and FV/003032 were paid after their due dates (2026-09-22 and 2026-10-24). On 2026-11-27 the chief accountant asked for training for new users. Renewal is 2027-05-15, with a 9% price list change.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "FV/003031",
+     "FV/003032",
+     "M01026",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#45518",
+    "quote": "Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu.",
+    "meaning": "The import of daily hours from the entry recorder runs for more than ten minutes and then stops without any message.",
+    "why_it_matters": "This is the open, escalated ticket. It affects all 369 people, and the client has asked to pass it to a decision-maker."
+   },
+   {
+    "source": "#45519",
+    "quote": "Po zamknięciu listopada sumy w zestawieniu płac różnią się o 24 400 zł od naszych własnych wyliczeń.",
+    "meaning": "After the November close, the totals in the payroll report differ by 24 400 zł from the client's own calculations.",
+    "why_it_matters": "It is a new open ticket about payroll amounts. The data does not show the cause."
+   },
+   {
+    "source": "M01026",
+    "quote": "Prosimy o szkolenie dla nowych użytkowników w naszej firmie.",
+    "meaning": "We ask for training for new users in our company.",
+    "why_it_matters": "It is a concrete request from the chief accountant that has no answer in the data yet."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the current state of the time-recorder import in #45518, and what does your team need to run payroll without it being fixed?",
+   "For the 24 400 zł difference in #45519, which payroll items and which groups of employees have you already compared with your own calculations?",
+   "How many new users need training, from when, and which modules should it cover?"
+  ],
+  "playbook_note": "Support recovery fits because tickets are staying open and being chased: #45518 is open and escalated with a client reminder asking for a decision-maker, #45517 got a reminder about no first reaction, and #45519 is newly open. Before the call, get a status and an owner for each open ticket, as the playbook says.",
+  "avoid": [
+   "Do not promise a fix date or a cause for #45518 or #45519 before the support lead has given a status and an owner for each ticket.",
+   "Do not start with renewal or the 9% price list change. The open tickets come first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12782,
+  "output_tokens": 2280,
+  "cost_usd": 0.0671029,
+  "latency_s": 15.968229791964404,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

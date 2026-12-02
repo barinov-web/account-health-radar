@@ -1,0 +1,263 @@
+{
+ "key": "A1290_2026-01-26",
+ "facts": {
+  "date of the call": "2026-01-26",
+  "account": {
+   "id": "A1290",
+   "name": "Tameten Handel S.A.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Radom",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-08-13",
+   "ARR, PLN": 4300,
+   "employees on payroll": 29,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 42.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 46,
+   "reasons": [
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 2 paid modules used in the last 4 weeks; stopped: e-files.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 17.8,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 4); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 10.2,
+     "fact": "3 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 9.0,
+     "fact": "1 meeting held in the last 12 months; 2 declined in the last 6 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-13",
+   "days left": 199,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1290-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1290-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88200",
+    "opened": "2025-09-30",
+    "closed": "2025-10-02",
+    "category": "user access",
+    "escalated": false,
+    "text": "Pracownicy nie mogą wejść do portalu. Kilka osób zgłasza, że link aktywacyjny do portalu pracownika wygasł. Prosimy o ponowne wysłanie zaproszeń.",
+    "reminders": []
+   },
+   {
+    "id": "#88201",
+    "opened": "2025-12-22",
+    "closed": "2025-12-24",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku grudnia. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#88202",
+    "opened": "2026-01-08",
+    "closed": "2026-01-09",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zamknąć miesiąc rozliczeniowy. Pierwszy raz zamykamy listę płac samodzielnie. Jakie kroki trzeba wykonać przed zatwierdzeniem i w jakiej kolejności?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09404",
+    "date": "2025-10-17",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Chętnie wzięlibyśmy udział w webinarze o funkcjach, których jeszcze nie używamy."
+   },
+   {
+    "id": "M09405",
+    "date": "2025-11-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Nowa pracownica w kadrach potrzebuje wprowadzenia w system."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run date": "2025-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-12-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027146",
+    "due": "2025-12-15",
+    "paid": "2025-12-22",
+    "amount, PLN": 360.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Tameten Handel is At-risk (health 42): the client pays for 2 modules but used none in the last 4 weeks, and only 3 of 8 onboarding steps are finished.",
+  "situation": [
+   {
+    "text": "Health score is 42 (At-risk), with a 46% chance of notice in the next 90 days. The biggest losses: paid modules not used (0 of 2 in the last 4 weeks; e-files stopped) and fewer logins (2 a week, against 4 in the 12 weeks before).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Onboarding is incomplete: 3 of 8 steps finished. The client has been with us since 2025-08-13. The data does not show why the other steps are open.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client has asked for training twice. On 2025-10-17 the HR and payroll lead asked for a webinar on features they do not use yet. On 2025-11-18 they asked for an introduction to the system for a new HR employee.",
+    "sources": [
+     "M09404",
+     "M09405",
+     "A1290-C1"
+    ]
+   },
+   {
+    "text": "Payroll itself works: the four runs from 2025-09 to 2025-12 were on time, with 0 corrections and ZUS declarations accepted. Recent tickets are how-to questions (changing the employment fraction, closing the month for the first time on their own). An earlier ticket (#88200) was about expired activation links for the employee portal.",
+    "sources": [
+     "payroll:2025-09",
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "#88200",
+     "#88201",
+     "#88202"
+    ]
+   },
+   {
+    "text": "Meetings are rare: 1 held in the last 12 months and 2 declined in the last 6 months. Renewal is on 2026-08-13, with a 9% price list change. One invoice (FV/027146, 360.0 PLN) was paid on 2025-12-22, after its due date of 2025-12-15.",
+    "sources": [
+     "score",
+     "FV/027146",
+     "A1290-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09404",
+    "quote": "Chętnie wzięlibyśmy udział w webinarze o funkcjach, których jeszcze nie używamy.",
+    "meaning": "We would gladly join a webinar about features we do not use yet.",
+    "why_it_matters": "The client has asked for training on unused features. This supports the setup session in the playbook."
+   },
+   {
+    "source": "M09405",
+    "quote": "Nowa pracownica w kadrach potrzebuje wprowadzenia w system.",
+    "meaning": "A new HR employee needs an introduction to the system.",
+    "why_it_matters": "A new user may need onboarding. The data does not show whether this request was answered."
+   },
+   {
+    "source": "#88202",
+    "quote": "Pierwszy raz zamykamy listę płac samodzielnie.",
+    "meaning": "This is the first time we are closing the payroll list on our own.",
+    "why_it_matters": "The client is starting to work on its own in the product. This is a good time to offer a guided setup."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the 5 open onboarding steps matter most to you, and what has stopped you from finishing them?",
+   "Which of the two paid modules, e-files or the employee portal, do you plan to use, and who would own it?",
+   "Did the new HR employee get an introduction to the system, and would a setup session or webinar help? If so, which dates work for you?"
+  ],
+  "playbook_note": "The Adoption plan fits because onboarding is unfinished (3 of 8 steps), none of the 2 paid modules were used in the last 4 weeks, and only 0.8 of 2 licensed users are active per week. The client has also asked for training twice.",
+  "avoid": [
+   "Do not open with the renewal date or the 9% price list change. The call should first agree on the setup and adoption steps.",
+   "Do not guess why the modules stopped being used or why the meetings were declined. The data does not show the reasons, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11383,
+  "output_tokens": 1377,
+  "cost_usd": 0.0149121,
+  "latency_s": 10.832415167009458,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

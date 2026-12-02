@@ -1,0 +1,224 @@
+{
+ "key": "A1400_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1400",
+   "name": "Kelesta Clinic sp. z o.o.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Olsztyn",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2026-07-25",
+   "ARR, PLN": 2300,
+   "employees on payroll": 11,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 68.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 25.7,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 5); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-07-25",
+   "days left": 237,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1400-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1400-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#89805",
+    "opened": "2026-10-13",
+    "closed": "2026-10-15",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09754",
+    "date": "2026-09-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "W sierpniu dostaliśmy dwie takie same faktury, proszę to wyjaśnić. Czekam na akceptację wniosku urlopowego od kierownika; jak przypomnieć mu o oczekującym zgłoszeniu w systemie?"
+   },
+   {
+    "id": "M09753",
+    "date": "2026-11-24",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelesta Clinic is At-risk (health 68.3, a 9% chance of notice in the next 90 days), mainly because logins are low, while payroll runs are on time.",
+  "situation": [
+   {
+    "text": "Logins are the main loss of points: 1 login a week in the last 4 weeks, against 5 in the 12 weeks before. 0.8 of 1 licensed user is active per week. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll works. The runs for 2026-07 to 2026-10 were all on time and ZUS accepted every declaration. The 2026-10 run had 1 correction after the run. The data does not show what was corrected.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The client pays for leave and employee portal on the Start plan. The HR and payroll lead asked how to remind a manager about a pending leave request in the system. The data does not show whether either module is in regular use.",
+    "sources": [
+     "M09754",
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #89805 (bug, opened 2026-10-13, closed 2026-10-15, not escalated): edits to an employee's address and bank account did not save. The data does not show whether the client confirmed the fix. The 2026-09-11 e-mail about two identical August invoices has no reply in the data, and there are no late invoices.",
+    "sources": [
+     "#89805",
+     "M09754"
+    ]
+   },
+   {
+    "text": "The client is served through an accounting office. On the 2026-11-24 call, the contact said they had told two acquaintances from the industry about us. The account has 11 employees on payroll, and renewal is on 2027-07-25.",
+    "sources": [
+     "score",
+     "M09753",
+     "A1400-C1",
+     "A1400-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#89805",
+    "quote": "Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "meaning": "After editing an employee's address and bank account number, the message confirms the save, but after a refresh the old data comes back.",
+    "why_it_matters": "It is the only product problem in the data. It affects HR data the client keeps in the system. Check that it is really fixed."
+   },
+   {
+    "source": "M09754",
+    "quote": "W sierpniu dostaliśmy dwie takie same faktury, proszę to wyjaśnić.",
+    "meaning": "In August we received two identical invoices, please explain this.",
+    "why_it_matters": "The data shows no answer to this request. Check with billing before the call."
+   },
+   {
+    "source": "M09753",
+    "quote": "Rozmówca przekazał, że opowiedział o nas dwóm znajomym z branży.",
+    "meaning": "The contact said they told two acquaintances from the industry about us.",
+    "why_it_matters": "It was recorded in the call note of 2026-11-24. It gives an opening for the call, and you can ask about the referral."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which onboarding steps are still open, and who in the company or the accounting office is meant to do them?",
+   "Who logs in to the system each week now, and who handles the leave requests and the employee portal?",
+   "What would you like to achieve in the product over the next 30 days, and how can we check it in the product data?"
+  ],
+  "playbook_note": "The Adoption plan fits because there is 1 licensed user, logins fell to 1 a week, and the client pays for leave and employee portal. The data does not show whether those modules are used. The playbook's first step, finding the open onboarding steps, applies directly.",
+  "avoid": [
+   "Do not claim that the saving bug or the duplicate August invoices are resolved until you have checked it. The data shows no confirmation for either.",
+   "Do not name a cause for the drop in logins, for example the accounting office. The data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10918,
+  "output_tokens": 2129,
+  "cost_usd": 0.05813689999999999,
+  "latency_s": 15.28656699997373,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

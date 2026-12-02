@@ -1,0 +1,250 @@
+{
+ "key": "A0948_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0948",
+   "name": "Dorubor Resort sp. z o.o.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Płock",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "e-files"
+   ],
+   "client since": "2024-10-13",
+   "ARR, PLN": 3700,
+   "employees on payroll": 17,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 24.0,
+     "fact": "Invoice FV/020114 (due 2026-09-15) paid late: 50 days after the due date.",
+     "sources": [
+      "FV/020114"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-09-13.",
+     "sources": [
+      "M06945"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-10-13",
+   "days left": 317,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0948-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0948-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#75501",
+    "opened": "2026-08-15",
+    "closed": "2026-08-17",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#75502",
+    "opened": "2026-09-14",
+    "closed": "2026-09-15",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Przelew na rachunek PPK wygenerowany źle. Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 12%. Prosimy o weryfikację przed 15. dniem miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#75503",
+    "opened": "2026-10-23",
+    "closed": "2026-10-27",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06945",
+    "date": "2026-09-13",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 5
+   },
+   {
+    "id": "M06943",
+    "date": "2026-09-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Wpłaciliśmy 2 500 zł tytułem abonamentu i prosimy o potwierdzenie księgowania."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/020114",
+    "due": "2026-09-15",
+    "paid": "2026-11-04",
+    "amount, PLN": 315.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Dorubor Resort is At-risk (health 64.3, a 12% chance of notice in the next 90 days), mainly because invoice FV/020114 was paid 50 days after the due date, while payroll runs have been on time.",
+  "situation": [
+   {
+    "text": "Invoice FV/020114 (315.0 PLN) was due 2026-09-15 and paid on 2026-11-04, 50 days after the due date. This is the biggest cause of lost score points (24.0). The data does not show why it was late.",
+    "sources": [
+     "FV/020114",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-18 the HR and payroll lead e-mailed that they had paid 2 500 zł for the subscription and asked us to confirm the booking. The data does not show whether we confirmed it, or whether this payment relates to FV/020114 (the amounts differ).",
+    "sources": [
+     "M06943",
+     "FV/020114"
+    ]
+   },
+   {
+    "text": "The last NPS answer was 5 out of 10 on 2026-09-13, with no comment. No meetings were held with this client in the last 12 months.",
+    "sources": [
+     "M06945",
+     "score"
+    ]
+   },
+   {
+    "text": "Service delivery looks stable: payroll for 2026-08, 2026-09 and 2026-10 ran on time, with 0 corrections and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Three tickets since August, all closed and none escalated: data visibility for managers (#75501), a PPK transfer that was 12% off (#75502, opened 2026-09-14, closed 2026-09-15), and org-structure sync (#75503, closed 2026-10-27). Renewal is 2027-10-13, with a 9% price list change.",
+    "sources": [
+     "#75501",
+     "#75502",
+     "#75503",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06943",
+    "quote": "Wpłaciliśmy 2 500 zł tytułem abonamentu i prosimy o potwierdzenie księgowania.",
+    "meaning": "We paid 2 500 zł for the subscription and ask you to confirm it was booked.",
+    "why_it_matters": "The client says they paid and wanted confirmation. Check with billing how this payment was booked before the call, and whether it links to the late invoice."
+   },
+   {
+    "source": "#75502",
+    "quote": "Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 12%.",
+    "meaning": "The transfer amount to the PPK institution does not match the calculations, by 12%.",
+    "why_it_matters": "PPK is a paid module, and this ticket was opened the day before FV/020114 fell due. The data does not show a link between them."
+   },
+   {
+    "source": "#75503",
+    "quote": "Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac.",
+    "meaning": "New departments from our HR system do not show up in the payroll module.",
+    "why_it_matters": "The client asked for daily sync. The ticket is closed, but the data does not show whether they got it."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who handles invoice payments at your company, and what happened with FV/020114 between 2026-09-15 and 2026-11-04?",
+   "Is the 2 500 zł payment from your e-mail of 2026-09-18 booked correctly on your side and ours, or is anything still open?",
+   "What would you like to change in how we send and handle invoices (contact, e-mail address, payment terms, PO number)?"
+  ],
+  "playbook_note": "The playbook is Billing check. It fits because the one clear problem is a late-paid invoice (50 days after the due date), and the data shows no price complaint or move to another tool. Start by asking the finance contact why it was late, then fix any invoice data with billing.",
+  "avoid": [
+   "Do not assume why the invoice was late, and do not treat the 2 500 zł payment as payment of FV/020114 until billing confirms it.",
+   "Do not lead with the 9% price list change or the renewal. Start with the invoice and the booking confirmation."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11229,
+  "output_tokens": 2169,
+  "cost_usd": 0.0597809,
+  "latency_s": 15.287597290996928,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

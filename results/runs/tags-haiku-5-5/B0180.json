@@ -1,0 +1,191 @@
+{
+ "batch": "B0180",
+ "ids": [
+  "M04919",
+  "M04923",
+  "M04930",
+  "M04927",
+  "M04925",
+  "M04928",
+  "M04929",
+  "M04926",
+  "M04934",
+  "M04940",
+  "M04935",
+  "M04936",
+  "M04931",
+  "M04937",
+  "M04938",
+  "M04939",
+  "M04932",
+  "M04933",
+  "M04942",
+  "M04943",
+  "M04941",
+  "M04944",
+  "M04946",
+  "M04949",
+  "M04947"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04919",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04923",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04930",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04927",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04925",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04928",
+    "topics": []
+   },
+   {
+    "id": "M04929",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M04926",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M04934",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04940",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04935",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M04936",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04931",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04937",
+    "topics": []
+   },
+   {
+    "id": "M04938",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04939",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04932",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04933",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04942",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04943",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04941",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04944",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04946",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04949",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04947",
+    "topics": [
+     "law_change"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11158,
+  "output_tokens": 2028,
+  "cost_usd": 0.0028859199999999997,
+  "latency_s": 9.907309542002622,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

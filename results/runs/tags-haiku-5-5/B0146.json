@@ -1,0 +1,193 @@
+{
+ "batch": "B0146",
+ "ids": [
+  "M03991",
+  "M03986",
+  "M03987",
+  "M03988",
+  "M03989",
+  "M03994",
+  "M03995",
+  "M03996",
+  "M03997",
+  "M04000",
+  "M04001",
+  "M03998",
+  "M03999",
+  "M04013",
+  "M04004",
+  "M04005",
+  "M04006",
+  "M04007",
+  "M04008",
+  "M04009",
+  "M04010",
+  "M04011",
+  "M04012",
+  "M04015",
+  "M04016"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M03991",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03986",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03987",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03988",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03989",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03994",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03995",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03996",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03997",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04000",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M04001",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03998",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M03999",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04013",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04004",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M04005",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04006",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04007",
+    "topics": []
+   },
+   {
+    "id": "M04008",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04009",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04010",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M04011",
+    "topics": [
+     "zus_rejected"
+    ]
+   },
+   {
+    "id": "M04012",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M04015",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04016",
+    "topics": [
+     "training"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11115,
+  "output_tokens": 2011,
+  "cost_usd": 0.0028688200000000002,
+  "latency_s": 9.951506833021995,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

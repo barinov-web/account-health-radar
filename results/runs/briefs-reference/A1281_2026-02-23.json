@@ -1,0 +1,228 @@
+{
+ "key": "A1281_2026-02-23",
+ "facts": {
+  "date of the call": "2026-02-23",
+  "account": {
+   "id": "A1281",
+   "name": "Voririn Transport sp. z o.o.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Szczecin",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2025-08-25",
+   "ARR, PLN": 3300,
+   "employees on payroll": 20,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 31.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 67,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 29.6,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 8); 0.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#87944"
+     ]
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 12.0,
+     "fact": "2 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 9.0,
+     "fact": "1 meeting held in the last 12 months; 2 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 6.0,
+     "fact": "1 of 2 paid modules used in the last 4 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-25",
+   "days left": 183,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1281-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1281-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#87943",
+    "opened": "2026-01-04",
+    "closed": "2026-01-06",
+    "category": "integration",
+    "escalated": false,
+    "text": "Połączenie z systemem rejestracji czasu pracy. Chcemy automatycznie przesyłać godziny z systemu kontroli wejść. Czy jest gotowe połączenie, czy potrzebny jest import plików?",
+    "reminders": []
+   },
+   {
+    "id": "#87944",
+    "opened": "2026-01-11",
+    "closed": "2026-01-21",
+    "category": "bug",
+    "escalated": true,
+    "text": "Strona kartoteki pracownika się nie ładuje. Karta jednego pracownika zawiesza się na ładowaniu i nie pokazuje danych. Inne karty otwierają się poprawnie.",
+    "reminders": [
+     {
+      "date": "2026-01-18",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Voririn Transport is At-risk (health 31.4, a 67% chance of notice in the next 90 days), mainly because product use has dropped and onboarding is mostly unfinished.",
+  "situation": [
+   {
+    "text": "Logins are the biggest loss in the score. The last 4 weeks show 2 logins a week, against 8 in the 12 weeks before. On average 0.5 of 2 licensed users are active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Onboarding: 2 of 8 steps are finished. Only 1 of 2 paid modules (PPK, leave) was used in the last 4 weeks. The data does not show which module is unused or why the open steps are open.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #87944 (employee card page would not load) was escalated. It was opened 2026-01-11 and closed 2026-01-21. The client sent a reminder on 2026-01-18, saying the payout deadline was close.",
+    "sources": [
+     "#87944",
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #87943 (2026-01-04 to 2026-01-06) asked about connecting a time and attendance system, to send hours automatically from an access control system. The data does not show the answer or whether a connection was set up.",
+    "sources": [
+     "#87943"
+    ]
+   },
+   {
+    "text": "Payroll itself works. The runs for 2025-10 to 2026-01 were on time, with 0 corrections and ZUS declarations accepted. The client has held 1 meeting in the last 12 months and declined 2 in the last 6 months. Renewal is 2026-08-25 (183 days left), with a 9% price list change.",
+    "sources": [
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#87943",
+    "quote": "Chcemy automatycznie przesyłać godziny z systemu kontroli wejść.",
+    "meaning": "We want to send hours automatically from the access control system.",
+    "why_it_matters": "It is a concrete need that could give the client a reason to use the product more. The data does not show whether it was met."
+   },
+   {
+    "source": "#87944",
+    "quote": "Czekamy na odpowiedź od kilku dni.",
+    "meaning": "We have been waiting for a reply for several days.",
+    "why_it_matters": "It was the client's reminder on an escalated bug ticket. The score counts it as a loss for slow tickets."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the 8 onboarding steps are still open, and what is stopping the team from finishing them?",
+   "How does your team currently handle PPK and leave, and which of the two do you use in the product today?",
+   "Did the time and attendance connection you asked about in January get solved? If not, what do you plan to do about it?"
+  ],
+  "playbook_note": "Adoption plan fits because onboarding is unfinished (2 of 8 steps), only 1 of 2 paid modules is in use, and active users are few (0.5 of 2 licensed users per week).",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. The call is about adoption.",
+   "Do not assume why logins fell or why meetings were declined. The data does not show the reasons, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11089,
+  "output_tokens": 1666,
+  "cost_usd": 0.0541909,
+  "latency_s": 12.420529833005276,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

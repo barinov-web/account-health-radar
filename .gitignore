@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+build/
+dist/
+.DS_Store
+/work/
+/tools/bin/
+results/runs/replay-check/
+results/evals/replay-check*.json
+results/tags/tags-replay-check.json
+results/evals/test-replay-check.json

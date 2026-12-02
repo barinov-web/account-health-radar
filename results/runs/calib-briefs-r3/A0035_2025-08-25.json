@@ -1,0 +1,228 @@
+{
+ "key": "A0035_2025-08-25",
+ "facts": {
+  "date of the call": "2025-08-25",
+  "account": {
+   "id": "A0035",
+   "name": "Davormon Przetwórnia sp. z o.o.",
+   "size": "small",
+   "sector": "Agriculture & food",
+   "city": "Częstochowa",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2022-12-22",
+   "ARR, PLN": 6500,
+   "employees on payroll": 63,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 15,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), moving payroll to an accounting office (1).",
+     "sources": [
+      "M00263",
+      "M00263"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 12.4,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 10); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -1.4,
+     "fact": "Growth: employees +7% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-12-22",
+   "days left": 119,
+   "price list change, %": 0
+  },
+  "playbook": {
+   "title": "Accounting office conversation",
+   "when to use": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+   "steps": [
+    "Ask which office and why (cost, time, a person who left).",
+    "Offer the accounting-office access, so the office can run payroll in the client's account.",
+    "If the decision is final, agree on the data export and the dates, and record the reason."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0035-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0035-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#41661",
+    "opened": "2025-07-22",
+    "closed": "2025-07-26",
+    "category": "integration",
+    "escalated": false,
+    "text": "Błędne konta księgowe w eksporcie. Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4. Prosimy o pomoc z mapowaniem.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00263",
+    "date": "2025-07-23",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "another tool",
+     "moving payroll to an accounting office"
+    ],
+    "text": "Nasza księgowa zasugerowała, żeby płace prowadziło biuro rachunkowe we własnym programie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run date": "2025-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run date": "2025-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-06",
+    "period": "2025-06",
+    "run date": "2025-06-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-07",
+    "period": "2025-07",
+    "run date": "2025-07-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/000765",
+    "due": "2025-06-15",
+    "paid": "2025-06-16",
+    "amount, PLN": 657.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Davormon Przetwórnia is At-risk (health 60.5, a 15% chance of notice in the next 90 days). The owner wrote that their accountant suggested an accounting office run payroll in its own software.",
+  "situation": [
+   {
+    "text": "On 2025-07-23 the owner emailed that the company's accountant suggested an accounting office run payroll in the office's own software. The data does not show which office, or whether a decision has been made.",
+    "sources": [
+     "M00263",
+     "A0035-C2"
+    ]
+   },
+   {
+    "text": "Payroll is still run in the system. The April to July 2025 runs were all on time, with 0 corrections after the run and accepted ZUS declarations. The latest run was 2025-07-29.",
+    "sources": [
+     "payroll:2025-04",
+     "payroll:2025-05",
+     "payroll:2025-06",
+     "payroll:2025-07"
+    ]
+   },
+   {
+    "text": "Ticket #41661 (integration) was opened 2025-07-22 and closed 2025-07-26. It reported that the export to accounting assigned salary costs to the wrong account. The data does not show whether this relates to the owner's message the next day.",
+    "sources": [
+     "#41661",
+     "M00263"
+    ]
+   },
+   {
+    "text": "Usage is down: 5 logins a week in the last 4 weeks, against 10 in the 12 weeks before. 1.2 of 2 licensed users are active per week. There were 0 meetings in the last 12 months. The biggest score loss comes from the message topics: another tool and moving payroll to an accounting office.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2025-12-22, with 119 days left and a 0% price list change. The plan is Start, with the leave module and ARR of 6500 PLN. The client has 63 employees on payroll. One invoice, FV/000765, was due 2025-06-15 and paid 2025-06-16.",
+    "sources": [
+     "score",
+     "FV/000765"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00263",
+    "quote": "Nasza księgowa zasugerowała, żeby płace prowadziło biuro rachunkowe we własnym programie.",
+    "meaning": "Our accountant suggested that an accounting office run payroll in its own software.",
+    "why_it_matters": "This is the only stated sign that payroll may leave the system. It came from the owner, who is the decision-maker."
+   },
+   {
+    "source": "#41661",
+    "quote": "Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4.",
+    "meaning": "The export to accounting assigns salary costs to the wrong account in team 4.",
+    "why_it_matters": "The client's accounting side had an export problem. Check whether the mapping now works, because the accountant is involved."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which accounting office is being considered, and has anyone already talked to them?",
+   "What would the accountant and the office need to make the decision, and by when do you plan to decide?",
+   "Is the export to accounting now mapping salary costs to the right accounts, and who on your side checks it?"
+  ],
+  "playbook_note": "The owner's message says an accounting office may take over payroll, which is exactly when this playbook applies. Payroll is still run in the system, so there is time to learn the office and the reason, and to offer accounting-office access. The playbook also adds a call with the decision-maker, who here is the owner.",
+  "avoid": [
+   "Do not assume the decision is final or name an office. The data shows only a suggestion from the accountant.",
+   "Do not link the export ticket to the owner's message as a cause. The data does not show why the owner raised it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 23945,
+  "output_tokens": 3096,
+  "cost_usd": 0.0409164,
+  "latency_s": 21.340054707950912,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

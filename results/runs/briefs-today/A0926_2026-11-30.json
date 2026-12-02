@@ -1,0 +1,212 @@
+{
+ "key": "A0926_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0926",
+   "name": "Doririn Med sp. z o.o.",
+   "size": "small",
+   "sector": "Healthcare",
+   "city": "Tarnów",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2024-03-07",
+   "ARR, PLN": 5200,
+   "employees on payroll": 40,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 16,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 31.4,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 10); 0.5 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 2.4,
+     "fact": "Renewal on 2027-03-07, in 97 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-07",
+   "days left": 97,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0926-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0926-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#74912",
+    "opened": "2026-08-11",
+    "closed": "2026-08-13",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu lipca sumy w zestawieniu płac różnią się o 4 300 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": []
+   },
+   {
+    "id": "#74913",
+    "opened": "2026-10-23",
+    "closed": "2026-10-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06790",
+    "date": "2026-11-06",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Muszę przyznać, że Wasz portal działa naprawdę dobrze i nasi pracownicy to doceniają."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Doririn Med is At-risk (health 60.2) mainly because logins have dropped, even though payroll runs are on time and the HR lead recently praised the portal.",
+  "situation": [
+   {
+    "text": "Logins fell to 3 a week in the last 4 weeks, from 10 a week in the 12 weeks before. On average 0.5 of the 2 licensed users are active per week. This is the largest cause of the score drop (31.4 points lost). The data does not show why usage fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client pays for the PPK and leave modules and is on the Start plan with 2 licensed users and 40 employees on payroll. The client is served through an accounting office, which costs 6.0 points in the score.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Two tickets were closed in the last quarter. #74912 (payroll calculation, 2026-08-11 to 2026-08-13): totals differed by 4 300 zł from the client's own figures after closing July. #74913 (leave module, 2026-10-23 to 2026-10-25): days were not restored in the balance after an approved leave was cancelled. Neither was escalated.",
+    "sources": [
+     "#74912",
+     "#74913"
+    ]
+   },
+   {
+    "text": "On 2026-11-06 the HR and payroll lead wrote that the portal works well and employees value it. Renewal is on 2027-03-07, in 97 days, with a 9% price list change.",
+    "sources": [
+     "M06790",
+     "A0926-C1",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06790",
+    "quote": "Wasz portal działa naprawdę dobrze i nasi pracownicy to doceniają",
+    "meaning": "Your portal works really well and our employees appreciate it.",
+    "why_it_matters": "The client said this in writing on 2026-11-06, so the drop in logins does not come with a complaint about the product. The data does not show the cause."
+   },
+   {
+    "source": "#74913",
+    "quote": "Czy trzeba je dopisać ręcznie?",
+    "meaning": "Do the days need to be added manually?",
+    "why_it_matters": "The client asked this about leave balances after a cancelled leave. Leave is a paid module, so check how the leave module is used today."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who at your company and at the accounting office logs in to the portal now, and has that changed in the last weeks?",
+   "Which parts of PPK and leave do you use today, and which tasks do you still do outside the portal?",
+   "What do you plan for the next 30 days in the portal, and what would you like to set up first?"
+  ],
+  "playbook_note": "Adoption plan fits because logins fell to 3 a week with only 0.5 of 2 licensed users active, and the client pays for PPK and leave. The first step is to find which setup steps are open and how those modules are used.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal. The renewal is 97 days away, and the call is about usage.",
+   "Do not assume the reason for the login drop or link it to the earlier tickets. The data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10922,
+  "output_tokens": 1188,
+  "cost_usd": 0.048742900000000006,
+  "latency_s": 9.91702166601317,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

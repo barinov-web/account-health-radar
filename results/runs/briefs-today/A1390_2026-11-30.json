@@ -1,0 +1,232 @@
+{
+ "key": "A1390_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1390",
+   "name": "Korunia Consulting sp.j.",
+   "size": "small",
+   "sector": "Professional services",
+   "city": "Warszawa",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2026-06-10",
+   "ARR, PLN": 4600,
+   "employees on payroll": 35,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 62.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 13,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 36.0,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 7); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 1.2,
+     "fact": "6 of 8 onboarding steps finished.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-06-10",
+   "days left": 192,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1390-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1390-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#89716",
+    "opened": "2026-08-31",
+    "closed": "2026-09-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 8% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#89717",
+    "opened": "2026-10-03",
+    "closed": "2026-10-04",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za wrzesień.",
+    "reminders": []
+   },
+   {
+    "id": "#89718",
+    "opened": "2026-10-18",
+    "closed": "2026-10-21",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku października. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#89719",
+    "opened": "2026-11-09",
+    "closed": "2026-11-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09735",
+    "date": "2026-11-06",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Proszę o wysłanie faktury za październik."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Korunia Consulting is At-risk (health 62.8) mainly because product logins fell to 1 a week in the last 4 weeks, while payroll runs and ZUS filings are on time.",
+  "situation": [
+   {
+    "text": "Health score is 62.8 (At-risk), with a 13% chance of a notice in the next 90 days. Logins explain most of the lost points: 1 login a week in the last 4 weeks, against 7 in the 12 weeks before; 0.5 of 1 licensed user active per week. The data does not show why logins dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Onboarding is not finished: 6 of 8 steps done. The data does not show which steps are open. The client pays for PPK and leave, and the data does not show whether they use them.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll is stable. The August, September and October runs were on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Support tickets are all closed and none were escalated: a ZUS contribution mismatch (#89716, opened 2026-08-31), a missing Sunday allowance (#89717, 2026-10-03), setting up a new department (#89718, 2026-10-18) and entering care allowance (#89719, 2026-11-09). The last two are how-to questions about product setup.",
+    "sources": [
+     "#89716",
+     "#89717",
+     "#89718",
+     "#89719"
+    ]
+   },
+   {
+    "text": "On 2026-11-06 the HR and payroll lead e-mailed asking for the October invoice; no invoices are late. Renewal is 2027-06-10 (192 days left) with a 9% price list change.",
+    "sources": [
+     "M09735",
+     "A1390-C1",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#89718",
+    "quote": "Tworzymy nowy dział i chcemy przenieść do niego część osób od początku października.",
+    "meaning": "We are creating a new department and want to move some people into it from the start of October.",
+    "why_it_matters": "The client is changing its company structure and needs the product set up for it. This gives a concrete setup topic for the adoption session."
+   },
+   {
+    "source": "#89719",
+    "quote": "Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "meaning": "How do we enter the absence so that the pay is calculated correctly?",
+    "why_it_matters": "The client asks how to use absences and leave data in the product. This is relevant because they pay for the leave module."
+   },
+   {
+    "source": "M09735",
+    "quote": "Proszę o wysłanie faktury za październik.",
+    "meaning": "Please send the invoice for October.",
+    "why_it_matters": "The invoice request is a practical item to confirm on the call. It shows the HR lead handles billing as well as payroll."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the onboarding steps are still open on your side, and what is holding them up?",
+   "Who uses the product day to day now, and how do you plan to use PPK and leave in the coming weeks?",
+   "After the new department and the move of people, what else in the structure or absences do you want set up in the product?"
+  ],
+  "playbook_note": "Adoption plan fits because onboarding is unfinished (6 of 8 steps), only 0.5 of 1 licensed user is active per week, and the client pays for PPK and leave. The recent tickets are how-to questions about setup, which supports offering a setup session.",
+  "avoid": [
+   "Do not say the client is not using PPK or leave. The data does not show module usage, so ask.",
+   "Do not lead with the renewal or the 9% price list change. The renewal is 192 days away and the call is about adoption."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11129,
+  "output_tokens": 2095,
+  "cost_usd": 0.058640899999999996,
+  "latency_s": 14.659076124953572,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

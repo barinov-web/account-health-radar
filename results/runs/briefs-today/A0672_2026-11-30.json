@@ -1,0 +1,228 @@
+{
+ "key": "A0672_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0672",
+   "name": "Ravanran Produkcja sp.j.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Gdańsk",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2020-01-26",
+   "ARR, PLN": 3100,
+   "employees on payroll": 11,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 18.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 86,
+   "reasons": [
+    {
+     "label": "Employees on payroll",
+     "points lost": 21.9,
+     "fact": "11 employees on the payroll, 16 thirteen weeks ago (-31%).",
+     "sources": []
+    },
+    {
+     "label": "Invoices overdue",
+     "points lost": 21.3,
+     "fact": "Invoice FV/014311 (due 2026-10-15) paid late: 41 days after the due date.",
+     "sources": [
+      "FV/014311"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 10.9,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 10); 1 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 10.5,
+     "fact": "1 of 2 paid modules used in the last 4 weeks; stopped: leave.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 12.1,
+     "fact": "Renewal on 2027-01-26, in 57 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-26",
+   "days left": 57,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Right-size the plan",
+   "when to use": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+   "steps": [
+    "Confirm the new headcount and plans for the year.",
+    "Prepare a plan option that fits the smaller team (with your manager's approval).",
+    "Show which modules still save them time at the new size."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0672-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0672-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#65633",
+    "opened": "2026-09-04",
+    "closed": "2026-09-05",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/014310",
+    "due": "2026-09-15",
+    "paid": "2026-10-23",
+    "amount, PLN": 234.0
+   },
+   {
+    "id": "FV/014311",
+    "due": "2026-10-15",
+    "paid": "2026-11-25",
+    "amount, PLN": 207.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ravanran Produkcja is At-risk (health 18.8, an 86% chance of notice in the next 90 days), mainly because payroll headcount fell to 11 from 16 and invoices are being paid late, with renewal on 2027-01-26.",
+  "situation": [
+   {
+    "text": "Headcount is down: 11 employees on payroll, 16 thirteen weeks ago (-31%). This is the biggest single loss of score points (21.9). The data does not show why headcount fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payment is late on both recent invoices. FV/014310 was due 2026-09-15 and paid 2026-10-23. FV/014311 was due 2026-10-15 and paid 2026-11-25, 41 days after the due date.",
+    "sources": [
+     "FV/014310",
+     "FV/014311",
+     "score"
+    ]
+   },
+   {
+    "text": "Use is dropping. There are 6 logins a week in the last 4 weeks (10 in the 12 weeks before), and 1 of 2 licensed users is active per week. Only 1 of 2 paid modules is in use: the leave module has stopped. No meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-26, in 57 days, with a 9% price list change. The plan is Start with 2 licensed users and ARR of 3100 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Service itself looks stable: the payroll runs for 2026-07 to 2026-10 were on time with no corrections and ZUS accepted. The only ticket, #65633 (a contract template cutting text when printed to PDF), was closed 2026-09-05.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#65633"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#65633",
+    "quote": "Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF.",
+    "meaning": "The employment contract template cuts off the last paragraphs when printed to PDF.",
+    "why_it_matters": "It is the only client-written item in the data. The ticket was closed 2026-09-05, so check that the fix works. The client has not said anything about headcount, budget or renewal."
+   }
+  ],
+  "questions_for_the_call": [
+   "How many people do you expect on the payroll over the next year, and what is behind the change from 16 to 11?",
+   "Who handles invoice payment on your side, and what would help invoices be paid by the due date?",
+   "Which parts of the leave and PPK work do you do in the system now, and which do you do another way?"
+  ],
+  "playbook_note": "The playbook is \"Right-size the plan\". It fits because payroll headcount fell from 16 to 11 and the client now uses only 1 of 2 paid modules. The aim is to confirm the new headcount and plans, then see which modules still save time at that size. Any plan option needs your manager's approval first.",
+  "avoid": [
+   "Do not guess why headcount fell or why invoices were late. The data does not show the reasons, so ask.",
+   "Do not promise a cheaper plan or a price change on the call. A plan option needs your manager's approval first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11060,
+  "output_tokens": 1759,
+  "cost_usd": 0.055004899999999995,
+  "latency_s": 14.04162987502059,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,251 @@
+{
+ "key": "A1356_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1356",
+   "name": "Doruvel Market sp. k.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Poznań",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2026-03-15",
+   "ARR, PLN": 3000,
+   "employees on payroll": 18,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 28.7,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 15); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 1.2,
+     "fact": "Renewal on 2027-03-15, in 105 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-15",
+   "days left": 105,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1356-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1356-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#89349",
+    "opened": "2026-08-31",
+    "closed": "2026-09-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 2 100 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#89350",
+    "opened": "2026-09-19",
+    "closed": "2026-09-20",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#89351",
+    "opened": "2026-10-10",
+    "closed": "2026-10-12",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09652",
+    "date": "2026-08-29",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "growth"
+    ],
+    "text": "Założyliśmy nową spółkę córkę i chcemy, by płace obu spółek były w jednym systemie."
+   },
+   {
+    "id": "M09654",
+    "date": "2026-09-09",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 7
+   },
+   {
+    "id": "M09653",
+    "date": "2026-09-26",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "System przypomina o zaległej płatności, choć przelew mamy już w banku."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027886",
+    "due": "2026-09-15",
+    "paid": "2026-09-19",
+    "amount, PLN": 270.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Doruvel Market is At-risk with a health score of 70.1, mainly because logins fell to 5 a week in the last 4 weeks (15 in the 12 weeks before), while payroll runs stay on time.",
+  "situation": [
+   {
+    "text": "Product use is the main loss in the score. There were 5 logins a week in the last 4 weeks (the 12 weeks before: 15), and 1.2 of 2 licensed users were active per week. The score shows a 7% chance of notice in the next 90 days. The data does not show why logins dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-08-29 the HR and payroll lead wrote that they set up a new subsidiary and want the payroll of both companies in one system. The data does not show any follow-up on this request.",
+    "sources": [
+     "M09652",
+     "A1356-C1"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well. The runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and the ZUS declaration accepted each time. The account pays for the PPK and leave modules, and the data does not show whether they are used.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   },
+   {
+    "text": "Three tickets were opened from 2026-08-31 to 2026-10-10, and all are closed and not escalated. They covered duplicated entries in the finance program (2 100 zł), a question about a labour cost report by department, and a bug where HR data changes did not save. The data does not show whether the client still has these problems.",
+    "sources": [
+     "#89349",
+     "#89350",
+     "#89351"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-03-15, in 105 days, with a 9% price list change. Invoice FV/027886 (270.0 PLN) was due 2026-09-15 and paid 2026-09-19. On 2026-09-26 the client wrote that the system reminded them of an overdue payment although the transfer was already in the bank. The NPS answer on 2026-09-09 was 7, with no comment.",
+    "sources": [
+     "score",
+     "FV/027886",
+     "M09653",
+     "M09654"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09652",
+    "quote": "Założyliśmy nową spółkę córkę i chcemy, by płace obu spółek były w jednym systemie.",
+    "meaning": "We have set up a new subsidiary and want the payroll of both companies in one system.",
+    "why_it_matters": "It is a stated plan to grow use of the product, and the data shows no reply or next step. It may link to the number of users and modules."
+   },
+   {
+    "source": "#89351",
+    "quote": "Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "meaning": "After editing an employee's address and bank account, the message confirms the save, but after a refresh the old data comes back.",
+    "why_it_matters": "It is the latest ticket (closed 2026-10-12). Check that the fix holds before talking about wider use."
+   },
+   {
+    "source": "M09653",
+    "quote": "System przypomina o zaległej płatności, choć przelew mamy już w banku.",
+    "meaning": "The system reminds us about an overdue payment, although the transfer is already in our bank.",
+    "why_it_matters": "It concerns the invoice paid 2026-09-19 after its due date of 2026-09-15. Check that billing records are now correct before the renewal talk."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the plan for the new subsidiary's payroll, and who will run it, in which system and from what date?",
+   "Which onboarding steps are still open, and who in the team uses the product each week now?",
+   "How do you use PPK and leave today, and what would you like to set up in the next 30 days?"
+  ],
+  "playbook_note": "Adoption plan fits because the account has 2 licensed users with only 1.2 active per week, logins fell to 5 a week, and it pays for PPK and leave while the data shows no use of them. The subsidiary request is a concrete reason to plan a setup session.",
+  "avoid": [
+   "Do not assume why logins fell. The data gives no cause, so ask.",
+   "Do not promise the subsidiary setup, a price outcome or a fix date on this call. Collect the facts first and bring the 9% price list change in only if the client raises renewal."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11233,
+  "output_tokens": 2251,
+  "cost_usd": 0.0606169,
+  "latency_s": 16.847302332986146,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,227 @@
+{
+ "name": "r1",
+ "rules": "rules-v1",
+ "tags": "tags-haiku-5-5",
+ "period": [
+  "2025-03-03",
+  "2025-12-29"
+ ],
+ "account_weeks": 52764,
+ "positives": 1353,
+ "bands": {
+  "at_risk_below": 90.1,
+  "healthy_from": 94.6
+ },
+ "at_risk": {
+  "flagged": 3641,
+  "precision": 0.192,
+  "recall": 0.517
+ },
+ "ranking": {
+  "base_rate": 0.0256,
+  "lift_top10": 5.78,
+  "recall_top20": 0.69,
+  "precision_top20": 0.089
+ },
+ "baseline_ranking": {
+  "base_rate": 0.0256,
+  "lift_top10": 2.83,
+  "recall_top20": 0.401,
+  "precision_top20": 0.051
+ },
+ "probability": {
+  "ece": 0.0026,
+  "brier": 0.01949,
+  "brier_base_rate": 0.02498,
+  "bins": [
+   {
+    "predicted": 0.0067,
+    "observed": 0.0074,
+    "n": 5277
+   },
+   {
+    "predicted": 0.0067,
+    "observed": 0.0076,
+    "n": 5277
+   },
+   {
+    "predicted": 0.0067,
+    "observed": 0.0102,
+    "n": 5277
+   },
+   {
+    "predicted": 0.0067,
+    "observed": 0.0097,
+    "n": 5277
+   },
+   {
+    "predicted": 0.0077,
+    "observed": 0.0093,
+    "n": 5276
+   },
+   {
+    "predicted": 0.0098,
+    "observed": 0.0129,
+    "n": 5276
+   },
+   {
+    "predicted": 0.0123,
+    "observed": 0.0059,
+    "n": 5276
+   },
+   {
+    "predicted": 0.0182,
+    "observed": 0.0169,
+    "n": 5276
+   },
+   {
+    "predicted": 0.0314,
+    "observed": 0.0282,
+    "n": 5276
+   },
+   {
+    "predicted": 0.1504,
+    "observed": 0.1484,
+    "n": 5276
+   }
+  ]
+ },
+ "events": {
+  "notices": 92,
+  "detected": 71,
+  "detected_share": 0.772,
+  "ever_flagged_120d_share": 0.848,
+  "detected_30d_share": 0.63,
+  "detected_share_excl_silent": 0.866,
+  "detected_30d_share_excl_silent": 0.707,
+  "median_lead_days": 53,
+  "arr_noticed_pln": 823500,
+  "arr_detected_30d_pln": 482100,
+  "playbook_matches_cause": "65/71",
+  "by_story": {
+   "contact_change": {
+    "notices": 9,
+    "detected": 9,
+    "median_lead_days": 60
+   },
+   "downsizing": {
+    "notices": 18,
+    "detected": 18,
+    "median_lead_days": 54
+   },
+   "low_adoption": {
+    "notices": 5,
+    "detected": 4,
+    "median_lead_days": 114
+   },
+   "outsourcing": {
+    "notices": 10,
+    "detected": 10,
+    "median_lead_days": 42
+   },
+   "payroll_errors": {
+    "notices": 18,
+    "detected": 18,
+    "median_lead_days": 61
+   },
+   "price": {
+    "notices": 15,
+    "detected": 6,
+    "median_lead_days": 14
+   },
+   "silent": {
+    "notices": 10,
+    "detected": 0,
+    "median_lead_days": null
+   },
+   "support": {
+    "notices": 7,
+    "detected": 6,
+    "median_lead_days": 68
+   }
+  }
+ },
+ "false_alarms": {
+  "flags_without_notice_180d": 2743,
+  "share_of_flags": 0.753,
+  "accounts": 548,
+  "why": {
+   "no episode (noise)": 1216,
+   "one_off_error": 423,
+   "gives notice 6+ months later": 257,
+   "late_payment": 214,
+   "support_spike": 185,
+   "contact_handover": 156,
+   "price_question": 131,
+   "downsize_stay": 96,
+   "competitor_stay": 46,
+   "leaves later (notice after the data ends)": 19
+  }
+ },
+ "signal_means": {
+  "usage": {
+   "leavers": 0.131,
+   "others": 0.047
+  },
+  "employees": {
+   "leavers": 0.1,
+   "others": 0.028
+  },
+  "payroll_quality": {
+   "leavers": 0.166,
+   "others": 0.011
+  },
+  "payday_tickets": {
+   "leavers": 0.061,
+   "others": 0.033
+  },
+  "open_tickets": {
+   "leavers": 0.088,
+   "others": 0.051
+  },
+  "zus_import": {
+   "leavers": 0.079,
+   "others": 0.029
+  },
+  "modules": {
+   "leavers": 0.133,
+   "others": 0.004
+  },
+  "overdue": {
+   "leavers": 0.026,
+   "others": 0.012
+  },
+  "nps": {
+   "leavers": 0.069,
+   "others": 0.025
+  },
+  "contact_change": {
+   "leavers": 0.068,
+   "others": 0.008
+  },
+  "risk_topics": {
+   "leavers": 0.463,
+   "others": 0.037
+  },
+  "onboarding": {
+   "leavers": 0.01,
+   "others": 0.004
+  },
+  "meetings": {
+   "leavers": 0.093,
+   "others": 0.066
+  },
+  "bureau": {
+   "leavers": 0.124,
+   "others": 0.119
+  },
+  "renewal": {
+   "leavers": 0.214,
+   "others": 0.194
+  },
+  "expansion": {
+   "leavers": 0.148,
+   "others": 0.177
+  }
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "batch": "B0202",
+ "ids": [
+  "M05518",
+  "M05524",
+  "M05519",
+  "M05527",
+  "M05529",
+  "M05530",
+  "M05531",
+  "M05528",
+  "M05533",
+  "M05534",
+  "M05535",
+  "M05536",
+  "M05537",
+  "M05538",
+  "M05539",
+  "M05540",
+  "M05542",
+  "M05544",
+  "M05543",
+  "M05545",
+  "M05546",
+  "M05547",
+  "M05548",
+  "M05549",
+  "M05550"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M05518",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M05524",
+    "topics": []
+   },
+   {
+    "id": "M05519",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05527",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05529",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M05530",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05531",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M05528",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M05533",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05534",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M05535",
+    "topics": [
+     "payroll_error",
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M05536",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M05537",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05538",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05539",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M05540",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M05542",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M05544",
+    "topics": []
+   },
+   {
+    "id": "M05543",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05545",
+    "topics": []
+   },
+   {
+    "id": "M05546",
+    "topics": []
+   },
+   {
+    "id": "M05547",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M05548",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M05549",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M05550",
+    "topics": [
+     "praise"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11281,
+  "output_tokens": 511,
+  "cost_usd": 0.0428512,
+  "latency_s": 3.9001268330030143,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "key": "A1216_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1216",
+   "name": "Velimon Med sp. z o.o.",
+   "size": "large",
+   "sector": "Healthcare",
+   "city": "Gdańsk",
+   "plan": "Enterprise",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-01-14",
+   "ARR, PLN": 52500,
+   "employees on payroll": 839,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 49.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 31,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 24.0,
+     "fact": "1 ticket open for more than 5 days; 1 escalated in the last 60 days; 2 reminders from the client in the last 60 days.",
+     "sources": [
+      "#86079"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 14.5,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 11); 1.2 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 8.7,
+     "fact": "Renewal on 2027-01-14, in 45 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-14",
+   "days left": 45,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1216-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1216-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#86059",
+    "opened": "2026-08-02",
+    "closed": "2026-08-04",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#86060",
+    "opened": "2026-08-08",
+    "closed": "2026-08-10",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 3. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#86061",
+    "opened": "2026-08-15",
+    "closed": "2026-08-22",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 12% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#86062",
+    "opened": "2026-08-16",
+    "closed": "2026-08-18",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 54 800 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#86063",
+    "opened": "2026-08-29",
+    "closed": "2026-09-01",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#86064",
+    "opened": "2026-09-05",
+    "closed": "2026-09-06",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 832 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#86065",
+    "opened": "2026-09-16",
+    "closed": "2026-09-17",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   },
+   {
+    "id": "#86066",
+    "opened": "2026-09-16",
+    "closed": "2026-09-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#86067",
+    "opened": "2026-09-20",
+    "closed": "2026-09-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#86075",
+    "opened": "2026-11-03",
+    "closed": "2026-11-08",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 837 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": [
+     {
+      "date": "2026-11-06",
+      "text": "Wracamy do zgłoszenia #86075, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#86077",
+    "opened": "2026-11-07",
+    "closed": "2026-11-11",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": [
+     {
+      "date": "2026-11-10",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #86077: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#86079",
+    "opened": "2026-11-24",
+    "closed": null,
+    "category": "leave module",
+    "escalated": true,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M08960",
+    "date": "2026-08-31",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Według klienta przed sezonem PIT-11 zespół chce odświeżyć wiedzę o systemie."
+   },
+   {
+    "id": "M08961",
+    "date": "2026-11-16",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Klient dopytywał, czy przed końcem stycznia dostanie w systemie gotowy PIT-4R w nowym wzorze."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Velimon Med is At-risk (health score 49.6, a 31% chance of notice in the next 90 days), mainly because of slow support: an escalated leave-limit ticket is still open and the renewal is on 2027-01-14.",
+  "situation": [
+   {
+    "text": "Ticket #86079 (leave module) was opened on 2026-11-24 and is still open and escalated. A new employee has no leave limit in the system and cannot submit a leave request. Slow tickets cost the most health points (24.0).",
+    "sources": [
+     "#86079",
+     "score"
+    ]
+   },
+   {
+    "text": "In November the client chased support twice. On 2026-11-06 they wrote on #86075 asking for a first answer. On 2026-11-10 they wrote on #86077 that they were still waiting for a first reaction. Both tickets are now closed (2026-11-08 and 2026-11-11).",
+    "sources": [
+     "#86075",
+     "#86077"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-14, in 45 days, with a 9% price list change. Renewal timing cost 8.7 health points.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Product use is falling: 6 logins a week in the last 4 weeks, against 11 in the 12 weeks before. On average 1.2 of 4 licensed users are active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and ZUS accepted. There are no late invoices. On 2026-11-16 the client asked whether a ready PIT-4R in the new format would be in the system before the end of January.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M08961"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#86079",
+    "quote": "Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku.",
+    "meaning": "A new employee has no leave limit in the system and cannot submit a leave request.",
+    "why_it_matters": "This is the open, escalated ticket. It blocks a real employee now, and it is the first thing to give a status and an owner for."
+   },
+   {
+    "source": "#86075",
+    "quote": "Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 837 osób w pliku.",
+    "meaning": "The client wants to download payslips for all 837 people in one step, in one file.",
+    "why_it_matters": "The client asked for this on 2026-11-03 and sent a reminder on 2026-11-06. Check whether the need is actually solved."
+   },
+   {
+    "source": "M08961",
+    "quote": "Klient dopytywał, czy przed końcem stycznia dostanie w systemie gotowy PIT-4R w nowym wzorze.",
+    "meaning": "The client asked whether a ready PIT-4R in the new format will be in the system before the end of January.",
+    "why_it_matters": "This is an open product expectation that falls just before the renewal on 2027-01-14. The CSM needs a confirmed answer before the call."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the current effect of the missing leave limit on #86079: how many employees are affected, and is there a date by which they need it fixed?",
+   "Do you still need the all-company payslip download from #86075, and how are you producing the payslips today?",
+   "Who in your team uses the system day to day now, and have there been changes in how the 4 licensed users work with it?"
+  ],
+  "playbook_note": "Support recovery fits because #86079 is open and escalated, and the client wrote reminders on two tickets in November asking for a first response. The playbook steps are to get a status and an owner for each open ticket, tell the client what will be solved and by when with one direct contact, and check after the next payroll run that nothing is open.",
+  "avoid": [
+   "Do not discuss the renewal or the 9% price list change before you have given the client a status and an owner for #86079.",
+   "Do not promise a date for the PIT-4R in the new format unless product or support has confirmed it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12878,
+  "output_tokens": 2190,
+  "cost_usd": 0.0665869,
+  "latency_s": 16.638916957948823,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

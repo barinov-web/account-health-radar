@@ -1,0 +1,276 @@
+{
+ "key": "A0476_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0476",
+   "name": "Rilerin Soft sp. k.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Legnica",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2023-12-15",
+   "ARR, PLN": 11000,
+   "employees on payroll": 126,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 52.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 27,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "4 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-12.",
+     "sources": [
+      "M03421"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 9.6,
+     "fact": "Renewal on 2026-12-15, in 15 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-15",
+   "days left": 15,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0476-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0476-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#58343",
+    "opened": "2026-09-06",
+    "closed": "2026-09-07",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#58344",
+    "opened": "2026-10-05",
+    "closed": "2026-10-06",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#58345",
+    "opened": "2026-10-08",
+    "closed": "2026-10-11",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 126 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#58346",
+    "opened": "2026-10-26",
+    "closed": "2026-10-27",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 126 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#58347",
+    "opened": "2026-10-29",
+    "closed": "2026-10-31",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#58348",
+    "opened": "2026-10-30",
+    "closed": "2026-10-31",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 10 600 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#58349",
+    "opened": "2026-11-19",
+    "closed": "2026-11-21",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#58350",
+    "opened": "2026-11-21",
+    "closed": "2026-11-22",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03421",
+    "date": "2026-09-12",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "NPS score (0-10)": 3
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Rilerin Soft is At-risk (health 52.0, a 27% chance of notice in the next 90 days), mainly because of tickets on payroll days, with renewal on 2026-12-15 and a 9% price list change.",
+  "situation": [
+   {
+    "text": "Health is 52.0 (At-risk). The biggest loss is tickets on payroll days: 4 in the last 60 days, against a normal of 0.7 for this client. The data does not show which four tickets these are.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-15, 15 days from the call, with a 9% price list change. The Pro plan with PPK is worth 11000 PLN ARR.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll runs themselves look clean. The August, September and October runs were on time, with 0 corrections and ZUS declarations accepted. The trouble is in tickets, not in the runs.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Late-October tickets hit payroll and finance work. On 2026-10-26 ZUS document sending failed validation for 126 people. On 2026-10-29 managers could see data for the whole company. On 2026-10-30 a re-approval of payroll created duplicate documents in the finance program, worth 10 600 zł. All three were closed by 2026-10-31 and none was escalated.",
+    "sources": [
+     "#58346",
+     "#58347",
+     "#58348"
+    ]
+   },
+   {
+    "text": "Two more tickets came in November: the absence calendar did not show approved leave (2026-11-19), and a question on moving to a longer working-time settlement period (2026-11-21). The last NPS answer was 3 out of 10 on 2026-09-12 from the HR and payroll lead, and it asked for training for a deputy.",
+    "sources": [
+     "#58349",
+     "#58350",
+     "M03421"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03421",
+    "quote": "Zastępca nie miał jeszcze styczności z programem, więc przydałoby się go z nim zapoznać.",
+    "meaning": "The deputy has not used the program yet, so it would help to get them familiar with it.",
+    "why_it_matters": "It is the only written reason behind the NPS of 3 out of 10. It points to a training need, and nothing in the data shows it was followed up."
+   },
+   {
+    "source": "#58346",
+    "quote": "Komunikat jest niejasny i nie wskazuje pola.",
+    "meaning": "The error message is unclear and does not point to a field.",
+    "why_it_matters": "It was a ZUS sending error for 126 people. The data does not show the cause, so ask how it was resolved."
+   },
+   {
+    "source": "#58348",
+    "quote": "Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 10 600 zł.",
+    "meaning": "After payroll was approved again, duplicate documents worth 10 600 zł appeared in the finance program.",
+    "why_it_matters": "It is a payroll-to-finance integration issue with money attached. Check that it is fully fixed before the next payroll."
+   }
+  ],
+  "questions_for_the_call": [
+   "Looking at the late-October issues (ZUS validation, manager data visibility, duplicate finance documents), which are fully fixed, and which still affect your work?",
+   "Who on your side handles payroll and who covers when you are away, and do you want training for the deputy before the next payroll?",
+   "What are your plans for renewal on 2026-12-15, and who will decide on the 9% price list change?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets pile up on payroll days (4 against a normal of 0.7), including ZUS sending and finance duplicate issues. The runs were clean, so the focus is on the open pain points and a checked test run before the next payroll. The playbook does not add a call with the decision-maker.",
+  "avoid": [
+   "Do not present the clean payroll runs as proof that all is well. The tickets on payroll days are the issue.",
+   "Do not open with the renewal price change before you have gone through the ticket issues and the training request."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11916,
+  "output_tokens": 2072,
+  "cost_usd": 0.0615589,
+  "latency_s": 15.709284666983876,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

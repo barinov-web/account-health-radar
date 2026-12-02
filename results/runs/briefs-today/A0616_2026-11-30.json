@@ -1,0 +1,242 @@
+{
+ "key": "A0616_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0616",
+   "name": "Fenarnia Budownictwo sp.j.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Koszalin",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [],
+   "client since": "2022-09-24",
+   "ARR, PLN": 3900,
+   "employees on payroll": 25,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 63.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 13,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-16.",
+     "sources": [
+      "M04445"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M04445"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-24",
+   "days left": 298,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0616-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0616-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#63823",
+    "opened": "2026-08-28",
+    "closed": "2026-08-30",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#63824",
+    "opened": "2026-08-31",
+    "closed": "2026-09-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Przesyłanie kosztów do biura rachunkowego. Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona. Prosimy o diagnozę.",
+    "reminders": []
+   },
+   {
+    "id": "#63825",
+    "opened": "2026-09-21",
+    "closed": "2026-09-22",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 15% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04445",
+    "date": "2026-09-16",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "price"
+    ],
+    "text": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?",
+    "NPS score (0-10)": 3
+   },
+   {
+    "id": "M04444",
+    "date": "2026-10-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Dziękujemy za profesjonalne wsparcie przy ostatnim rozliczeniu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Fenarnia Budownictwo is At-risk (health 63.1), mainly because the HR and payroll lead gave an NPS of 3 and asked for a cheaper package with fewer functions.",
+  "situation": [
+   {
+    "text": "Health score is 63.1 (At-risk), with a 13% chance of notice in the next 90 days. The biggest losses are NPS (14.4 points) and price as a message topic (12.0 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-16 the HR and payroll lead answered NPS with 3 out of 10 and asked whether there is a cheaper package with fewer functions. This is the only price topic in the last 90 days of messages.",
+    "sources": [
+     "M04445",
+     "A0616-C1"
+    ]
+   },
+   {
+    "text": "The account is on the Start plan with 1 licensed user and no paid modules. ARR is 3900 PLN, with 25 employees on payroll. It is served through an accounting office. The renewal is on 2027-09-24 and the price list changes by 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Operations look stable. Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and accepted ZUS declarations. There are no late invoices.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Three tickets were opened between 2026-08-28 and 2026-09-21 (contract print, cost transfer to the accounting office, ZUS contribution mismatch). All were closed within a day or two and none was escalated. On 2026-10-11 the same lead sent an e-mail thanking the team for support with the last settlement. No meetings were held in the last 12 months.",
+    "sources": [
+     "#63823",
+     "#63824",
+     "#63825",
+     "M04444",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M04445",
+    "quote": "Czy macie tańszy pakiet z mniejszą liczbą funkcji?",
+    "meaning": "Do you have a cheaper package with fewer functions?",
+    "why_it_matters": "It is a direct price question close to a renewal that comes with a 9% price list change. The data does not show why they asked or whether they have decided anything."
+   },
+   {
+    "source": "M04444",
+    "quote": "Dziękujemy za profesjonalne wsparcie przy ostatnim rozliczeniu.",
+    "meaning": "Thank you for the professional support with the last settlement.",
+    "why_it_matters": "It was sent after the NPS answer and shows the client values the support on payroll runs. This is useful for the value discussion."
+   }
+  ],
+  "questions_for_the_call": [
+   "What made you ask about a cheaper package with fewer functions, and which functions do you use today?",
+   "How do you work with the accounting office on payroll, and who there or on your side takes part in the decision about the tool and its price?",
+   "What would you need to see before the renewal to decide whether to stay on the current plan, and when do you plan to decide?"
+  ],
+  "playbook_note": "The playbook \"Value review before renewal\" fits because the client asked about a cheaper package, which is a price question, and the renewal is on 2027-09-24 with a 9% price list change. Payroll runs and solved tickets give material for a value summary.",
+  "avoid": [
+   "Do not promise a discount or a price on the call. Any discount needs approval.",
+   "Do not treat the thanks e-mail as proof that the price question is settled. The data does not show that."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11248,
+  "output_tokens": 1229,
+  "cost_usd": 0.0504569,
+  "latency_s": 8.949432707973756,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

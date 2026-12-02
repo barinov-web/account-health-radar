@@ -1,0 +1,253 @@
+{
+ "key": "A0785_2026-06-29",
+ "facts": {
+  "date of the call": "2026-06-29",
+  "account": {
+   "id": "A0785",
+   "name": "Davornia Zakłady sp. k.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Elbląg",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2022-08-30",
+   "ARR, PLN": 4800,
+   "employees on payroll": 35,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 31.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 68,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 29.6,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 8); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 19.2,
+     "fact": "Topics in the last 90 days of messages: moving payroll to an accounting office (1).",
+     "sources": [
+      "M05759"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 10.5,
+     "fact": "2 of 3 paid modules used in the last 4 weeks; stopped: leave.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 9.6,
+     "fact": "Renewal on 2026-08-30, in 62 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-30",
+   "days left": 62,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Accounting office conversation",
+   "when to use": "The client plans to hand payroll to an accounting office, or payroll stopped being run in the system.",
+   "steps": [
+    "Ask which office and why (cost, time, a person who left).",
+    "Offer the accounting-office access, so the office can run payroll in the client's account.",
+    "If the decision is final, agree on the data export and the dates, and record the reason."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0785-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0785-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#70022",
+    "opened": "2026-03-10",
+    "closed": "2026-03-11",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#70023",
+    "opened": "2026-03-13",
+    "closed": "2026-03-16",
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem lutego.",
+    "reminders": []
+   },
+   {
+    "id": "#70024",
+    "opened": "2026-05-15",
+    "closed": "2026-05-18",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 3 800 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05758",
+    "date": "2026-04-26",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Czy zwolnienie z podatku dla młodych jest automatycznie uwzględniane przy naliczaniu zaliczek?"
+   },
+   {
+    "id": "M05759",
+    "date": "2026-05-19",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "moving payroll to an accounting office"
+    ],
+    "text": "Nie będziemy sami liczyć wynagrodzeń; zajmie się tym podmiot zewnętrzny."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/016728",
+    "due": "2026-03-15",
+    "paid": "2026-03-21",
+    "amount, PLN": 414.0
+   },
+   {
+    "id": "FV/016731",
+    "due": "2026-06-15",
+    "paid": "2026-06-24",
+    "amount, PLN": 414.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Davornia Zakłady is At-risk (health 31.2, a 68% chance of notice in the next 90 days), mainly because the owner wrote on 2026-05-19 that an outside firm will take over payroll.",
+  "situation": [
+   {
+    "text": "On 2026-05-19 the owner wrote that the company will not calculate salaries itself and an external entity will handle it. This is the only message topic in the last 90 days. The data does not show which office or why.",
+    "sources": [
+     "M05759",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is falling: 2 logins a week in the last 4 weeks, against 8 in the 12 weeks before. On average 0.8 of 2 licensed users are active per week. The leave module has stopped being used. 2 of 3 paid modules are still in use.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll is still running in the system. The March, April and May runs were on time, with 0 corrections and ZUS declarations accepted. The May run was on 2026-05-28. The data has no later run.",
+    "sources": [
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-08-30, 62 days from the call, with a 9% price list change. The plan is Start, ARR is 4800 PLN, with 35 employees on payroll.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Two invoices were paid late. FV/016731 was due 2026-06-15 and paid 2026-06-24. FV/016728 was due 2026-03-15 and paid 2026-03-21. The 3 tickets this year (leave balance, SMS code, cost file import) were all closed, and none was escalated.",
+    "sources": [
+     "FV/016731",
+     "FV/016728",
+     "#70022",
+     "#70023",
+     "#70024"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M05759",
+    "quote": "Nie będziemy sami liczyć wynagrodzeń; zajmie się tym podmiot zewnętrzny.",
+    "meaning": "We will not calculate salaries ourselves; an external entity will take care of it.",
+    "why_it_matters": "It is the owner's own statement of the plan to move payroll out. It is the base for the call and for the playbook."
+   },
+   {
+    "source": "#70023",
+    "quote": "Cały dział płac jest zablokowany przed zamknięciem lutego.",
+    "meaning": "The whole payroll department is blocked before the February close.",
+    "why_it_matters": "It shows that the whole payroll team works in the system. The SMS login code problem was closed on 2026-03-16."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which accounting office or external entity will take over payroll, and have you already signed with it?",
+   "From which payroll period is the handover planned, and who in your company will still use the system after that?",
+   "What led to this decision, and what would have to be different for payroll to stay in the system or run there through the office?"
+  ],
+  "playbook_note": "The owner wrote that an external entity will do payroll (M05759), and the leave module has stopped being used. This matches the accounting office conversation. First find out which office and why, then offer the office access to the client's account. If the decision is final, agree the data export and dates and record the reason.",
+  "avoid": [
+   "Do not assume the office, the reason or the handover date. The data does not show them, so ask.",
+   "Do not lead with the renewal or the 9% price list change. Start with the payroll plan the owner described."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11412,
+  "output_tokens": 1746,
+  "cost_usd": 0.018605,
+  "latency_s": 12.80550158303231,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "batch": "B0143",
+ "ids": [
+  "M03913",
+  "M03907",
+  "M03908",
+  "M03909",
+  "M03910",
+  "M03911",
+  "M03912",
+  "M03918",
+  "M03914",
+  "M03919",
+  "M03920",
+  "M03915",
+  "M03921",
+  "M03916",
+  "M03922",
+  "M03923",
+  "M03917",
+  "M03924",
+  "M03925",
+  "M03932",
+  "M03928",
+  "M03929",
+  "M03926",
+  "M03930",
+  "M03931"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M03913",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03907",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03908",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03909",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03910",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03911",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03912",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03918",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03914",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03919",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03920",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03915",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03921",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03916",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03922",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03923",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03917",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03924",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03925",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03932",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M03928",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03929",
+    "topics": []
+   },
+   {
+    "id": "M03926",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03930",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03931",
+    "topics": [
+     "praise"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11102,
+  "output_tokens": 498,
+  "cost_usd": 0.04200519999999999,
+  "latency_s": 3.7302239169948734,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

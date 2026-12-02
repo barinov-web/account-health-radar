@@ -1,0 +1,211 @@
+{
+ "key": "A1327_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1327",
+   "name": "Toranten Hotele sp. z o.o.",
+   "size": "small",
+   "sector": "Hotels & restaurants",
+   "city": "Warszawa",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2025-12-25",
+   "ARR, PLN": 4900,
+   "employees on payroll": 30,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 71.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 23.1,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 4); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.8,
+     "fact": "Renewal on 2026-12-25, in 25 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-25",
+   "days left": 25,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1327-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1327-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88900",
+    "opened": "2026-08-18",
+    "closed": "2026-08-19",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 8% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#88901",
+    "opened": "2026-10-20",
+    "closed": "2026-10-23",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 3 900 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09564",
+    "date": "2026-09-13",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Odkąd korzystamy z Waszego rozwiązania, koniec miesiąca przestał być u nas nerwowy.",
+    "NPS score (0-10)": 8
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Toranten Hotele is At-risk (health 71.1), mainly because logins are low, and it renews on 2026-12-25 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Logins are the biggest drop in the score. There is 1 login a week over the last 4 weeks, against 4 in the 12 weeks before. 0.5 of 1 licensed user is active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The renewal is on 2026-12-25, in 25 days, with a 9% price list change. The score gives a 7% chance of notice in the next 90 days. The account is on the Start plan with the leave module, ARR 4900 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were all on time, and the ZUS declaration was accepted each time. The 2026-10 run had 1 correction after the run. The other two had 0.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "There were two closed tickets. #88900 (ZUS / eZUS, 2026-08-18 to 2026-08-19) was about contributions that differed by 8% in the sickness part. #88901 (PPK, 2026-10-20 to 2026-10-23) was about a PPK total that differed by 3 900 zł from the payslips. Neither was escalated.",
+    "sources": [
+     "#88900",
+     "#88901"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead gave an NPS of 8 on 2026-09-13 and said month end is easier with the product. There are no late invoices. Two contacts are on record: the HR and payroll lead and the owner.",
+    "sources": [
+     "M09564",
+     "A1327-C1",
+     "A1327-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09564",
+    "quote": "Odkąd korzystamy z Waszego rozwiązania, koniec miesiąca przestał być u nas nerwowy.",
+    "meaning": "Since we started using your solution, month end in our company has stopped being nerve-racking.",
+    "why_it_matters": "The client links the product to a smoother month-end close. This is the value to confirm before the renewal."
+   },
+   {
+    "source": "#88901",
+    "quote": "Suma składek PPK w zestawieniu różni się o 3 900 zł od sumy z pasków.",
+    "meaning": "The total of PPK contributions in the summary differs by 3 900 zł from the total on the payslips.",
+    "why_it_matters": "This is the latest issue the client raised, and it was closed on 2026-10-23. The 2026-10 run also had 1 correction. Check that the PPK matter is fully settled."
+   },
+   {
+    "source": "#88900",
+    "quote": "Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS",
+    "meaning": "The contribution summary in the program does not match what ZUS accepted.",
+    "why_it_matters": "This is the earlier accuracy issue, from August. The ZUS declarations for 2026-08, 2026-09 and 2026-10 were all accepted."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and what happens in the company before the next one?",
+   "Who in the company uses the system now, and has anything changed in who does payroll and leave?",
+   "What do you need to decide before the renewal on 2026-12-25, and who takes part in that decision?"
+  ],
+  "playbook_note": "A check-in call fits because there are several small signals and none dominates: lower logins, a renewal in 25 days with a 9% price list change, and two closed tickets. Payroll runs are on time and the last NPS answer was 8, so nothing here calls for a stronger playbook. The call is to hear how the last payroll went and what is changing, then note it in the CRM.",
+  "avoid": [
+   "Do not state or assume a reason for the lower logins. The data does not show one, so ask.",
+   "Do not raise the 9% price list change as a decision or offer terms. Learn the client's plans first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10813,
+  "output_tokens": 2174,
+  "cost_usd": 0.05816690000000001,
+  "latency_s": 15.237601041968446,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

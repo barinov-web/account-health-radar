@@ -1,0 +1,287 @@
+{
+ "key": "A0081_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0081",
+   "name": "Soludex Spedycja sp. k.",
+   "size": "mid",
+   "sector": "Transport & logistics",
+   "city": "Zielona Góra",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2023-08-31",
+   "ARR, PLN": 17500,
+   "employees on payroll": 277,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 24.0,
+     "fact": "Invoice FV/001742 (due 2026-08-15) paid late: 54 days after the due date.",
+     "sources": [
+      "FV/001742"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 3.4,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.3.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-08-31",
+   "days left": 274,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0081-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0081-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#43214",
+    "opened": "2026-09-11",
+    "closed": "2026-09-12",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#43215",
+    "opened": "2026-09-14",
+    "closed": "2026-09-15",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#43216",
+    "opened": "2026-10-02",
+    "closed": "2026-10-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za wrzesień. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   },
+   {
+    "id": "#43217",
+    "opened": "2026-10-21",
+    "closed": "2026-10-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   },
+   {
+    "id": "#43218",
+    "opened": "2026-11-03",
+    "closed": "2026-11-04",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zmiana adresu e-mail do logowania. Użytkownik zmienił skrzynkę służbową i nie ma dostępu do starej. Jak zmienić login, żeby zachować historię działań?",
+    "reminders": []
+   },
+   {
+    "id": "#43219",
+    "opened": "2026-11-04",
+    "closed": "2026-11-06",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Przelew na rachunek PPK wygenerowany źle. Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 10%. Prosimy o weryfikację przed 15. dniem miesiąca.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00600",
+    "date": "2026-08-26",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "growth"
+    ],
+    "text": "Klient poinformował, że planuje korzystać także z modułu PPK i czeka na propozycję cenową."
+   },
+   {
+    "id": "M00609",
+    "date": "2026-11-21",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Chciałabym zapisać zespół na szkolenie z nowości w systemie. Mamy ofertę innego dostawcy usług cateringowych; jak rozliczyć dopłaty do posiłków dla pracowników?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/001742",
+    "due": "2026-08-15",
+    "paid": "2026-10-08",
+    "amount, PLN": 2080.0
+   },
+   {
+    "id": "FV/001744",
+    "due": "2026-10-15",
+    "paid": "2026-10-24",
+    "amount, PLN": 2115.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Soludex Spedycja is At-risk (health 72.6) mainly because two invoices were paid late, while payroll runs and ZUS declarations have been on time.",
+  "situation": [
+   {
+    "text": "Two invoices were paid after the due date. FV/001742 was due 2026-08-15 and paid 2026-10-08, which is 54 days after the due date. FV/001744 was due 2026-10-15 and paid 2026-10-24. This is the largest loss in the health score. The data does not show why they were late.",
+    "sources": [
+     "FV/001742",
+     "FV/001744",
+     "score"
+    ]
+   },
+   {
+    "text": "The product side is stable. The July to October payroll runs were on time, with no corrections after the run, and ZUS declarations were accepted. The score shows a 6% chance of notice in the next 90 days.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   },
+   {
+    "text": "Support: there were 3 tickets on payroll days in the last 60 days, against a normal of 1.3 for this client. The latest tickets are an account login email change (#43218, closed 2026-11-04) and a PPK transfer that did not match the calculations by 10% (#43219, closed 2026-11-06). None of the tickets were escalated.",
+    "sources": [
+     "score",
+     "#43218",
+     "#43219"
+    ]
+   },
+   {
+    "text": "On 2026-11-21 the HR and payroll lead asked to enrol the team in training on what is new in the system. She also asked how to account for meal subsidies, because the client has an offer from another catering provider. On 2026-08-26 the client planned to use the PPK module and was waiting for a price proposal. PPK is now among the paid modules. The data does not show whether that proposal was sent.",
+    "sources": [
+     "M00609",
+     "M00600",
+     "A0081-C1"
+    ]
+   },
+   {
+    "text": "Renewal is 2027-08-31, 274 days away, and the price list change is 9%. The chief accountant is the likely finance contact for the invoice question.",
+    "sources": [
+     "score",
+     "A0081-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00609",
+    "quote": "Chciałabym zapisać zespół na szkolenie z nowości w systemie.",
+    "meaning": "I would like to enrol the team in training on what is new in the system.",
+    "why_it_matters": "This is a recent request from the client for more product use. It is a concrete topic for the call."
+   },
+   {
+    "source": "#43219",
+    "quote": "Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 10%.",
+    "meaning": "The amount of the transfer to the PPK institution does not match the calculations by 10%.",
+    "why_it_matters": "The ticket was closed on 2026-11-06. PPK is a paid module and the client planned to expand its use, so check that the transfer is now correct."
+   },
+   {
+    "source": "M00600",
+    "quote": "planuje korzystać także z modułu PPK i czeka na propozycję cenową.",
+    "meaning": "The client plans to also use the PPK module and is waiting for a price proposal.",
+    "why_it_matters": "The data does not show whether the proposal was delivered. Check this before any talk about money."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who handles our invoices on your side now, and what steps does an invoice go through before it is paid?",
+   "Is there anything in our invoice data, such as the email address, the purchase order number or the payment terms, that we should change?",
+   "What are your plans for the training, and for the PPK module you mentioned in August? Who needs to approve them?"
+  ],
+  "playbook_note": "The Billing check playbook fits because the main loss in the score comes from late invoices, and the data shows no sign of a price dispute or another tool being used. Payroll runs and ZUS declarations are on time, so the cause of the late payments needs to be asked about directly.",
+  "avoid": [
+   "Do not suggest a reason for the late payments. The data does not show one, so ask the finance contact.",
+   "Do not start with the 9% price list change or with a PPK sales offer before you have clarified the invoice question."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11887,
+  "output_tokens": 2390,
+  "cost_usd": 0.0250925,
+  "latency_s": 16.616111624985933,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

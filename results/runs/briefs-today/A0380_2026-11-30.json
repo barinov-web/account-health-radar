@@ -1,0 +1,198 @@
+{
+ "key": "A0380_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0380",
+   "name": "Mirimon Systems S.A.",
+   "size": "small",
+   "sector": "IT & business services",
+   "city": "Kielce",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "employee portal"
+   ],
+   "client since": "2024-05-07",
+   "ARR, PLN": 3000,
+   "employees on payroll": 18,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 71.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-08.",
+     "sources": [
+      "M02736"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M02736"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-07",
+   "days left": 158,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0380-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0380-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [],
+  "messages": [
+   {
+    "id": "M02736",
+    "date": "2026-09-08",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Czy możecie przyspieszyć obsługę naszego zgłoszenia?",
+    "NPS score (0-10)": 3
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/008109",
+    "due": "2026-11-15",
+    "paid": "2026-11-22",
+    "amount, PLN": 261.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Mirimon Systems is At-risk with a health score of 71.5, mainly because the HR and payroll lead gave an NPS of 3 on 2026-09-08 and asked for faster handling of a ticket.",
+  "situation": [
+   {
+    "text": "Health score is 71.5 (At-risk), with a 7% chance of notice in the next 90 days. The biggest point loss (14.4) is from NPS, then 9.6 from the slow-support topic and 4.5 from no meetings held in the last 12 months.",
+    "sources": [
+     "score",
+     "M02736"
+    ]
+   },
+   {
+    "text": "On 2026-09-08 the HR and payroll lead answered NPS with 3 out of 10 and asked whether we can speed up handling of their ticket. This is the only client message in the data, and it is tagged as slow support.",
+    "sources": [
+     "M02736",
+     "A0380-C1"
+    ]
+   },
+   {
+    "text": "The helpdesk data shows no tickets for this account. The data does not show which request the client meant or whether it was resolved.",
+    "sources": [
+     "M02736"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were all on time, with 0 corrections after the run and ZUS declarations accepted. The product side is working.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Invoice FV/008109 (261.0 PLN) was due 2026-11-15 and paid 2026-11-22. Renewal is on 2027-05-07 with a 9% price list change. No meetings were held in the last 12 months.",
+    "sources": [
+     "FV/008109",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02736",
+    "quote": "Czy możecie przyspieszyć obsługę naszego zgłoszenia?",
+    "meaning": "Can you speed up the handling of our request?",
+    "why_it_matters": "It is the only direct client statement and the source of the slow-support signal. The data does not show which request it was or what happened afterwards."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which request did you mean in your September answer, and where does it stand now?",
+   "Is anything still open with our support, and who have you been dealing with there?",
+   "What do you need from us before the next payroll run, and who should be your direct contact?"
+  ],
+  "playbook_note": "Support recovery fits because the only negative signal is about slow handling of a client request (NPS 3, slow-support topic), while payroll runs are on time. The first step is to find out the status and owner of every open request before the call and give the client one direct contact.",
+  "avoid": [
+   "Do not raise the 9% price list change on this call. The open support issue is not resolved yet.",
+   "Do not promise a fix or a date before you have the status and owner of the request from the support lead."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10632,
+  "output_tokens": 1002,
+  "cost_usd": 0.045722900000000004,
+  "latency_s": 8.0746453749598,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

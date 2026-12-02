@@ -1,0 +1,188 @@
+{
+ "batch": "B0122",
+ "ids": [
+  "M03340",
+  "M03335",
+  "M03341",
+  "M03342",
+  "M03336",
+  "M03343",
+  "M03350",
+  "M03345",
+  "M03346",
+  "M03347",
+  "M03348",
+  "M03349",
+  "M03351",
+  "M03352",
+  "M03353",
+  "M03354",
+  "M03355",
+  "M03361",
+  "M03358",
+  "M03362",
+  "M03363",
+  "M03359",
+  "M03364",
+  "M03365",
+  "M03360"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M03340",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03335",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03341",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03342",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03336",
+    "topics": []
+   },
+   {
+    "id": "M03343",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03350",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03345",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03346",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M03347",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03348",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M03349",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M03351",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03352",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03353",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03354",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03355",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03361",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03358",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03362",
+    "topics": []
+   },
+   {
+    "id": "M03363",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03359",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03364",
+    "topics": [
+     "expansion",
+     "praise"
+    ]
+   },
+   {
+    "id": "M03365",
+    "topics": []
+   },
+   {
+    "id": "M03360",
+    "topics": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11105,
+  "output_tokens": 499,
+  "cost_usd": 0.0420272,
+  "latency_s": 5.347396624973044,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

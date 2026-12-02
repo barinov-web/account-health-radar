@@ -1,0 +1,291 @@
+{
+ "key": "A0855_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0855",
+   "name": "Sarumon Handel sp. z o.o.",
+   "size": "mid",
+   "sector": "Retail",
+   "city": "Kraków",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2019-07-16",
+   "ARR, PLN": 6100,
+   "employees on payroll": 61,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 16,
+   "reasons": [
+    {
+     "label": "Invoices overdue",
+     "points lost": 20.6,
+     "fact": "Invoice FV/018174 (due 2026-10-15) paid late: 40 days after the due date.",
+     "sources": [
+      "FV/018174"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#72296"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-09-14.",
+     "sources": [
+      "M06253"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-07-16",
+   "days left": 228,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Billing check",
+   "when to use": "Invoices are paid late and nothing else points to price or another tool.",
+   "steps": [
+    "Ask the client's finance contact why the invoice is late: a new accountant, a missing PO number, a wrong address or a budget freeze.",
+    "Fix what is on our side (invoice data, e-mail address, payment terms) with billing.",
+    "If it is a budget problem, plan a value review before the renewal."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0855-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0855-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#72292",
+    "opened": "2026-08-02",
+    "closed": "2026-08-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 4. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#72293",
+    "opened": "2026-09-08",
+    "closed": "2026-09-15",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": [
+     {
+      "date": "2026-09-12",
+      "text": "Prosimy o odpowiedź na zgłoszenie #72293 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#72294",
+    "opened": "2026-09-23",
+    "closed": "2026-09-25",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 65 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#72295",
+    "opened": "2026-11-03",
+    "closed": "2026-11-05",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#72296",
+    "opened": "2026-11-06",
+    "closed": "2026-11-14",
+    "category": "user access",
+    "escalated": true,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": [
+     {
+      "date": "2026-11-11",
+      "text": "Wracamy do zgłoszenia #72296, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06251",
+    "date": "2026-08-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Piszę w sprawie zgłoszenia #40001: znaleźliśmy odpowiedź w instrukcji, więc można je zamknąć po Państwa stronie."
+   },
+   {
+    "id": "M06253",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 5
+   },
+   {
+    "id": "M06252",
+    "date": "2026-10-15",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Dział finansowy prosi o ponowne przesłanie dokumentu do zapłaty, bo nie może go znaleźć."
+   },
+   {
+    "id": "M06249",
+    "date": "2026-11-22",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Główna księgowa wspomniała, że odkąd używają programu, koniec miesiąca przestał być nerwowy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/018174",
+    "due": "2026-10-15",
+    "paid": "2026-11-24",
+    "amount, PLN": 547.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Sarumon Handel is At-risk (health 60.2): the main reason is invoice FV/018174, paid 40 days after the due date, plus an escalated access ticket in November.",
+  "situation": [
+   {
+    "text": "Invoice FV/018174 (547.0 PLN) was due 2026-10-15 and paid on 2026-11-24, 40 days after the due date. This is the biggest loss in the score (20.6 points). The data does not show why it was paid late.",
+    "sources": [
+     "FV/018174",
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-10-15 the chief accountant wrote that the finance department asked for the payment document to be sent again because it could not find it. The data does not show whether this was about FV/018174.",
+    "sources": [
+     "M06252",
+     "FV/018174"
+    ]
+   },
+   {
+    "text": "Ticket #72296 (user access, escalated) was opened 2026-11-06 and closed 2026-11-14. The client asked about the missing payroll tab for a new accountant. On 2026-11-11 the client wrote again asking for a first response. This cost 12.0 score points.",
+    "sources": [
+     "#72296",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well: the runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and ZUS declarations accepted. A call note of 2026-11-22 records positive feedback from the chief accountant about the program at month-end. The last NPS answer was 5 out of 10 on 2026-09-14, with no comment.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M06249",
+     "M06253"
+    ]
+   },
+   {
+    "text": "The score shows a 16% chance of a notice in the next 90 days. Renewal is on 2027-07-16 (228 days left), with a 9% price list change.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06252",
+    "quote": "Dział finansowy prosi o ponowne przesłanie dokumentu do zapłaty, bo nie może go znaleźć.",
+    "meaning": "The finance department asks for the payment document to be sent again because it cannot find it.",
+    "why_it_matters": "It is the only client message about invoices in the data. It may point to a delivery or document problem on the billing side, but the data does not confirm this."
+   },
+   {
+    "source": "#72296",
+    "quote": "Mimo nadanej roli w menu nie ma sekcji płac.",
+    "meaning": "Even though the role was assigned, the menu has no payroll section.",
+    "why_it_matters": "It is the escalated ticket behind the Slow tickets score loss. Ask if the access works now for the new accountant, who may be involved in invoice payments."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did invoice FV/018174 move through your finance department between 2026-10-15 and 2026-11-24, and where did it wait?",
+   "Who in finance receives and pays our invoices now, and is the address or the document format we use the right one for them?",
+   "After ticket #72296, does everyone who needs payroll access have it now, and is anything still open on your side?"
+  ],
+  "playbook_note": "Billing check fits because the main score loss is a late invoice and the data shows no price or other-tool issue. The first step is to ask finance why the invoice was late, then fix any invoice data with billing.",
+  "avoid": [
+   "Do not say why the invoice was late. The data does not show the cause, so ask.",
+   "Do not lead with the 9% price list change or the renewal. Stay on the invoice and the open questions about billing."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11988,
+  "output_tokens": 2694,
+  "cost_usd": 0.0680669,
+  "latency_s": 19.5704938750132,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

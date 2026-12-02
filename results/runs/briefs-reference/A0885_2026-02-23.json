@@ -1,0 +1,238 @@
+{
+ "key": "A0885_2026-02-23",
+ "facts": {
+  "date of the call": "2026-02-23",
+  "account": {
+   "id": "A0885",
+   "name": "Brenuten Handel sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Gliwice",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2024-05-11",
+   "ARR, PLN": 4800,
+   "employees on payroll": 33,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M06469"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 7.8,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 5); 1 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "1 escalated in the last 60 days.",
+     "sources": [
+      "#73350"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 3.8,
+     "fact": "Renewal on 2026-05-11, in 77 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-05-11",
+   "days left": 77,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0885-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0885-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#73349",
+    "opened": "2025-12-25",
+    "closed": "2025-12-27",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   },
+   {
+    "id": "#73350",
+    "opened": "2026-02-04",
+    "closed": "2026-02-08",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06469",
+    "date": "2026-02-22",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "price"
+    ],
+    "text": "Miesięczny koszt systemu przekracza to, co zaplanowaliśmy w budżecie. Jak ustalić okres wypowiedzenia dla osoby zatrudnionej na czas określony?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Brenuten Handel is At-risk (health 64.3): the owner wrote on 2026-02-22 that the monthly cost is over budget, and renewal on 2026-05-11 comes with a 9% price list change.",
+  "situation": [
+   {
+    "text": "The owner wrote by e-mail on 2026-02-22 that the monthly cost of the system exceeds what the company planned in its budget. This is the only price topic in the last 90 days of messages and the largest loss in the health score (12.0 points).",
+    "sources": [
+     "M06469",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-05-11, 77 days from the call, with a 9% price list change. The chance of a notice in the next 90 days is 12%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #73350 (ZUS / eZUS, e-ZLA sick leave not arriving in the system) was opened on 2026-02-04, escalated and closed on 2026-02-08. Earlier, ticket #73349 (PIT-11 missing some employees who left during the year) was opened on 2025-12-25 and closed on 2025-12-27.",
+    "sources": [
+     "#73350",
+     "#73349"
+    ]
+   },
+   {
+    "text": "Payroll is running well: the four runs from 2025-10 to 2026-01 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01"
+    ]
+   },
+   {
+    "text": "Usage is lower: 3 logins a week in the last 4 weeks, against 5 in the 12 weeks before. The one licensed user is active every week. The client is on the Start plan with PPK, leave and employee portal paid for, 33 employees on payroll, ARR 4800 PLN, and is served through an accounting office. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06469",
+    "quote": "Miesięczny koszt systemu przekracza to, co zaplanowaliśmy w budżecie.",
+    "meaning": "The monthly cost of the system exceeds what we planned in the budget.",
+    "why_it_matters": "The owner raised price directly, a few months before a 9% price list change takes effect at renewal."
+   },
+   {
+    "source": "M06469",
+    "quote": "Jak ustalić okres wypowiedzenia dla osoby zatrudnionej na czas określony?",
+    "meaning": "How do we determine the notice period for a person employed on a fixed-term contract?",
+    "why_it_matters": "It is a product or HR question in the same e-mail as the budget remark. It needs an answer or a handover to support, and the data does not show whether it was answered."
+   }
+  ],
+  "questions_for_the_call": [
+   "What monthly budget did you plan for the system, and which costs are above it?",
+   "Which modules and features does your team use in a normal month, and are there any you would drop or add?",
+   "Who decides on the renewal on 2026-05-11, and what do they need to see before they decide?"
+  ],
+  "playbook_note": "The playbook is \"Value review before renewal\". It fits because the owner raised the budget and price in writing, and the renewal with a 9% price list change is 77 days away. Prepare the one-page value summary from the client's own payroll runs, employees, modules and tickets.",
+  "avoid": [
+   "Do not promise a discount or any price change on the call. Any discount needs approval.",
+   "Do not leave the fixed-term notice period question unanswered, and do not guess the cause of the lower logins or of the e-ZLA problem."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11229,
+  "output_tokens": 1271,
+  "cost_usd": 0.0508009,
+  "latency_s": 9.512708708003629,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

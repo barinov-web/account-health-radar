@@ -1,0 +1,272 @@
+{
+ "key": "A0863_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0863",
+   "name": "Miranmar Agro sp. z o.o.",
+   "size": "small",
+   "sector": "Agriculture & food",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2024-01-19",
+   "ARR, PLN": 6400,
+   "employees on payroll": 41,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 0.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 97,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 36.0,
+     "fact": "0 logins a week in the last 4 weeks (the 12 weeks before: 5); 0 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Payroll runs",
+     "points lost": 30.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: not run in the system).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 2 paid modules used in the last 4 weeks; stopped: PPK, leave.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 17.8,
+     "fact": "Renewal on 2027-01-19, in 50 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-19",
+   "days left": 50,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0863-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0863-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#72457",
+    "opened": "2026-08-09",
+    "closed": "2026-08-11",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#72458",
+    "opened": "2026-09-01",
+    "closed": "2026-09-03",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#72459",
+    "opened": "2026-09-22",
+    "closed": "2026-09-24",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#72460",
+    "opened": "2026-09-29",
+    "closed": "2026-10-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": [
+     {
+      "date": "2026-10-02",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#72461",
+    "opened": "2026-11-27",
+    "closed": null,
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06311",
+    "date": "2026-08-25",
+    "kind": "e-mail",
+    "from": "owner",
+    "topics": [
+     "moving payroll to an accounting office"
+    ],
+    "text": "Planujemy przenieść płace z firmy do biura rachunkowego we wrześniu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "not run in the system",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Miranmar Agro is at-risk, with a health score of 0.0 and a 97% chance of notice in the next 90 days: nobody logged in during the last 4 weeks, October payroll was not run in the system, and renewal is on 2027-01-19.",
+  "situation": [
+   {
+    "text": "Product use has stopped. There were 0 logins a week in the last 4 weeks (5 a week in the 12 weeks before). The 1 licensed user was not active, and neither paid module (PPK, leave) was used in the last 4 weeks.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-10 payroll was not run in the system, and its ZUS declaration is not sent yet. The three runs before it (2026-07, 2026-08, 2026-09) were on time with 0 corrections and accepted ZUS declarations. The data does not show why October was not run.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09"
+    ]
+   },
+   {
+    "text": "On 2026-08-25 the owner wrote by e-mail that the company planned to move payroll to an accounting office in September. The data does not show whether this happened. The 2026-09 payroll was still run in the system on 2026-10-07.",
+    "sources": [
+     "M06311",
+     "payroll:2026-09"
+    ]
+   },
+   {
+    "text": "Support history: ticket #72460 (leave module) had a reminder on 2026-10-02 asking to pass the case to a decision-maker, and it was closed on 2026-10-03. Ticket #72461 (import of hourly rates for seasonal employees) was opened on 2026-11-27 and is still open.",
+    "sources": [
+     "#72460",
+     "#72461"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-19, in 50 days, with a 9% price list change. ARR is 6400 PLN. No meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06311",
+    "quote": "Planujemy przenieść płace z firmy do biura rachunkowego we wrześniu.",
+    "meaning": "We plan to move payroll from the company to an accounting office in September.",
+    "why_it_matters": "This is the only stated plan in the data that could explain why payroll leaves the system. The data does not confirm that it happened."
+   },
+   {
+    "source": "#72460",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and no one has contacted us so far.",
+    "why_it_matters": "The client said the leave module request had no reply and asked to reach a decision-maker. The leave module is now unused."
+   },
+   {
+    "source": "#72461",
+    "quote": "Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem.",
+    "meaning": "The spreadsheet with hourly rates for seasonal employees is rejected because of the comma number format.",
+    "why_it_matters": "This ticket is open and was raised 2026-11-27, so someone at the client is still working on data for the system."
+   }
+  ],
+  "questions_for_the_call": [
+   "Where is payroll for October 2026 being processed, and who is handling the ZUS declaration for it?",
+   "What was decided about moving payroll to an accounting office, and what is planned for the next payroll periods?",
+   "What is the hourly-rate import for seasonal employees meant to be used for, and what needs to happen for the open ticket to be resolved?"
+  ],
+  "playbook_note": "The Adoption plan fits because no licensed user has logged in during the last 4 weeks and both paid modules (PPK, leave) are unused. The first step is to find out what is open and why, then offer a setup session for the modules the client pays for.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change before you know where payroll is being run.",
+   "Do not assume that payroll moved to an accounting office. The data shows only the plan from 2026-08-25 and the missing 2026-10 run."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11688,
+  "output_tokens": 2351,
+  "cost_usd": 0.06343689999999999,
+  "latency_s": 16.372009042010177,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "key": "A0942_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0942",
+   "name": "Wenonia Resort sp. z o.o.",
+   "size": "mid",
+   "sector": "Hotels & restaurants",
+   "city": "Kraków",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2024-01-25",
+   "ARR, PLN": 10500,
+   "employees on payroll": 97,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 62.8,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 13,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 24.4,
+     "fact": "10 logins a week in the last 4 weeks (the 12 weeks before: 22); 1.8 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-03-10.",
+     "sources": [
+      "M06896"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.6,
+     "fact": "Renewal on 2027-01-25, in 56 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-25",
+   "days left": 56,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0942-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0942-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#75318",
+    "opened": "2026-08-02",
+    "closed": "2026-08-10",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za lipiec, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#75319",
+    "opened": "2026-08-10",
+    "closed": "2026-08-12",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Wysyłka dokumentów do ZUS kończy się błędem. Dla 148 osób zestaw dokumentów rozliczeniowych nie przechodzi walidacji przed wysyłką. Komunikat jest niejasny i nie wskazuje pola.",
+    "reminders": []
+   },
+   {
+    "id": "#75320",
+    "opened": "2026-08-22",
+    "closed": "2026-09-05",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#75321",
+    "opened": "2026-09-15",
+    "closed": "2026-09-16",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 11 300 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#75322",
+    "opened": "2026-09-20",
+    "closed": "2026-09-25",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za wrzesień.",
+    "reminders": [
+     {
+      "date": "2026-09-23",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#75323",
+    "opened": "2026-11-08",
+    "closed": "2026-11-11",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Wenonia Resort is At-risk (health 62.8): product use has dropped, and renewal on 2027-01-25 comes with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Usage is the biggest drop in the score (24.4 points lost). There were 10 logins a week in the last 4 weeks, against 22 in the 12 weeks before. On average 1.8 of 4 licensed users were active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-25, in 56 days, with a 9% price list change. The score shows a 13% chance of notice in the next 90 days. The last NPS answer was 5 out of 10 on 2026-03-10.",
+    "sources": [
+     "score",
+     "M06896"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well. The August, September and October runs were on time, with 0 corrections after the run and ZUS declarations accepted. No invoices are late.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "In September the client reported that Sunday work allowances were not calculated for shop staff, and asked for a correction of the September pay. On 2026-09-23 they added a reminder saying nobody had replied and asking to pass the case to a decision-maker. The ticket was closed on 2026-09-25. The data does not show whether the pay was corrected or how the client sees the outcome.",
+    "sources": [
+     "#75322"
+    ]
+   },
+   {
+    "text": "The client keeps hitting file format problems in imports. On 2026-09-15 the employer cost file was rejected over an amount format. On 2026-11-08 the hourly rate sheet for seasonal staff was rejected over decimal commas. The client also asked how to prepare the sheet. That ticket was closed on 2026-11-11. Earlier tickets covered the leave calendar (#75318) and ZUS document validation (#75319). The client pays for PPK, leave and e-files. The data does not show how they use these modules, apart from the leave ticket.",
+    "sources": [
+     "#75321",
+     "#75323",
+     "#75318",
+     "#75319",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#75322",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and nobody has replied so far.",
+    "why_it_matters": "The client says a payroll error went unanswered and asked for a decision-maker. Check how this case ended before talking about renewal."
+   },
+   {
+    "source": "#75323",
+    "quote": "Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem.",
+    "meaning": "The sheet with hourly rates for seasonal staff is rejected because of the comma number format.",
+    "why_it_matters": "This is the second import rejected over format. It points to a setup and training topic for the adoption plan."
+   },
+   {
+    "source": "#75319",
+    "quote": "Komunikat jest niejasny i nie wskazuje pola.",
+    "meaning": "The message is unclear and does not point to a field.",
+    "why_it_matters": "The client had trouble finding what to fix when ZUS documents failed validation. This is useful when you offer a setup session."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the PPK, leave and e-files modules does your team use today, and who uses them?",
+   "How was the Sunday allowance issue from September settled in the end, and is anything still open on your side?",
+   "Who prepares import files such as hourly rates and employer costs, and what would you need to do it without rejections before the renewal on 2027-01-25?"
+  ],
+  "playbook_note": "The Adoption plan fits because few users are active (1.8 of 4 licensed users per week), logins fell from 22 to 10 a week, and the client pays for PPK, leave and e-files. Repeated import and setup tickets also point to a need for a setup session.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change before you have covered the open support topics and how the client uses the product.",
+   "Do not say the Sunday allowance case is resolved. The data shows only that the ticket was closed on 2026-09-25."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11552,
+  "output_tokens": 2525,
+  "cost_usd": 0.0646329,
+  "latency_s": 19.285516917007044,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

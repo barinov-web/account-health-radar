@@ -1,0 +1,361 @@
+{
+ "key": "A0186_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0186",
+   "name": "Torenmar Handel sp. z o.o.",
+   "size": "large",
+   "sector": "Retail",
+   "city": "Poznań",
+   "plan": "Enterprise",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2023-04-12",
+   "ARR, PLN": 90400,
+   "employees on payroll": 1400,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M01344"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 9.4,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 4 tickets about imports in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 6.5,
+     "fact": "20 logins a week in the last 4 weeks (the 12 weeks before: 31); 4 of 5 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-12",
+   "days left": 133,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0186-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0186-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#47280",
+    "opened": "2026-08-02",
+    "closed": "2026-08-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 100 500 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#47281",
+    "opened": "2026-08-02",
+    "closed": "2026-08-04",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#47282",
+    "opened": "2026-08-03",
+    "closed": "2026-08-05",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": []
+   },
+   {
+    "id": "#47283",
+    "opened": "2026-08-07",
+    "closed": "2026-08-15",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku lipca. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": [
+     {
+      "date": "2026-08-12",
+      "text": "Czy możemy prosić o status zgłoszenia #47283? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 3. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#47284",
+    "opened": "2026-08-20",
+    "closed": "2026-08-21",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zasiłek chorobowy wyliczony za krótko. Pracownik był na zwolnieniu przez kilkanaście dni, a w wypłacie jest zasiłek za mniejszą liczbę dni. Prosimy o weryfikację okresu zasiłkowego.",
+    "reminders": []
+   },
+   {
+    "id": "#47285",
+    "opened": "2026-08-24",
+    "closed": "2026-08-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za sierpień, choć są w kartach pracowników.",
+    "reminders": []
+   },
+   {
+    "id": "#47286",
+    "opened": "2026-08-30",
+    "closed": "2026-09-03",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#47288",
+    "opened": "2026-09-01",
+    "closed": "2026-09-03",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za sierpień.",
+    "reminders": []
+   },
+   {
+    "id": "#47287",
+    "opened": "2026-09-01",
+    "closed": "2026-09-04",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 1504 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": []
+   },
+   {
+    "id": "#47293",
+    "opened": "2026-09-27",
+    "closed": "2026-10-01",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": [
+     {
+      "date": "2026-09-30",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #47293."
+     }
+    ]
+   },
+   {
+    "id": "#47297",
+    "opened": "2026-10-25",
+    "closed": "2026-10-29",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": [
+     {
+      "date": "2026-10-28",
+      "text": "Czy możemy prosić o status zgłoszenia #47297? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 5. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#47303",
+    "opened": "2026-11-23",
+    "closed": "2026-11-24",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 5% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M01344",
+    "date": "2026-09-19",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "price"
+    ],
+    "text": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści."
+   },
+   {
+    "id": "M01343",
+    "date": "2026-10-20",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Główna księgowa zauważyła, że w październiku przyszły dwa takie same dokumenty do zapłaty."
+   },
+   {
+    "id": "M01345",
+    "date": "2026-11-15",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Odkąd korzystamy z Waszego rozwiązania, koniec miesiąca przestał być u nas nerwowy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Torenmar Handel is At-risk (health 72.0) because the chief accountant said the HR budget was cut and the subscription no longer fits, with renewal on 2027-04-12 and a 9% price list change coming.",
+  "situation": [
+   {
+    "text": "Health score is 72.0, status At-risk, with a 6% chance of notice in the next 90 days. Renewal is on 2027-04-12 (133 days left) and the price list changes by 9%. The biggest score loss (12.0 points) comes from one message about price.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-19 the chief accountant wrote by e-mail that the HR department's budget for this year was reduced and the subscription does not fit in it. The data does not show the new budget, whether they are looking at another tool, or who decides on renewal.",
+    "sources": [
+     "M01344",
+     "A0186-C2"
+    ]
+   },
+   {
+    "text": "The service itself runs well: all four payroll runs from 2026-07 to 2026-10 were on time, with 0 corrections after the run and accepted ZUS declarations. On 2026-11-15 the HR and payroll lead wrote that month-end stopped being a problem since they started using the service.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M01345",
+     "A0186-C1"
+    ]
+   },
+   {
+    "text": "Support has a pattern of slow answers on blocking issues. The client sent reminders on #47283 (2026-08-12), #47293 (2026-09-30) and #47297 (2026-10-28), the last one about an absence file import with no error message. The score also counts 4 tickets about imports in the last 60 days. The latest ticket, #47303 (wrong payout after a 5% rate rise), was opened on 2026-11-23 and closed on 2026-11-24.",
+    "sources": [
+     "#47283",
+     "#47293",
+     "#47297",
+     "#47303",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is down: 20 logins a week in the last 4 weeks, against 31 in the 12 weeks before, and 4 of 5 licensed users are active per week. A call note from 2026-10-20 says the chief accountant saw two identical documents to pay in October. The data does not show which invoices these were.",
+    "sources": [
+     "score",
+     "M01343"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M01344",
+    "quote": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści.",
+    "meaning": "This year's HR department budget was reduced and the subscription does not fit in it.",
+    "why_it_matters": "This is the client's own budget reason, from the person who handles finances. It is the main renewal risk and fits the 9% price list change."
+   },
+   {
+    "source": "M01345",
+    "quote": "Odkąd korzystamy z Waszego rozwiązania, koniec miesiąca przestał być u nas nerwowy.",
+    "meaning": "Since they started using the service, month-end at their company has changed for the better.",
+    "why_it_matters": "The HR lead credits the service for month-end. This can anchor the value summary, which matches the payroll runs on time."
+   },
+   {
+    "source": "M01343",
+    "quote": "w październiku przyszły dwa takie same dokumenty do zapłaty",
+    "meaning": "In October two identical documents to pay arrived.",
+    "why_it_matters": "The chief accountant is the person worried about the budget, and this is a billing issue she raised. Check it before talking about price."
+   }
+  ],
+  "questions_for_the_call": [
+   "How is the reduced HR budget set for next year, and what amount or conditions would the subscription need to meet to fit in it?",
+   "Who besides the chief accountant and the HR and payroll lead takes part in the renewal decision, and what is the date for that decision?",
+   "What changed in how the team uses the system over the last weeks, and which tasks, such as the absence imports, are still done outside it?"
+  ],
+  "playbook_note": "The playbook \"Value review before renewal\" fits because the chief accountant raised the budget and the subscription price on 2026-09-19, and renewal is on 2027-04-12. The client's own data (payroll runs on time, modules used, tickets solved) can form the value summary.",
+  "avoid": [
+   "Do not promise a discount or a price change on the call; any discount needs approval.",
+   "Do not treat the October duplicate documents as confirmed invoice errors before you check them in billing; the data does not show what they were."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13165,
+  "output_tokens": 2812,
+  "cost_usd": 0.0739549,
+  "latency_s": 19.84638762497343,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

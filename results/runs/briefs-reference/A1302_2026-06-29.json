@@ -1,0 +1,200 @@
+{
+ "key": "A1302_2026-06-29",
+ "facts": {
+  "date of the call": "2026-06-29",
+  "account": {
+   "id": "A1302",
+   "name": "Rilannex Systems sp. z o.o.",
+   "size": "small",
+   "sector": "IT & business services",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2025-10-10",
+   "ARR, PLN": 3300,
+   "employees on payroll": 21,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 67.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "New contact person",
+     "points lost": 18.0,
+     "fact": "A new HR/payroll lead since 2026-06-17 (12 days ago); no hand-over or training on record.",
+     "sources": [
+      "A1302-C3"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 11.9,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 12); 1.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 1.2,
+     "fact": "6 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 1.5,
+     "fact": "Renewal on 2026-10-10, in 103 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-10-10",
+   "days left": 103,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1302-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-06-17",
+    "until": null
+   },
+   {
+    "id": "A1302-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1302-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-06-17"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88508",
+    "opened": "2026-06-05",
+    "closed": "2026-06-07",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Rilannex Systems is At-risk (health 67.5), mainly because a new HR and payroll lead took over on 2026-06-17 with no hand-over or training on record.",
+  "situation": [
+   {
+    "text": "A new HR and payroll lead started on 2026-06-17, 12 days before the call. The previous lead left on the same date. The data shows no hand-over or training for the new person. This is the biggest cause of the lost health points (18.0).",
+    "sources": [
+     "A1302-C3",
+     "A1302-C1",
+     "score"
+    ]
+   },
+   {
+    "text": "Logins fell to 6 a week over the last 4 weeks, against 12 a week in the 12 weeks before. 1.8 of 2 licensed users are active per week. The data does not show why logins dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The March, April and May runs were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   },
+   {
+    "text": "Ticket #88508 (leave module, opened 2026-06-05, closed 2026-06-07, not escalated) was about a cancelled approved leave. The employee did not get the days back in the balance, and the ticket asks whether to add them by hand. It was opened before the new lead started, and the data does not show the answer.",
+    "sources": [
+     "#88508"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-10-10, in 103 days, with a 9% price list change. The chance of a notice in the next 90 days is 9%. Onboarding is at 6 of 8 steps finished. The paid modules are PPK and leave on the Start plan, with ARR of 3300 PLN.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#88508",
+    "quote": "Czy trzeba je dopisać ręcznie?",
+    "meaning": "Do they have to be added manually? (the leave days missing from the balance)",
+    "why_it_matters": "It is the only client wording on file. The leave module is one of the two modules they pay for, and the data does not show whether the balance was fixed."
+   }
+  ],
+  "questions_for_the_call": [
+   "How is your first period going with the payroll setup, and which parts do you still not know well?",
+   "What was handed over to you by the previous HR and payroll lead, and what is still missing?",
+   "How did the leave balance for the employee in the cancelled leave case end up, and is it fixed?"
+  ],
+  "playbook_note": "The playbook is New contact onboarding. It fits because a new HR and payroll lead started on 2026-06-17, which is inside the last 120 days. The data shows no hand-over or training for them, and that is the top reason for the lost health points.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. The call is about onboarding the new lead.",
+   "Do not assume why logins dropped. The data does not show the cause, so ask."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10808,
+  "output_tokens": 1064,
+  "cost_usd": 0.0117246,
+  "latency_s": 8.039318665978499,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

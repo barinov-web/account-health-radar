@@ -1,0 +1,19 @@
+# account-health-radar settings. Values are examples for the demo scenario (a fictional company).
+
+[company]
+name = "Płacolot"              # the fictional payroll SaaS whose CS team uses the radar
+
+[model]
+name = "claude-sonnet-5-5"     # default model for --brain api (ANTHROPIC_API_KEY) and --brain cli (Claude Code login)
+
+[topics]
+source = "tags-haiku-5-5"      # which saved topic run feeds the score (results/tags/<run>.json); "keywords" = no AI
+
+[privacy]
+mask_before_model = true       # contact names, e-mails, phones, PESEL/NIP/IBAN are masked before any model call
+log_retention_days = 90        # pipeline logs (masked) are deleted after 90 days (`ahr purge`)
+
+[alerts]
+slack_channel = "#cs-risk-alerts"
+# a CSM is notified when an account enters At-risk, or loses 25+ points in 4 weeks and is not Healthy
+drop_points = 25

@@ -1,0 +1,295 @@
+{
+ "key": "A0104_2026-08-31",
+ "facts": {
+  "date of the call": "2026-08-31",
+  "account": {
+   "id": "A0104",
+   "name": "Torilnex Edukacja sp. z o.o.",
+   "size": "mid",
+   "sector": "Private education",
+   "city": "Lublin",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2019-06-17",
+   "ARR, PLN": 18200,
+   "employees on payroll": 204,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 19.2,
+     "fact": "Topics in the last 90 days of messages: another tool (1).",
+     "sources": [
+      "M00778"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 6.0,
+     "fact": "2 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 1.5,
+     "fact": "20 logins a week in the last 4 weeks (the 12 weeks before: 28); 3 of 5 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-06-17",
+   "days left": 290,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0104-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0104-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#44183",
+    "opened": "2026-05-31",
+    "closed": "2026-06-01",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Brak limitu urlopu dla pracownika. Nowy pracownik nie ma w systemie żadnego limitu urlopu i nie może złożyć wniosku. Prosimy o ustawienie od dnia zatrudnienia.",
+    "reminders": []
+   },
+   {
+    "id": "#44184",
+    "opened": "2026-06-11",
+    "closed": "2026-06-15",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#44185",
+    "opened": "2026-07-04",
+    "closed": "2026-07-10",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   },
+   {
+    "id": "#44186",
+    "opened": "2026-07-08",
+    "closed": "2026-07-10",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zasiłek chorobowy wyliczony za krótko. Pracownik był na zwolnieniu przez kilkanaście dni, a w wypłacie jest zasiłek za mniejszą liczbę dni. Prosimy o weryfikację okresu zasiłkowego.",
+    "reminders": []
+   },
+   {
+    "id": "#44187",
+    "opened": "2026-07-09",
+    "closed": "2026-07-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#44188",
+    "opened": "2026-07-13",
+    "closed": "2026-07-18",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": [
+     {
+      "date": "2026-07-16",
+      "text": "Wracamy do zgłoszenia #44188, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#44189",
+    "opened": "2026-07-15",
+    "closed": "2026-07-20",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku lipca. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": [
+     {
+      "date": "2026-07-18",
+      "text": "Wracamy do zgłoszenia #44189, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#44190",
+    "opened": "2026-08-12",
+    "closed": "2026-08-14",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#44191",
+    "opened": "2026-08-13",
+    "closed": "2026-08-15",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Brak danych o kosztach uzyskania w PIT. W formularzu rocznym koszty uzyskania przychodu są ustawione na podstawowe, a część osób ma podwyższone. Prosimy o sprawdzenie ustawień.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00778",
+    "date": "2026-06-07",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Testujemy równolegle drugi system płacowy."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-07-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Torilnex Edukacja is At-risk with a health score of 73.3, mainly because the chief accountant wrote that they are testing a second payroll system; payroll itself has run on time.",
+  "situation": [
+   {
+    "text": "On 2026-06-07 the chief accountant emailed that they are testing a second payroll system in parallel. This is the largest score loss (19.2 points). The data does not show which system it is, how far the test has gone or whether it has ended.",
+    "sources": [
+     "M00778",
+     "A0104-C2",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-05, 2026-06 and 2026-07 were on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-05",
+     "payroll:2026-06",
+     "payroll:2026-07"
+    ]
+   },
+   {
+    "text": "The client sent 2 reminders in July. In #44188 (account locked before a payroll approval) and #44189 (setting up a new department) they asked for a first response. Both tickets were later closed, on 2026-07-18 and 2026-07-20. The score counts this as 6.0 points lost.",
+    "sources": [
+     "#44188",
+     "#44189",
+     "score"
+    ]
+   },
+   {
+    "text": "Logins fell to 20 a week over the last 4 weeks (28 in the 12 weeks before). 3 of 5 licensed users are active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The most recent tickets, #44190 (PPK) and #44191 (PIT forms), were opened on 2026-08-12 and 2026-08-13. Both were closed within days. The model gives a 6% chance of notice in the next 90 days. Renewal is on 2027-06-17, with a 9% price list change.",
+    "sources": [
+     "#44190",
+     "#44191",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00778",
+    "quote": "Testujemy równolegle drugi system płacowy.",
+    "meaning": "We are testing a second payroll system in parallel.",
+    "why_it_matters": "This is the only client statement about another tool, and it is the main reason for the score drop. It came from the chief accountant."
+   },
+   {
+    "source": "#44188",
+    "quote": "Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac.",
+    "meaning": "After three failed password attempts the account is locked, and today we have to approve the payroll.",
+    "why_it_matters": "The lock came right before a payroll approval. The client sent a reminder on 2026-07-16 asking for a first response, so the CSM should know how this was resolved."
+   },
+   {
+    "source": "#44189",
+    "quote": "Tworzymy nowy dział i chcemy przenieść do niego część osób od początku lipca.",
+    "meaning": "We are creating a new department and want to move some people into it from the start of July.",
+    "why_it_matters": "This points to a change in the company's structure. It also had a reminder asking for a first response."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and what is changing in the company, for example the new department and the seasonal employees?",
+   "What is the status of the test of the second payroll system, and what decision is planned and when?",
+   "Who else should be involved in decisions about the payroll tool, and when could we speak with them?"
+  ],
+  "playbook_note": "The Check-in call fits because there are several small signals and none dominates. These are the mention of another tool, 2 reminders, and fewer logins. Payroll runs are on time, so there is no acute problem. The playbook also adds a call with the decision-maker.",
+  "avoid": [
+   "Do not treat the second-system test as a decision to leave. The data does not show the outcome.",
+   "Do not open with the 9% price list change or the renewal. Start with the last payroll and the company's plans."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12106,
+  "output_tokens": 2074,
+  "cost_usd": 0.062338899999999996,
+  "latency_s": 14.228889667021576,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

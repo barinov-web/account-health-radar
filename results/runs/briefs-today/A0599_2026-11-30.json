@@ -1,0 +1,243 @@
+{
+ "key": "A0599_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0599",
+   "name": "Lumoris Handel S.A.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Szczecin",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2019-06-29",
+   "ARR, PLN": 2900,
+   "employees on payroll": 17,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.3.",
+     "sources": []
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-06-29",
+   "days left": 211,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0599-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0599-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#63147",
+    "opened": "2026-10-01",
+    "closed": "2026-10-02",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#63148",
+    "opened": "2026-10-01",
+    "closed": "2026-10-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Plik JPK dla księgowości niepoprawny. Zestawienie przekazywane do księgowości zawiera niekompletne dane o wynagrodzeniach za wrzesień. Chcemy je wygenerować od nowa.",
+    "reminders": []
+   },
+   {
+    "id": "#63149",
+    "opened": "2026-11-11",
+    "closed": "2026-11-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": [
+     {
+      "date": "2026-11-14",
+      "text": "Czy możemy prosić o status zgłoszenia #63149? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 7. dnia miesiąca."
+     }
+    ]
+   },
+   {
+    "id": "#63150",
+    "opened": "2026-11-28",
+    "closed": "2026-11-29",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Kalendarz nieobecności nie pokazuje urlopów. Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad, choć są w kartach pracowników.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04324",
+    "date": "2026-08-07",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Gdyby ktoś pytał o opinię, chętnie ją wystawię, bo rozwiązanie zdaje u nas egzamin."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/012736",
+    "due": "2026-11-15",
+    "paid": "2026-11-25",
+    "amount, PLN": 252.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Lumoris Handel is At-risk (health 70.0, a 7% chance of notice in the next 90 days), mainly because of 3 tickets on payroll days in the last 60 days, while the last three payroll runs were clean.",
+  "situation": [
+   {
+    "text": "The score loses 24.0 points for tickets on payroll days (25th to 5th): 3 in the last 60 days, against a normal 0.3 for this client. It loses another 6.0 points because the client is served through an accounting office. The data does not list which tickets count as payroll-day tickets.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The August, September and October runs were on time, with 0 corrections after the run and the ZUS declaration accepted each time.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Four tickets in recent months, none escalated. #63147 (HR data edits not saving) and #63148 (incomplete JPK data for September salaries) were opened 2026-10-01 and closed by 2026-10-03. #63150 (approved leaves missing from the November calendar) was opened 2026-11-28 and closed 2026-11-29.",
+    "sources": [
+     "#63147",
+     "#63148",
+     "#63150"
+    ]
+   },
+   {
+    "text": "Ticket #63149, a how-to question about a labour cost report by department, was opened 2026-11-11 and closed 2026-11-18. The client sent a reminder on 2026-11-14, saying they had already asked twice and that the payroll must be ready by the 7th day of the month.",
+    "sources": [
+     "#63149"
+    ]
+   },
+   {
+    "text": "Invoice FV/012736 for 252.0 PLN was due 2026-11-15 and paid 2026-11-25. On 2026-08-07 the HR and payroll lead wrote that they would give a positive opinion if asked. Renewal is 2027-06-29, with a 9% price list change.",
+    "sources": [
+     "FV/012736",
+     "M04324",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#63149",
+    "quote": "Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "meaning": "Is there a ready-made report, or do we have to build it ourselves?",
+    "why_it_matters": "The client needs cost-by-department data for payroll. The ticket then took from 2026-11-11 to 2026-11-18 to close, and the client chased it."
+   },
+   {
+    "source": "#63150",
+    "quote": "Zatwierdzone urlopy zespołu nie wyświetlają się w widoku kalendarza za listopad",
+    "meaning": "The team's approved leaves do not show in the November calendar view.",
+    "why_it_matters": "Leave is the only module the client pays for. This ticket was opened 2026-11-28, right in the payroll-day window."
+   },
+   {
+    "source": "M04324",
+    "quote": "Gdyby ktoś pytał o opinię, chętnie ją wystawię",
+    "meaning": "If anyone asks for a reference, I will gladly give one.",
+    "why_it_matters": "The HR and payroll lead offered a positive opinion on 2026-08-07. Check whether that still holds after the autumn tickets."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the HR data edits, the JPK file and the leave calendar, and is each fix working for you now?",
+   "Who handles payroll days on your side and at the accounting office, and who should we contact if something goes wrong before the 7th?",
+   "What do you need before the next payroll, for example the labour cost report by department, so that it is ready on time?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets are piling up on payroll days (3 in 60 days against a normal 0.3), which is the playbook's trigger. The payroll runs themselves had no corrections and no ZUS rejections, so the focus is on support around payroll days, not on run quality.",
+  "avoid": [
+   "Do not open with renewal or the 9% price list change. The data does not show that the client has raised either.",
+   "Do not tell the client that payroll runs are the problem. The last three runs were on time, with no corrections and accepted ZUS declarations."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11325,
+  "output_tokens": 2413,
+  "cost_usd": 0.06260489999999999,
+  "latency_s": 16.526725583011284,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

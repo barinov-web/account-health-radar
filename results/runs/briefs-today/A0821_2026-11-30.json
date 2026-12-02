@@ -1,0 +1,377 @@
+{
+ "key": "A0821_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0821",
+   "name": "Fenandex IT sp. z o.o.",
+   "size": "large",
+   "sector": "IT & business services",
+   "city": "Bydgoszcz",
+   "plan": "Enterprise",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2023-09-05",
+   "ARR, PLN": 18200,
+   "employees on payroll": 278,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 12.0,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.7.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "3 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M06010"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-09-05",
+   "days left": 279,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0821-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0821-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#71247",
+    "opened": "2026-08-23",
+    "closed": "2026-08-28",
+    "category": "bug",
+    "escalated": true,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": [
+     {
+      "date": "2026-08-26",
+      "text": "Wracamy do zgłoszenia #71247, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#71248",
+    "opened": "2026-09-05",
+    "closed": "2026-09-09",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 18 200 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": [
+     {
+      "date": "2026-09-08",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za sierpień. Prosimy o pilną odpowiedź w sprawie #71248."
+     }
+    ]
+   },
+   {
+    "id": "#71249",
+    "opened": "2026-09-20",
+    "closed": "2026-09-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#71250",
+    "opened": "2026-09-29",
+    "closed": "2026-10-01",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#71251",
+    "opened": "2026-10-01",
+    "closed": "2026-10-07",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop wypoczynkowy po zmianie stażu. Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni, a według świadectw powinien być wyższy.",
+    "reminders": [
+     {
+      "date": "2026-10-05",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #71251."
+     }
+    ]
+   },
+   {
+    "id": "#71252",
+    "opened": "2026-10-16",
+    "closed": "2026-10-20",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   },
+   {
+    "id": "#71253",
+    "opened": "2026-10-27",
+    "closed": "2026-10-28",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#71254",
+    "opened": "2026-10-31",
+    "closed": "2026-11-04",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 18 300 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": [
+     {
+      "date": "2026-11-03",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik. Prosimy o pilną odpowiedź w sprawie #71254."
+     }
+    ]
+   },
+   {
+    "id": "#71256",
+    "opened": "2026-11-04",
+    "closed": "2026-11-08",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": [
+     {
+      "date": "2026-11-07",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#71255",
+    "opened": "2026-11-04",
+    "closed": "2026-11-10",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#71257",
+    "opened": "2026-11-06",
+    "closed": "2026-11-07",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 10% w części składki chorobowej. Prosimy o analizę. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#71258",
+    "opened": "2026-11-21",
+    "closed": "2026-11-24",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06014",
+    "date": "2026-09-08",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M06010",
+    "date": "2026-09-09",
+    "kind": "e-mail",
+    "from": "chief accountant",
+    "topics": [
+     "price"
+    ],
+    "text": "Wolelibyśmy płacić mniej za pracownika, bo koszty stałe muszą spaść."
+   },
+   {
+    "id": "M06006",
+    "date": "2026-11-12",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Rozmówca przekazał, że zespół chętnie korzysta z portalu dla pracowników."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Fenandex IT is At-risk (health 64.0) because support requests keep coming back and the client keeps chasing answers, though payroll itself runs on time.",
+  "situation": [
+   {
+    "text": "Health score is 64.0, status At-risk, with a 12% chance of notice in the next 90 days. Main reasons: 5 tickets on payroll days in the last 60 days (normal for this client is 1.7) and 3 reminders from the client in the last 60 days. Price came up once in messages.",
+    "sources": [
+     "score",
+     "M06010"
+    ]
+   },
+   {
+    "text": "The same problems came back. A PPK rounding difference was reported twice: 18 200 zł in #71248 and 18 300 zł in #71254. Users being logged out after a few minutes during payroll work was reported in #71249 and again in #71252. The data does not show why they returned.",
+    "sources": [
+     "#71248",
+     "#71254",
+     "#71249",
+     "#71252"
+    ]
+   },
+   {
+    "text": "The client chased answers several times. #71247 (a bug, escalated) got a reminder asking for a first reply. #71248, #71251 and #71254 got reminders saying the lack of an answer blocked their payroll settlement work. In #71256 they asked to pass the matter to a decision-maker; it was closed on 2026-11-08, and the data does not show what the fix was.",
+    "sources": [
+     "#71247",
+     "#71248",
+     "#71251",
+     "#71254",
+     "#71256"
+    ]
+   },
+   {
+    "text": "Payroll delivery is fine: the runs for 2026-07 to 2026-10 were on time, with 0 corrections and ZUS declarations accepted. There are no late invoices. The latest tickets, #71257 (ZUS contribution mismatch) and #71258 (organisation structure sync), are closed.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#71257",
+     "#71258"
+    ]
+   },
+   {
+    "text": "On the business side, the chief accountant wrote on 2026-09-09 that they would prefer to pay less per employee. The renewal is on 2027-09-05 (279 days left) and a price list change of 9% applies. The HR and payroll lead gave NPS 10 on 2026-09-08, and a call note from 2026-11-12 says the team uses the employee portal.",
+    "sources": [
+     "M06010",
+     "M06014",
+     "M06006",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#71256",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and nobody has contacted us since.",
+    "why_it_matters": "Shows the client had no reply on a data-visibility issue and asked for a decision-maker, which is the exact pattern the playbook addresses."
+   },
+   {
+    "source": "M06010",
+    "quote": "Wolelibyśmy płacić mniej za pracownika, bo koszty stałe muszą spaść.",
+    "meaning": "We would prefer to pay less per employee, because fixed costs have to go down.",
+    "why_it_matters": "Price is the only topic in recent messages, and a 9% price list change applies at renewal."
+   },
+   {
+    "source": "M06014",
+    "quote": "Chciałabym polecić Was naszej spółce siostrzanej.",
+    "meaning": "I would like to recommend you to our sister company.",
+    "why_it_matters": "The HR and payroll lead is open to a referral, which is a strength to build on once support is stable."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the recent issues (PPK rounding, logouts during payroll work, manager data visibility) do you still see today, and what happens on your side when they occur?",
+   "How do you plan your next payroll run, and what would you need from us before it so you get answers in time?",
+   "Who should be your single contact for support issues, and who decides on topics like the price and the renewal?"
+  ],
+  "playbook_note": "Support recovery fits because the client repeated the same requests (PPK rounding twice, logouts twice) and sent reminders on #71247, #71248, #71251, #71254 and #71256, including a request to involve a decision-maker. The playbook adds no separate decision-maker call.",
+  "avoid": [
+   "Do not say the repeated issues are fixed or promise dates before the support lead confirms the status and an owner for each.",
+   "Do not discuss price concessions or the 9% price list change as a decision; the call is about support, and the data shows no pricing mandate."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13183,
+  "output_tokens": 2523,
+  "cost_usd": 0.0711369,
+  "latency_s": 18.551098499970976,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

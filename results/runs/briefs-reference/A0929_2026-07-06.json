@@ -1,0 +1,319 @@
+{
+ "key": "A0929_2026-07-06",
+ "facts": {
+  "date of the call": "2026-07-06",
+  "account": {
+   "id": "A0929",
+   "name": "Zelardor Logistyka sp. z o.o.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2022-09-18",
+   "ARR, PLN": 2900,
+   "employees on payroll": 18,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 16,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), slow support (1).",
+     "sources": [
+      "M06815",
+      "M06813"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#74985"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 4.6,
+     "fact": "Renewal on 2026-09-18, in 74 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -0.7,
+     "fact": "Growth: employees +6% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-09-18",
+   "days left": 74,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": true
+  },
+  "contacts": [
+   {
+    "id": "A0929-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0929-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#74983",
+    "opened": "2026-04-05",
+    "closed": "2026-04-09",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Błąd w raporcie ZUS RCA. Raport imienny dla jednego pracownika zawiera zły kod tytułu ubezpieczenia. Chcemy go poprawić przed terminem, czyli do 15. dnia miesiąca.",
+    "reminders": [
+     {
+      "date": "2026-04-08",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #74983: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#74984",
+    "opened": "2026-04-08",
+    "closed": "2026-04-14",
+    "category": "data import",
+    "escalated": false,
+    "text": "Nie można wgrać listy przelewów do banku. Przy eksporcie przelewów do banku program tworzy pusty plik, choć lista płac jest zatwierdzona. Prosimy o pomoc przed wypłatą 5. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#74985",
+    "opened": "2026-05-17",
+    "closed": "2026-05-26",
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 17 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": [
+     {
+      "date": "2026-05-21",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#74986",
+    "opened": "2026-06-17",
+    "closed": "2026-06-24",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#74987",
+    "opened": "2026-07-03",
+    "closed": "2026-07-05",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06817",
+    "date": "2026-03-18",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 9
+   },
+   {
+    "id": "M06812",
+    "date": "2026-04-07",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Przed sezonem PIT-11 chcielibyśmy odświeżyć wiedzę całego zespołu."
+   },
+   {
+    "id": "M06813",
+    "date": "2026-04-29",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą, bo dotąd cisza."
+   },
+   {
+    "id": "M06814",
+    "date": "2026-05-18",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Czy pensje najniżej opłacanych osób zostaną automatycznie dostosowane do nowych przepisów?"
+   },
+   {
+    "id": "M06815",
+    "date": "2026-06-30",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "another tool"
+    ],
+    "text": "Wybieramy między Wami a innym programem, więc proszę o wskazanie Waszych mocnych stron."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Zelardor Logistyka is At-risk (health 60.1): on 2026-06-30 the client wrote that it is choosing between us and another program, after several support requests that went unanswered for days.",
+  "situation": [
+   {
+    "text": "On 2026-06-30 the HR and payroll lead wrote that they are choosing between us and another program and asked for our strengths. The score gives a 16% chance of notice in the next 90 days.",
+    "sources": [
+     "M06815",
+     "score"
+    ]
+   },
+   {
+    "text": "Support is the repeated problem. On 2026-04-29 the client asked for a person who will actually handle their case. Ticket #74985 was escalated, and on 2026-05-21 the client wrote that nobody had replied and asked to pass the case to a decision-maker. On 2026-04-08 a reminder on #74983 said they were still waiting for a first reaction.",
+    "sources": [
+     "M06813",
+     "#74985",
+     "#74983"
+    ]
+   },
+   {
+    "text": "The newest ticket, #74987 (absence file import, no error message), was opened on 2026-07-03 and closed on 2026-07-05. The data does not show whether the absences now appear in the employee calendars. Ticket #74986 (payslip e-mails not sent for the last two months) was closed on 2026-06-24.",
+    "sources": [
+     "#74987",
+     "#74986"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-09-18, in 74 days, with a 9% price list change. The client is on the Start plan with ARR of 2900 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The payroll itself works. All four recent runs were on time, with 0 corrections and accepted ZUS declarations. The HR lead gave NPS 9 on 2026-03-18, and employees grew by 6% in 13 weeks. Both the HR lead and the owner are known contacts.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "M06817",
+     "score",
+     "A0929-C1",
+     "A0929-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06815",
+    "quote": "Wybieramy między Wami a innym programem, więc proszę o wskazanie Waszych mocnych stron.",
+    "meaning": "We are choosing between you and another program, so please point out your strengths.",
+    "why_it_matters": "This is an active comparison with a competitor, 74 days before renewal. Their request is concrete: our strengths."
+   },
+   {
+    "source": "M06813",
+    "quote": "Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą",
+    "meaning": "I would like to talk to someone who will actually take care of our case.",
+    "why_it_matters": "The client wants one named person who owns the issue. This matches the playbook step of giving one direct contact."
+   },
+   {
+    "source": "#74985",
+    "quote": "Prosimy o przekazanie sprawy osobie decyzyjnej.",
+    "meaning": "Please pass the case to a decision-maker.",
+    "why_it_matters": "The client already asked for escalation once. Show on the call what has changed since then."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which criteria will you use to choose between us and the other program, and what is the timeline for the decision?",
+   "Which of the recent support cases are still open or only partly solved on your side, for example the absence import from 2026-07-03?",
+   "Who besides you takes part in the decision, and could we include the owner in a follow-up call?"
+  ],
+  "playbook_note": "Support recovery fits because the tickets have escalations and reminders from the client (#74985, #74983), and the client wrote about slow support (M06813). The playbook also adds a call with the decision-maker. The client is comparing us with another program, and the owner is a known contact.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. Start with the open support issues and the client's comparison.",
+   "Do not promise a resolution time or a named support contact before the support lead confirms the status and an owner for each open ticket."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12191,
+  "output_tokens": 2128,
+  "cost_usd": 0.0632189,
+  "latency_s": 15.031827666971367,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

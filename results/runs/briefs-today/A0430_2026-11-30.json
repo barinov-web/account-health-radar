@@ -1,0 +1,288 @@
+{
+ "key": "A0430_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0430",
+   "name": "Solildor Zakłady sp. z o.o.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [],
+   "client since": "2019-02-02",
+   "ARR, PLN": 3800,
+   "employees on payroll": 26,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 57.7,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 18,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 22.5,
+     "fact": "1 login a week in the last 4 weeks (the 12 weeks before: 4); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (2).",
+     "sources": [
+      "M03076",
+      "M03078"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.7,
+     "fact": "Renewal on 2027-02-02, in 64 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-02",
+   "days left": 64,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0430-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0430-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#56663",
+    "opened": "2026-09-04",
+    "closed": "2026-09-11",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": []
+   },
+   {
+    "id": "#56664",
+    "opened": "2026-09-05",
+    "closed": "2026-09-18",
+    "category": "data import",
+    "escalated": true,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 2 800 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": [
+     {
+      "date": "2026-09-13",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #56664: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#56665",
+    "opened": "2026-10-11",
+    "closed": "2026-10-19",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zaliczki podatkowe niezgodne z PIT-4R. Suma zaliczek z listy płac nie zgadza się z danymi w PIT-4R o 2 800 zł. Chcemy ustalić, które miesiące wpływają na różnicę.",
+    "reminders": [
+     {
+      "date": "2026-10-14",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #56665."
+     }
+    ]
+   },
+   {
+    "id": "#56666",
+    "opened": "2026-11-05",
+    "closed": "2026-11-23",
+    "category": "bug",
+    "escalated": false,
+    "text": "Komunikat o błędzie przy otwarciu zestawienia. Przy wejściu w zestawienie kosztów pojawia się okno z kodem błędu i trzeba się wylogować. Zgłaszamy to po raz pierwszy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03080",
+    "date": "2026-09-11",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   },
+   {
+    "id": "M03076",
+    "date": "2026-09-15",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą, bo dotąd cisza. Jak ująć potrącenie z wynagrodzenia na rzecz komornika? Pytam, bo pierwszy raz mamy taki przypadek."
+   },
+   {
+    "id": "M03077",
+    "date": "2026-10-13",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Księgowa pyta, czy musimy robić coś samodzielnie przy zmianach, które weszły z początkiem 2026 roku. Czy mogę zmniejszyć liczbę kolumn w zestawieniu list płac, żeby mieściło się na jednej stronie?"
+   },
+   {
+    "id": "M03078",
+    "date": "2026-11-07",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Wsparcie techniczne odpowiada zbyt wolno jak na potrzeby działu płac."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Solildor Zakłady is At-risk (health 57.7): product use has dropped and the client has twice written that support is slow, with renewal on 2027-02-02.",
+  "situation": [
+   {
+    "text": "Health score is 57.7 (At-risk), with an 18% chance of notice in the next 90 days. The biggest loss is logins: 1 login a week in the last 4 weeks, against 4 in the 12 weeks before. Only 0.5 of 1 licensed user is active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Support is the main complaint. The HR and payroll lead wrote about slow support on 2026-09-15 and again on 2026-11-07. Four tickets were opened between 2026-09-04 and 2026-11-05. Two were escalated (#56663 on e-ZLA, #56664 on a data import).",
+    "sources": [
+     "M03076",
+     "M03078",
+     "#56663",
+     "#56664",
+     "#56665",
+     "#56666"
+    ]
+   },
+   {
+    "text": "Reminders on two tickets show the client waited for a reply. On #56664 (reminder 2026-09-13) they wrote they were still waiting for a first reaction. On #56665 (reminder 2026-10-14) they wrote that the missing answer blocked the September settlement. #56666, a bug in the cost report, was open from 2026-11-05 to 2026-11-23.",
+    "sources": [
+     "#56664",
+     "#56665",
+     "#56666"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-02-02, in 64 days, with a 9% price list change. No meetings were held in the last 12 months. The client has been with us since 2019-02-02, and the plan is Start with ARR of 3800 PLN.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The service itself runs fine. Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections and ZUS declarations accepted. The HR and payroll lead gave an NPS of 10 on 2026-09-11. Two questions are in messages (a garnishment entry on 2026-09-15 and 2026 law changes on 2026-10-13). The data does not show whether they were answered.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "M03080",
+     "M03076",
+     "M03077"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M03078",
+    "quote": "Wsparcie techniczne odpowiada zbyt wolno jak na potrzeby działu płac.",
+    "meaning": "Technical support answers too slowly for the needs of the payroll department.",
+    "why_it_matters": "This is the client's latest written statement (2026-11-07). It is the second message on slow support, so it is the first thing to address."
+   },
+   {
+    "source": "M03076",
+    "quote": "Chciałbym rozmawiać z kimś, kto faktycznie zajmie się naszą sprawą, bo dotąd cisza.",
+    "meaning": "I would like to talk to someone who will actually take care of our case, because so far there has been silence.",
+    "why_it_matters": "The client asks for one person who owns the case. It fits the ticket reminders about waiting for a reply."
+   },
+   {
+    "source": "M03077",
+    "quote": "Księgowa pyta, czy musimy robić coś samodzielnie przy zmianach, które weszły z początkiem 2026 roku.",
+    "meaning": "The accountant asks whether we must do anything ourselves about the changes that took effect at the start of 2026.",
+    "why_it_matters": "This is an open question about how to use the product. The data does not show an answer."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the recent support cases (#56663, #56664, #56665, #56666) still affect your payroll work, and what is still not solved?",
+   "Who in your company uses the system day to day, and what has changed in the last month in how often you log in?",
+   "What do you need to decide before the renewal on 2027-02-02, and who takes part in that decision?"
+  ],
+  "playbook_note": "The Adoption plan fits because the account has few active users: 1 licensed user, with 0.5 of 1 active per week and logins down to 1 a week. The client pays for no modules, so skip the step about setting up unused modules. Use the first and third steps: find which onboarding steps are open, then agree two goals for the next 30 days and check them in the product data.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal terms before the open support issues are discussed.",
+   "Do not offer extra modules or a wider setup. The client pays for no modules, and the data shows no request for them."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11928,
+  "output_tokens": 2614,
+  "cost_usd": 0.0670269,
+  "latency_s": 18.75682087498717,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

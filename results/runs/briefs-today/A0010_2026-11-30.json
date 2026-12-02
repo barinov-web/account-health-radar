@@ -1,0 +1,276 @@
+{
+ "key": "A0010_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0010",
+   "name": "Saravel Partners sp. k.",
+   "size": "mid",
+   "sector": "Professional services",
+   "city": "Olsztyn",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files"
+   ],
+   "client since": "2021-07-16",
+   "ARR, PLN": 10300,
+   "employees on payroll": 118,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 14.4,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "1 escalated in the last 60 days; 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#40507"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-07-16",
+   "days left": 228,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0010-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0010-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#40504",
+    "opened": "2026-08-13",
+    "closed": "2026-08-17",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić? Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#40505",
+    "opened": "2026-08-25",
+    "closed": "2026-08-28",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#40506",
+    "opened": "2026-09-29",
+    "closed": "2026-10-01",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#40507",
+    "opened": "2026-10-01",
+    "closed": "2026-10-06",
+    "category": "PPK",
+    "escalated": true,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": [
+     {
+      "date": "2026-10-04",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#40508",
+    "opened": "2026-10-12",
+    "closed": "2026-10-18",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#40509",
+    "opened": "2026-11-04",
+    "closed": "2026-11-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#40510",
+    "opened": "2026-11-26",
+    "closed": "2026-11-27",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za listopad.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00072",
+    "date": "2026-11-22",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Główna księgowa powiedziała, że zespół korzysta tylko z części funkcji, bo nikt ich nie wdrożył."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Saravel Partners is At-risk (health score 73.6) because of 3 tickets on payroll days and one escalated ticket with a client reminder; payroll runs themselves have been on time.",
+  "situation": [
+   {
+    "text": "Health score is 73.6, status At-risk, with a 6% chance of notice in the next 90 days. Points were lost for tickets on payroll days (3 in the last 60 days; normal for this client is 0.7) and for slow tickets (1 escalated, 1 client reminder in the last 60 days).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The slow ticket is #40507 (PPK re-enrolment after four years), opened 2026-10-01 and closed 2026-10-06. It was escalated. On 2026-10-04 the client sent a reminder asking to pass the case to a decision-maker.",
+    "sources": [
+     "#40507"
+    ]
+   },
+   {
+    "text": "The latest ticket, #40510, is a payroll calculation issue: Sunday work allowances were not calculated for shop employees on November payslips. It was opened 2026-11-26 and closed 2026-11-27.",
+    "sources": [
+     "#40510"
+    ]
+   },
+   {
+    "text": "Payroll runs for July to October 2026 were all on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The problems are in support, not in the payroll runs.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "In the call note of 2026-11-22 the chief accountant said the team uses only part of the functions because nobody set them up. Recent tickets are mostly how-to questions (leave settlement period, care allowance, cost report by department). The renewal is on 2027-07-16 and the price list changes by 9%.",
+    "sources": [
+     "M00072",
+     "#40505",
+     "#40508",
+     "#40509",
+     "A0010-C2",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#40507",
+    "quote": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał.",
+    "meaning": "We reported this problem a few days ago and nobody has responded so far.",
+    "why_it_matters": "The client says the escalated PPK ticket had no response for days. This is the reason the support recovery playbook applies."
+   },
+   {
+    "source": "#40507",
+    "quote": "Prosimy o przekazanie sprawy osobie decyzyjnej.",
+    "meaning": "Please pass the case to a decision-maker.",
+    "why_it_matters": "The client asked for a higher-level owner on the ticket. They may expect a clear owner and one contact now."
+   },
+   {
+    "source": "M00072",
+    "quote": "Główna księgowa powiedziała, że zespół korzysta tylko z części funkcji, bo nikt ich nie wdrożył.",
+    "meaning": "The chief accountant said the team uses only some functions because nobody set them up.",
+    "why_it_matters": "It points to a gap in setup and training that may link to the how-to tickets. The data does not show what was planned."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which tickets or payroll topics are still open for your team today, and who on your side is waiting for an answer?",
+   "After the Sunday allowance issue in the November payroll (#40510), has everything been corrected on the payslips, and what do you need before the next payroll run?",
+   "Which functions would your team like to set up first, and who should take part in that training?"
+  ],
+  "playbook_note": "Support recovery fits because the account lost points for tickets on payroll days and for an escalated ticket with a client reminder (#40507). The client asked for a decision-maker and said nobody responded. Payroll runs are fine, so the work is about support follow-up and one clear contact.",
+  "avoid": [
+   "Do not promise fixes or dates before the support lead confirms the status and owner of every open ticket.",
+   "Do not start with the renewal or the 9% price list change; the call is about support recovery."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11881,
+  "output_tokens": 1388,
+  "cost_usd": 0.0545789,
+  "latency_s": 11.488209125003777,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "summary": {
+  "drafts": 8,
+  "numbers": 218,
+  "numbers_found_in_data": 217,
+  "numbers_share": 0.9954,
+  "drafts_passed_all_checks": 7,
+  "cost_usd_per_draft": 0.0129
+ },
+ "rows": [
+  {
+   "account_id": "A0073",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 24,
+    "numbers_found": 24,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9717,
+    "output_tokens": 1007,
+    "cost_usd": 0.011045500000000001,
+    "latency_s": 8.138857792015187,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A0083",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 25,
+    "numbers_found": 25,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9643,
+    "output_tokens": 1527,
+    "cost_usd": 0.0162381,
+    "latency_s": 12.486757749982644,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A0205",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 28,
+    "numbers_found": 27,
+    "numbers_missing": [
+     "5"
+    ],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": false
+   },
+   "usage": {
+    "input_tokens": 9616,
+    "output_tokens": 1106,
+    "cost_usd": 0.0120254,
+    "latency_s": 9.05074150004657,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A0228",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 32,
+    "numbers_found": 32,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9619,
+    "output_tokens": 1382,
+    "cost_usd": 0.014785699999999999,
+    "latency_s": 10.239749000000302,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A1205",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 26,
+    "numbers_found": 26,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9610,
+    "output_tokens": 956,
+    "cost_usd": 0.0105248,
+    "latency_s": 7.5750688330153935,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A0199",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 30,
+    "numbers_found": 30,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9671,
+    "output_tokens": 1381,
+    "cost_usd": 0.014780900000000001,
+    "latency_s": 12.069703083019704,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A1245",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 25,
+    "numbers_found": 25,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9676,
+    "output_tokens": 1047,
+    "cost_usd": 0.011441400000000001,
+    "latency_s": 8.872836750000715,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  },
+  {
+   "account_id": "A0186",
+   "date": "2026-11-30",
+   "check": {
+    "numbers": 28,
+    "numbers_found": 28,
+    "numbers_missing": [],
+    "unknown_rows": [],
+    "emotion_words": [],
+    "code_words": [],
+    "passed": true
+   },
+   "usage": {
+    "input_tokens": 9617,
+    "output_tokens": 1174,
+    "cost_usd": 0.0127055,
+    "latency_s": 9.847433958027977,
+    "extra": {
+     "models": [
+      "claude-sonnet-5-5"
+     ]
+    }
+   }
+  }
+ ]
+}

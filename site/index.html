@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account Health Radar</title>
+<meta name="description" content="Early churn warnings with reasons for a B2B SaaS Customer Success team: transparent health score, tested on the future, pre-call briefs with checked quotes, QBR drafts, playbooks and HubSpot fields. Demo with a fictional company and synthetic data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".55"/><path d="M12 12 18.5 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16.2" cy="15.6" r="1.8" fill="currentColor"/></svg>
+      <span>Account Health Radar</span>
+    </a>
+    <nav id="nav">
+      <a href="#/" data-nav="dash">Accounts</a>
+      <a href="#/digest" data-nav="digest">Weekly digest</a>
+      <a href="#/qbr" data-nav="qbr">QBR drafts</a>
+      <a href="#/cases" data-nav="cases">Seen in advance?</a>
+      <a href="#/quality" data-nav="quality">Quality</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Loading…</p></main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<footer class="foot">
+  <div>Demo scenario: fictional company (Płacolot), synthetic data. Built by Dmytro Barinov with AI coding agents. <a href="https://github.com/barinov-web/account-health-radar">Source on GitHub</a></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

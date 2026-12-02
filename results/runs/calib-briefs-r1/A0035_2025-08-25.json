@@ -1,0 +1,228 @@
+{
+ "key": "A0035_2025-08-25",
+ "facts": {
+  "as_of": "2025-08-25",
+  "account": {
+   "id": "A0035",
+   "name": "Davormon Przetwórnia sp. z o.o.",
+   "segment": "small",
+   "sector": "agriculture",
+   "city": "Częstochowa",
+   "plan": "Start",
+   "licensed_users": 2,
+   "modules_paid": [
+    "leave"
+   ],
+   "customer_since": "2022-12-22",
+   "arr_pln": 6500,
+   "employees_on_payroll": 63,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 60.5,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 15,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points_lost": 24.0,
+     "fact": "Topics in the last 90 days of messages: another tool (1), moving payroll to an accounting office (1).",
+     "sources": [
+      "M00263",
+      "M00263"
+     ]
+    },
+    {
+     "label": "Active users",
+     "points_lost": 12.4,
+     "fact": "5 logins a week in the last 4 weeks (the 12 weeks before: 10); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points_lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points_lost": -1.4,
+     "fact": "Growth: employees +7% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-12-22",
+   "days_left": 119,
+   "price_change_pct": 0
+  },
+  "playbook": {
+   "id": "adoption_plan",
+   "title": "Adoption plan",
+   "when": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "urgent_decision_maker_call": true
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#41661",
+    "opened": "2025-07-22",
+    "closed": "2025-07-26",
+    "category": "integration",
+    "escalated": false,
+    "text": "Błędne konta księgowe w eksporcie. Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4. Prosimy o pomoc z mapowaniem.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00263",
+    "date": "2025-07-23",
+    "kind": "email",
+    "from": "owner",
+    "topics": [
+     "another tool",
+     "moving payroll to an accounting office"
+    ],
+    "text": "Nasza księgowa zasugerowała, żeby płace prowadziło biuro rachunkowe we własnym programie."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run_date": "2025-04-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run_date": "2025-05-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-06",
+    "period": "2025-06",
+    "run_date": "2025-06-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-07",
+    "period": "2025-07",
+    "run_date": "2025-07-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/000765",
+    "due": "2025-06-15",
+    "paid": "2025-06-16",
+    "amount_pln": 657.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Davormon is At-risk (health 60.5): the owner wrote on 2025-07-23 that their accountant suggested an accounting office run payroll in its own software, and only 1.2 of 2 licensed users are active per week.",
+  "situation": [
+   {
+    "text": "Health score is 60.5, band At-risk, with a 15% chance of notice in 90 days. The renewal date is 2025-12-22, 119 days left, price change 0%. ARR is 6500 PLN on the Start plan.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2025-07-23 the owner emailed that their accountant suggested an accounting office run payroll in its own program. This is the only message in the data, and it cost 24.0 score points. The data does not show whether any decision was made.",
+    "sources": [
+     "M00263",
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is down: 5 logins a week in the last 4 weeks, against 10 in the 12 weeks before. 1.2 of 2 licensed users are active per week. The only paid module is leave. The data does not show whether it is used.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #41661 (integration) was opened on 2025-07-22 and closed on 2025-07-26. The accounting export put salary costs on the wrong account in team 4, and the client asked for help with mapping. This was one day before the owner's email. The data does not link the two.",
+    "sources": [
+     "#41661",
+     "M00263"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2025-04 to 2025-07 were all on_time, with 0 corrections and ZUS accepted. Invoice FV/000765 (657.0 PLN) was due 2025-06-15 and paid 2025-06-16. There are 0 meetings in the last 12 months. Employees grew +7% in 13 weeks, with 63 on payroll.",
+    "sources": [
+     "payroll:2025-04",
+     "payroll:2025-05",
+     "payroll:2025-06",
+     "payroll:2025-07",
+     "FV/000765",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00263",
+    "quote": "Nasza księgowa zasugerowała, żeby płace prowadziło biuro rachunkowe we własnym programie.",
+    "meaning": "Our accountant suggested that an accounting office should run payroll in its own program.",
+    "why_it_matters": "It is the only stated reason to leave in the data. It comes from the owner, and the accountant is an outside influence on the decision."
+   },
+   {
+    "source": "#41661",
+    "quote": "Eksport do księgowości przypisuje koszty wynagrodzeń do złego konta zespołu 4.",
+    "meaning": "The export to accounting assigns salary costs to the wrong team 4 account.",
+    "why_it_matters": "The export to accounting is the point where the accountant works with the product. The client asked for mapping help and the data does not show whether the fix worked."
+   }
+  ],
+  "questions_for_the_call": [
+   "What has been decided so far about having an accounting office run your payroll, and what is still open?",
+   "After ticket #41661, how is the export to accounting working for your accountant now?",
+   "Which parts of the product do you and your HR lead use each week, and which do you not use? How is the leave module used?"
+  ],
+  "playbook_note": "Adoption plan fits because few users are active (1.2 of 2 licensed, logins down from 10 to 5 a week) and the only paid module, leave, has no usage data in the JSON. The playbook marks a decision-maker call as urgent, and the owner is the one who wrote about moving payroll away.",
+  "avoid": [
+   "Do not assume the client has decided to leave. The data has one email and does not show a decision or its reason beyond the accountant's suggestion.",
+   "Do not open with the late invoice or a renewal price. The invoice was paid one day after the due date, and the price change is 0%."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10776,
+  "output_tokens": 1336,
+  "cost_usd": 0.05646,
+  "latency_s": 10.785300125018694,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

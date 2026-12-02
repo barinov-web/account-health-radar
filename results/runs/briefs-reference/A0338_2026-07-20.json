@@ -1,0 +1,252 @@
+{
+ "key": "A0338_2026-07-20",
+ "facts": {
+  "date of the call": "2026-07-20",
+  "account": {
+   "id": "A0338",
+   "name": "Fenuten Bud sp. k.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "employee portal"
+   ],
+   "client since": "2023-10-12",
+   "ARR, PLN": 2300,
+   "employees on payroll": 12,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 23.4,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 6); 0.5 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 2.8,
+     "fact": "Renewal on 2026-10-12, in 84 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -3.3,
+     "fact": "Growth: employees +9% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-10-12",
+   "days left": 84,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0338-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0338-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#53399",
+    "opened": "2026-03-26",
+    "closed": "2026-03-27",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": []
+   },
+   {
+    "id": "#53400",
+    "opened": "2026-04-09",
+    "closed": "2026-04-11",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zmiana adresu e-mail do logowania. Użytkownik zmienił skrzynkę służbową i nie ma dostępu do starej. Jak zmienić login, żeby zachować historię działań?",
+    "reminders": []
+   },
+   {
+    "id": "#53401",
+    "opened": "2026-05-25",
+    "closed": "2026-05-26",
+    "category": "bug",
+    "escalated": false,
+    "text": "Eksport do arkusza zawiesza przeglądarkę. Przy eksporcie zestawienia wynagrodzeń do pliku arkusza strona zawiesza się i trzeba ją odświeżyć. Plik się nie zapisuje.",
+    "reminders": []
+   },
+   {
+    "id": "#53402",
+    "opened": "2026-06-29",
+    "closed": "2026-06-30",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop wypoczynkowy po zmianie stażu. Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni, a według świadectw powinien być wyższy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02438",
+    "date": "2026-05-10",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "W kwietniu dostaliśmy dwie takie same faktury, proszę to wyjaśnić."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Fenuten Bud is At-risk (health 72.6) mainly because logins have dropped, with renewal on 2026-10-12, but payroll runs are clean and the chance of a notice is 6%.",
+  "situation": [
+   {
+    "text": "Logins fell to 2 a week in the last 4 weeks, against 6 in the 12 weeks before. Only 0.5 of 1 licensed user is active per week. This is the biggest cause of lost score points (23.4). The data does not show why usage dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-10-12, in 84 days, with a 9% price list change. No meetings were held with this client in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-03, 2026-04, 2026-05 and 2026-06 were all on time, with 0 corrections after the run and the ZUS declaration accepted each time. The core service works for them.",
+    "sources": [
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06"
+    ]
+   },
+   {
+    "text": "Support tickets since March were about the leave module (#53399, #53402), a login e-mail change (#53400) and a spreadsheet export bug (#53401). All were closed within days and none was escalated. The leave module is in use, but the plan lists only the employee portal as a paid module.",
+    "sources": [
+     "#53399",
+     "#53400",
+     "#53401",
+     "#53402"
+    ]
+   },
+   {
+    "text": "On 2026-05-10 the HR and payroll lead wrote that the client received two identical invoices in April and asked for an explanation. The data does not show whether this was answered. The client has 12 employees on payroll, and headcount grew +9% in 13 weeks.",
+    "sources": [
+     "M02438",
+     "score",
+     "A0338-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02438",
+    "quote": "W kwietniu dostaliśmy dwie takie same faktury, proszę to wyjaśnić.",
+    "meaning": "In April we received two identical invoices, please explain this.",
+    "why_it_matters": "A billing question from the HR and payroll lead. The data does not show whether it was resolved, and renewal with a price change is coming."
+   },
+   {
+    "source": "#53399",
+    "quote": "kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji",
+    "meaning": "the manager gets no notification and does not see the request to approve",
+    "why_it_matters": "It shows how the client uses the leave module. Confirm the fix still works, as this module is part of the adoption talk."
+   },
+   {
+    "source": "#53402",
+    "quote": "Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni",
+    "meaning": "After entering earlier employment periods, the employee's leave entitlement still shows 20 days.",
+    "why_it_matters": "It is the latest ticket, opened 2026-06-29 and closed 2026-06-30. Check whether the client is satisfied with the result."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who uses the system day to day now, and has that changed in the last 4 weeks?",
+   "Which parts of the service (payroll, leave module, employee portal) do you use today, and which would you like to use more?",
+   "Was the question about the two April invoices answered, and what do you need from us on billing before the renewal on 2026-10-12?"
+  ],
+  "playbook_note": "Adoption plan fits because activity is low: 0.5 of 1 licensed user is active per week and logins dropped to 2 a week. The client also pays for only one module, the employee portal, and the data does not show how much it is used.",
+  "avoid": [
+   "Do not guess why logins dropped. The data does not show a cause, so ask.",
+   "Do not open with the 9% price list change or the renewal. Clear the unanswered invoice question and agree on the usage goals first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11348,
+  "output_tokens": 1945,
+  "cost_usd": 0.058016899999999996,
+  "latency_s": 14.021482833020855,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "key": "A0364_2026-06-22",
+ "facts": {
+  "date of the call": "2026-06-22",
+  "account": {
+   "id": "A0364",
+   "name": "Wilapol Inwestycje S.A.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Białystok",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "leave"
+   ],
+   "client since": "2022-06-29",
+   "ARR, PLN": 2900,
+   "employees on payroll": 12,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.9,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: fewer employees (1).",
+     "sources": [
+      "M02621"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 9.4,
+     "fact": "6 logins a week in the last 4 weeks (the 12 weeks before: 11); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.5,
+     "fact": "Renewal on 2026-06-29, in 7 days, with a 9% price list change.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -3.3,
+     "fact": "Growth: employees +9% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-06-29",
+   "days left": 7,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Right-size the plan",
+   "when to use": "Fewer employees on the payroll or the client talks about lay-offs or closing a site.",
+   "steps": [
+    "Confirm the new headcount and plans for the year.",
+    "Prepare a plan option that fits the smaller team (with your manager's approval).",
+    "Show which modules still save them time at the new size."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0364-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0364-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#54369",
+    "opened": "2026-02-28",
+    "closed": "2026-03-01",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Wysyłka PIT-4R do urzędu skarbowego. Deklaracja roczna PIT-4R jest gotowa, ale przy wysyłce elektronicznej pojawia się błąd podpisu. Termin już minął, a deklaracja nadal nie jest wysłana.",
+    "reminders": []
+   },
+   {
+    "id": "#54370",
+    "opened": "2026-03-25",
+    "closed": "2026-03-27",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Pracownik zrezygnował z PPK. Mamy deklarację rezygnacji, a system nadal nalicza składkę. Jak wyłączyć PPK od następnej listy płac?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02624",
+    "date": "2026-03-15",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 7
+   },
+   {
+    "id": "M02621",
+    "date": "2026-06-04",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "fewer employees"
+    ],
+    "text": "Informuję, że zatrudnienie w naszej firmie spada z powodu zamknięcia filii."
+   },
+   {
+    "id": "M02622",
+    "date": "2026-06-21",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Dziękujemy za profesjonalne wsparcie przy ostatnim rozliczeniu."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-03-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-04-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/007765",
+    "due": "2026-05-15",
+    "paid": "2026-05-22",
+    "amount, PLN": 216.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Wilapol Inwestycje is At-risk with a health score of 70.9 and renews on 2026-06-29. The client wrote on 2026-06-04 that headcount is falling because a branch is closing.",
+  "situation": [
+   {
+    "text": "The HR and payroll lead wrote on 2026-06-04 that employment is falling because a branch is closing. This is the only message topic that cost points, 12.0 in the score. The data does not show how many people leave or when.",
+    "sources": [
+     "M02621",
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-06-29, in 7 days, with a 9% price list change. The account is on the Start plan with 2 licensed users and the leave module, at 2900 PLN ARR.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is lower. There were 6 logins a week in the last 4 weeks, against 11 in the 12 weeks before. On average 0.8 of 2 licensed users were active per week. No meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Delivery has been steady. The payrolls for 2026-02 to 2026-05 were all on time, with 0 corrections and accepted ZUS declarations. Invoice FV/007765 (216.0 PLN) was due 2026-05-15 and paid 2026-05-22.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "FV/007765"
+    ]
+   },
+   {
+    "text": "The score shows employees +9% in 13 weeks, which conflicts with the branch-closure message. The data does not show why. The two tickets this year (a PIT-4R sending error and a PPK opt-out) were both closed. The lead thanked support on 2026-06-21 and gave an NPS of 7 on 2026-03-15.",
+    "sources": [
+     "score",
+     "#54369",
+     "#54370",
+     "M02622",
+     "M02624"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M02621",
+    "quote": "zatrudnienie w naszej firmie spada z powodu zamknięcia filii",
+    "meaning": "Employment in our company is falling because of a branch closure.",
+    "why_it_matters": "This is the reason for the right-size playbook. It comes one week before renewal, so the plan and price need to match the new team size."
+   },
+   {
+    "source": "M02622",
+    "quote": "Dziękujemy za profesjonalne wsparcie przy ostatnim rozliczeniu.",
+    "meaning": "Thank you for the professional support with the last payroll run.",
+    "why_it_matters": "The client is satisfied with the service, so the open question is size and price, not service quality."
+   }
+  ],
+  "questions_for_the_call": [
+   "How many employees will be on the payroll after the branch closes, and from what date?",
+   "Do you plan any other changes to headcount or sites this year?",
+   "How many people will use the service after the closure, and which modules do you need at that size?"
+  ],
+  "playbook_note": "The playbook \"Right-size the plan\" fits because the client wrote that employment is falling after a branch closure. Renewal is in 7 days, so the first step is to confirm the new headcount and plans before the CSM prepares a smaller plan option with the manager's approval.",
+  "avoid": [
+   "Do not offer a new plan or price before the new headcount is confirmed and your manager has approved the option.",
+   "Do not treat the +9% employee growth in the score as the real headcount. It conflicts with the client's own message, so ask for the figure."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11382,
+  "output_tokens": 1224,
+  "cost_usd": 0.050942900000000006,
+  "latency_s": 9.091202834038995,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

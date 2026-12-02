@@ -1,0 +1,261 @@
+{
+ "key": "A0478_2025-11-24",
+ "facts": {
+  "as_of": "2025-11-24",
+  "account": {
+   "id": "A0478",
+   "name": "Neredex Zakłady sp. k.",
+   "segment": "small",
+   "sector": "manufacturing",
+   "city": "Zielona Góra",
+   "plan": "Start",
+   "licensed_users": 2,
+   "modules_paid": [
+    "leave",
+    "e_files",
+    "portal"
+   ],
+   "customer_since": "2022-01-13",
+   "arr_pln": 3300,
+   "employees_on_payroll": 21,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 66.0,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 10,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points_lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.0.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points_lost": 4.5,
+     "fact": "0 meetings held in the last 12 months; 0 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points_lost": 5.5,
+     "fact": "Renewal on 2026-01-13, in 50 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-01-13",
+   "days_left": 50,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "payroll_stabilisation",
+   "title": "Payroll stabilisation",
+   "when": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#58361",
+    "opened": "2025-09-25",
+    "closed": "2025-10-02",
+    "category": "integration",
+    "escalated": false,
+    "text": "Integracja z bankiem nie pobiera potwierdzeń. Przelewy wychodzą, ale status zapłaty wynagrodzeń nie wraca do systemu. Chcemy widzieć potwierdzenia przy listach.",
+    "reminders": []
+   },
+   {
+    "id": "#58362",
+    "opened": "2025-10-18",
+    "closed": "2025-10-19",
+    "category": "leave",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#58363",
+    "opened": "2025-10-21",
+    "closed": "2025-10-22",
+    "category": "bug",
+    "escalated": false,
+    "text": "Zła data na wydruku raportu. W nagłówku okresu na wydruku raportu kosztów wyświetla się data poprzedniego miesiąca. Dotyczy wszystkich wydruków z ostatnich dni.",
+    "reminders": []
+   },
+   {
+    "id": "#58364",
+    "opened": "2025-11-02",
+    "closed": "2025-11-05",
+    "category": "import",
+    "escalated": false,
+    "text": "Import czasu pracy z pliku nie działa. Plik z ewidencją czasu pracy za październik wczytuje się, ale godziny nie pojawiają się u pracowników. Potrzebujemy pomocy z formatem.",
+    "reminders": []
+   },
+   {
+    "id": "#58365",
+    "opened": "2025-11-03",
+    "closed": "2025-11-07",
+    "category": "integration",
+    "escalated": false,
+    "text": "Dane pracowników nie aktualizują się w ERP. Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP. Różnice dotyczą kilku osób od października.",
+    "reminders": [
+     {
+      "date": "2025-11-06",
+      "text": "Zgłoszenie #58365 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03430",
+    "date": "2025-10-16",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Prosimy o krótkie szkolenie z tego, jak wyeksportować paczkę przelewów do banku."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-07",
+    "period": "2025-07",
+    "run_date": "2025-07-30",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-08",
+    "period": "2025-08",
+    "run_date": "2025-08-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run_date": "2025-09-28",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run_date": "2025-10-29",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": []
+ },
+ "raw": {
+  "headline": "Neredex Zakłady is At-risk (health 66.0) because tickets cluster on payroll days, with renewal on 2026-01-13 and a 9% price list change, even though payroll runs themselves were clean.",
+  "situation": [
+   {
+    "text": "Health score is 66.0 (At-risk), with a 10% chance of notice in 90 days. The biggest loss is tickets on payroll days (25th to 5th): 3 in the last 60 days, where normal for this client is 0.0. The data does not list which three tickets are counted.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2025-07 to 2025-10 were all on time, with 0 corrections and ZUS accepted. The problems are around payroll, not in the payroll runs.",
+    "sources": [
+     "payroll:2025-07",
+     "payroll:2025-08",
+     "payroll:2025-09",
+     "payroll:2025-10"
+    ]
+   },
+   {
+    "text": "Two tickets were opened in early November, right after the October run: #58364 (time-tracking import for October, hours do not show up for employees, opened 2025-11-02, closed 2025-11-05) and #58365 (HR data changes not reaching the client's ERP, opened 2025-11-03, closed 2025-11-07). On #58365 the client sent a reminder on 2025-11-06 asking who is handling it.",
+    "sources": [
+     "#58364",
+     "#58365"
+    ]
+   },
+   {
+    "text": "Earlier tickets also touched payroll work: #58361 (bank integration does not return payment confirmations, opened 2025-09-25, closed 2025-10-02), #58362 (leave balance, closed 2025-10-19), #58363 (wrong date on a cost report printout, closed 2025-10-22). On 2025-10-16 the HR lead emailed asking for a short training on exporting the bank transfer package.",
+    "sources": [
+     "#58361",
+     "#58362",
+     "#58363",
+     "M03430"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-01-13, in 50 days, with a 9% price list change. 0 meetings were held in the last 12 months. The account is on the Start plan with ARR 3300 PLN. Contacts are the hr_lead and the owner.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#58365",
+    "quote": "Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP.",
+    "meaning": "Changes in HR records do not reach our ERP system.",
+    "why_it_matters": "Open for several days with a client reminder on 2025-11-06. The data does not show whether the cause was found or the data is now correct."
+   },
+   {
+    "source": "#58364",
+    "quote": "Plik z ewidencją czasu pracy za październik wczytuje się, ale godziny nie pojawiają się u pracowników.",
+    "meaning": "The October working-time file loads, but the hours do not appear for employees.",
+    "why_it_matters": "It was raised right at the October payroll close. The data does not show whether the hours were fixed for the run or how."
+   },
+   {
+    "source": "M03430",
+    "quote": "Prosimy o krótkie szkolenie z tego, jak wyeksportować paczkę przelewów do banku.",
+    "meaning": "Please give us a short training on how to export the bank transfer package.",
+    "why_it_matters": "It is a direct client request. The data does not show a reply or a training date. It links to the earlier bank integration ticket #58361."
+   }
+  ],
+  "questions_for_the_call": [
+   "For the October close, what did your team have to do by hand around the time-tracking import and the ERP data update, and what is still open?",
+   "Who on your side should we call first on payroll days, and what would you want from us before the next pay date?",
+   "You asked for training on the bank transfer export in October. Which parts of the bank flow are still unclear for your team?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets pile up on payroll days (3 against a normal 0.0), even though runs had 0 corrections and ZUS was accepted. The playbook's first step is a specialist review of recent runs and tickets before the next pay date, then the call with the payroll lead and an offer of a checked test run.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal. First cover the open payroll-day issues.",
+   "Do not say the payroll runs had errors. The data shows 0 corrections and ZUS accepted. Do not claim #58365 or #58364 caused any problem the data does not show."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11361,
+  "output_tokens": 2575,
+  "cost_usd": 0.0650319,
+  "latency_s": 18.657622583035845,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

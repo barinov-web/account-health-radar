@@ -1,0 +1,295 @@
+{
+ "key": "A1152_2026-02-09",
+ "facts": {
+  "date of the call": "2026-02-09",
+  "account": {
+   "id": "A1152",
+   "name": "Mirarmar IT sp. z o.o.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Gdańsk",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2024-06-22",
+   "ARR, PLN": 9800,
+   "employees on payroll": 107,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 72.1,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-01"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: payroll errors (1).",
+     "sources": [
+      "M08455"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 3.6,
+     "fact": "Last NPS answer: 6 out of 10 on 2025-03-15.",
+     "sources": [
+      "M08458"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-06-22",
+   "days left": 133,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1152-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1152-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#83354",
+    "opened": "2025-10-31",
+    "closed": "2025-11-01",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Składka pracodawcy PPK nie wlicza się do kosztów. W zestawieniu kosztów pracodawcy brakuje wpłat do PPK. Potrzebujemy ich w raporcie dla księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#83355",
+    "opened": "2025-11-01",
+    "closed": "2025-11-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zamknąć miesiąc rozliczeniowy. Pierwszy raz zamykamy listę płac samodzielnie. Jakie kroki trzeba wykonać przed zatwierdzeniem i w jakiej kolejności?",
+    "reminders": []
+   },
+   {
+    "id": "#83356",
+    "opened": "2025-11-21",
+    "closed": "2025-11-24",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": []
+   },
+   {
+    "id": "#83357",
+    "opened": "2025-11-23",
+    "closed": "2025-11-24",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop zaległy nie przeniósł się na nowy rok. Na początku roku nie przeszły dni z poprzedniego okresu. Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "reminders": []
+   },
+   {
+    "id": "#83358",
+    "opened": "2025-11-24",
+    "closed": "2025-11-27",
+    "category": "integration",
+    "escalated": false,
+    "text": "Dane pracowników nie aktualizują się w ERP. Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP. Różnice dotyczą kilku osób od listopada.",
+    "reminders": []
+   },
+   {
+    "id": "#83359",
+    "opened": "2025-12-22",
+    "closed": "2025-12-23",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Błąd w raporcie ZUS RCA. Raport imienny dla jednego pracownika zawiera zły kod tytułu ubezpieczenia. Chcemy go poprawić przed terminem, czyli do 15. dnia miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#83360",
+    "opened": "2026-01-30",
+    "closed": "2026-02-01",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Błędna składka PPK w liście płac. Składka pracownika do PPK wynosi 15% zamiast ustalonej w deklaracji. Prosimy o korektę ustawień i przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#83361",
+    "opened": "2026-02-07",
+    "closed": "2026-02-08",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Deklaracja rozliczeniowa odrzucona przez PUE. Deklaracja ZUS DRA za styczeń została odrzucona po wysłaniu do PUE ZUS. Potrzebujemy informacji, jaki błąd wskazuje raport. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M08451",
+    "date": "2025-11-12",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Klientka poprosiła o duplikat faktury za ostatni okres."
+   },
+   {
+    "id": "M08455",
+    "date": "2026-01-26",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "payroll errors"
+    ],
+    "text": "Zasiłek chorobowy został wyliczony błędnie dla trzech osób. Prosimy o wyjaśnienie, jak działa eskalacja akceptacji urlopów w systemie, gdy przełożony jest nieobecny."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-12-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2026-01-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Mirarmar IT is At-risk (health 72.1, a 6% chance of notice in the next 90 days), mainly because the ZUS DRA declaration for January was rejected and payroll errors were reported in the weeks before.",
+  "situation": [
+   {
+    "text": "The ZUS DRA declaration for January was rejected by PUE. The client opened ticket #83361 on 2026-02-07 and it was closed on 2026-02-08. The ticket asks what error the report shows and mentions one employee. The data does not show the outcome: whether the declaration was corrected and accepted. This is the biggest score loss (14.7 points).",
+    "sources": [
+     "#83361",
+     "score",
+     "payroll:2026-01"
+    ]
+   },
+   {
+    "text": "On 2026-01-26 the HR and payroll lead wrote that sick benefit was calculated wrongly for three people. The same e-mail asks how escalation of leave approvals works when a supervisor is absent. Payroll errors are the only topic in recent messages (9.6 points lost).",
+    "sources": [
+     "M08455",
+     "A1152-C1",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll and ZUS problems repeat across tickets. #83359 (2025-12-22) was a wrong insurance title code in a ZUS RCA report for one employee. #83360 (2026-01-30) was a wrong PPK employee contribution in the payroll list. Both were closed within a day or two.",
+    "sources": [
+     "#83359",
+     "#83360"
+    ]
+   },
+   {
+    "text": "The payroll runs for 2025-10, 2025-11 and 2025-12 were on time, with 0 corrections after the run and accepted ZUS declarations. The January problems come after these runs.",
+    "sources": [
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12"
+    ]
+   },
+   {
+    "text": "The renewal is on 2026-06-22 (133 days left), with a price list change of 9%. The last NPS answer was 6 out of 10 on 2025-03-15. The contacts are the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "score",
+     "A1152-C1",
+     "A1152-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#83361",
+    "quote": "Deklaracja ZUS DRA za styczeń została odrzucona po wysłaniu do PUE ZUS.",
+    "meaning": "The ZUS DRA declaration for January was rejected after it was sent to PUE ZUS.",
+    "why_it_matters": "This is the latest and most serious event. Check whether it is fully resolved before anything else."
+   },
+   {
+    "source": "M08455",
+    "quote": "Zasiłek chorobowy został wyliczony błędnie dla trzech osób.",
+    "meaning": "Sick benefit was calculated incorrectly for three people.",
+    "why_it_matters": "It is a payroll calculation error reported by the HR and payroll lead. The data does not show how it was resolved."
+   },
+   {
+    "source": "#83360",
+    "quote": "Składka pracownika do PPK wynosi 15% zamiast ustalonej w deklaracji.",
+    "meaning": "The employee PPK contribution is 15% instead of the rate set in the declaration.",
+    "why_it_matters": "It is a second calculation error in the payroll list, reported on 2026-01-30."
+   }
+  ],
+  "questions_for_the_call": [
+   "What did the PUE report say about the rejected January DRA declaration, and where does it stand now: corrected, resent or accepted?",
+   "Were the sick benefit amounts for the three people and the PPK contribution corrected, and were the payroll lists recalculated?",
+   "When is the next payroll date, and who on your side and ours should be reachable on that day?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because a ZUS declaration was rejected and payroll errors (sick benefit, PPK contribution) were reported in recent messages and tickets. The playbook is meant for cases like this: find out what went wrong, agree who to call on payroll days, and offer a checked test run before the next payroll.",
+  "avoid": [
+   "Do not say the ZUS rejection is resolved. The data shows only that the ticket was closed, not what the outcome was.",
+   "Do not bring up the renewal or the 9% price list change on this call. The focus is payroll stability."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12135,
+  "output_tokens": 2455,
+  "cost_usd": 0.025767300000000003,
+  "latency_s": 16.575777457968798,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

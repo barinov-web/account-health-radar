@@ -1,0 +1,223 @@
+{
+ "key": "A1082_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1082",
+   "name": "Lumanten Sklepy sp. z o.o.",
+   "size": "small",
+   "sector": "Retail",
+   "city": "Wrocław",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2023-10-28",
+   "ARR, PLN": 3700,
+   "employees on payroll": 24,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 29.2,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 8); 0.8 of 1 licensed user active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-10-28",
+   "days left": 332,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1082-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1082-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#80645",
+    "opened": "2026-10-01",
+    "closed": "2026-10-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07930",
+    "date": "2026-08-04",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Muszę przyznać, że Wasz portal działa naprawdę dobrze i nasi pracownicy to doceniają."
+   },
+   {
+    "id": "M07931",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej, a przecież prowadzimy ją u Was.",
+    "NPS score (0-10)": 9
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Lumanten Sklepy is At-risk (health 66.2) mainly because logins dropped, while payroll runs on time and the client's feedback is positive.",
+  "situation": [
+   {
+    "text": "Health score is 66.2 (At-risk), with a 10% chance of notice in the next 90 days. The biggest loss is logins (29.2 points): 2 logins a week in the last 4 weeks, against 8 in the 12 weeks before. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "No meetings were held with this client in the last 12 months (4.5 points lost). The account has two contacts, the HR and payroll lead and the owner.",
+    "sources": [
+     "score",
+     "A1082-C1",
+     "A1082-C2"
+    ]
+   },
+   {
+    "text": "Payroll is stable. All four runs from 2026-07 to 2026-10 were on time and every ZUS declaration was accepted. The 2026-09 run had 1 correction after the run. There are no late invoices.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead wrote positive feedback by e-mail on 2026-08-04 and gave an NPS of 9 on 2026-09-14. The only ticket (#80645, 2026-10-01 to 2026-10-02) was a how-to question about a labour cost report by department. It was closed and not escalated.",
+    "sources": [
+     "M07930",
+     "M07931",
+     "#80645"
+    ]
+   },
+   {
+    "text": "The plan is Start with 1 licensed user and the PPK module, for 24 employees on payroll, ARR 3700 PLN. Renewal is 2027-10-28 (332 days left), with a 9% price list change. The data does not show whether PPK is in use.",
+    "sources": [
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M07930",
+    "quote": "Muszę przyznać, że Wasz portal działa naprawdę dobrze i nasi pracownicy to doceniają.",
+    "meaning": "I have to admit your portal works really well and our employees appreciate it.",
+    "why_it_matters": "The client says the portal works well, so the lower login count is not explained by any complaint in the data. Ask what changed in how they use it."
+   },
+   {
+    "source": "#80645",
+    "quote": "Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy.",
+    "meaning": "We need a summary of payroll costs split by department.",
+    "why_it_matters": "This is a concrete reporting need. Check whether it was solved and whether it points to other features they could use."
+   },
+   {
+    "source": "M07931",
+    "quote": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej, a przecież prowadzimy ją u Was.",
+    "meaning": "An external auditor praised the order in our HR documents, and we keep them with you.",
+    "why_it_matters": "The client links the service to a real business result, which is a good base for an adoption conversation."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who in the company logs in to the system now, and has anything changed in the last month in who does the HR and payroll work there?",
+   "Which onboarding steps or modules, such as PPK, leave or the employee portal, are you using now, and which are not set up yet?",
+   "What would you like the system to do for you in the next 30 days, for example the labour cost report by department, and who would own it?"
+  ],
+  "playbook_note": "The Adoption plan fits because the account has only 1 licensed user, logins fell to 2 a week in the last 4 weeks, and the client pays for PPK. The data does not show whether PPK is used. The steps (find open setup items, offer a setup session, agree two 30-day goals) match this.",
+  "avoid": [
+   "Do not state a reason for the drop in logins. The data does not show one, so ask the client.",
+   "Do not lead with the 9% price list change or the renewal. They are far off, and the call is about adoption."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10902,
+  "output_tokens": 1943,
+  "cost_usd": 0.056212899999999996,
+  "latency_s": 15.283789708046243,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "key": "A1121_2026-03-16",
+ "facts": {
+  "date of the call": "2026-03-16",
+  "account": {
+   "id": "A1121",
+   "name": "Maransta Budownictwo sp. k.",
+   "size": "mid",
+   "sector": "Construction",
+   "city": "Łódź",
+   "plan": "Pro",
+   "licensed users": 3,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2022-08-15",
+   "ARR, PLN": 12900,
+   "employees on payroll": 137,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 64.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 11,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 21.1,
+     "fact": "8 logins a week in the last 4 weeks (the 12 weeks before: 16); 1.2 of 3 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "New contact person",
+     "points lost": 7.2,
+     "fact": "A new HR/payroll lead since 2026-03-09 (7 days ago); a hand-over or training is on record.",
+     "sources": [
+      "A1121-C3"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 7.2,
+     "fact": "Topics in the last 90 days of messages: new contact person (1).",
+     "sources": [
+      "M08231"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-15",
+   "days left": 152,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "New contact onboarding",
+   "when to use": "A new HR or payroll lead started in the last 120 days.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1121-C3",
+    "role": "HR and payroll lead",
+    "since": "2026-03-09",
+    "until": null
+   },
+   {
+    "id": "A1121-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1121-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2026-03-09"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#82221",
+    "opened": "2025-11-29",
+    "closed": "2025-12-01",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": []
+   },
+   {
+    "id": "#82222",
+    "opened": "2025-12-01",
+    "closed": "2025-12-03",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Deklaracja rozliczeniowa odrzucona przez PUE. Deklaracja ZUS DRA za listopad została odrzucona po wysłaniu do PUE ZUS. Potrzebujemy informacji, jaki błąd wskazuje raport. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#82223",
+    "opened": "2025-12-01",
+    "closed": "2025-12-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wypowiedzenie umowy pracownika. Jak w kartotece zapisać rozwiązanie umowy za wypowiedzeniem i okres, za który należy się ekwiwalent? Potrzebujemy kroków w systemie.",
+    "reminders": []
+   },
+   {
+    "id": "#82224",
+    "opened": "2026-01-21",
+    "closed": "2026-01-22",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": []
+   },
+   {
+    "id": "#82225",
+    "opened": "2026-01-27",
+    "closed": "2026-01-30",
+    "category": "data import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#82226",
+    "opened": "2026-01-30",
+    "closed": "2026-02-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Dane pracowników nie aktualizują się w ERP. Zmiany w kartotekach kadrowych nie przechodzą do naszego systemu ERP. Różnice dotyczą kilku osób od stycznia.",
+    "reminders": []
+   },
+   {
+    "id": "#82227",
+    "opened": "2026-01-31",
+    "closed": "2026-02-04",
+    "category": "bug",
+    "escalated": false,
+    "text": "Przycisk zatwierdzenia listy nie reaguje. Po kliknięciu zatwierdzenia listy płac nic się nie dzieje i nie ma komunikatu. Próbowaliśmy w dwóch przeglądarkach.",
+    "reminders": []
+   },
+   {
+    "id": "#82228",
+    "opened": "2026-02-04",
+    "closed": "2026-02-13",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#82229",
+    "opened": "2026-02-19",
+    "closed": "2026-02-20",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja z programem księgowym zatrzymana. Dekretacja list płac do programu księgowego przestała się przesyłać od 17. dnia miesiąca. Księgowość czeka na dane.",
+    "reminders": []
+   },
+   {
+    "id": "#82230",
+    "opened": "2026-02-21",
+    "closed": "2026-02-23",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Ulga dla młodych w PIT-11. Dla pracowników poniżej 26 lat w PIT-11 nie widać zwolnienia z podatku. Nie wiemy, czy trzeba coś ustawić w kartotece.",
+    "reminders": []
+   },
+   {
+    "id": "#82231",
+    "opened": "2026-02-23",
+    "closed": "2026-02-25",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Korekta PIT-11 po zmianie list płac. Po poprawieniu listy płac za luty trzeba skorygować już wysłany PIT-11. Jak wygenerować korektę?",
+    "reminders": []
+   },
+   {
+    "id": "#82232",
+    "opened": "2026-02-24",
+    "closed": "2026-02-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop zaległy nie przeniósł się na nowy rok. Na początku roku nie przeszły dni z poprzedniego okresu. Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M08230",
+    "date": "2025-12-07",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "2026 law changes"
+    ],
+    "text": "Kiedy zostanie wdrożona zmiana dotycząca stażu pracy? Wypowiedzenie umowy jednego pracownika, jak to wprowadzić w systemie?"
+   },
+   {
+    "id": "M08231",
+    "date": "2026-02-27",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "new contact person"
+    ],
+    "text": "Poprzedni specjalista ds. płac zmienił stanowisko, więc proszę kontaktować się teraz ze mną."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-25",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Maransta Budownictwo is At-risk (health 64.5, 11% chance of notice in the next 90 days), mainly because logins fell and a new HR and payroll lead took over on 2026-03-09.",
+  "situation": [
+   {
+    "text": "Logins are the biggest loss of points. There were 8 logins a week in the last 4 weeks, against 16 in the 12 weeks before. On average 1.2 of 3 licensed users are active per week. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "A new HR and payroll lead (A1121-C3) has been in the role since 2026-03-09. The previous lead (A1121-C1) left that role on that date. The chief accountant (A1121-C2) is unchanged. A hand-over or training is on record. On 2026-02-27 the new lead wrote that we should now contact them.",
+    "sources": [
+     "A1121-C3",
+     "A1121-C1",
+     "A1121-C2",
+     "M08231",
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The runs for 2025-11 to 2026-02 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices.",
+    "sources": [
+     "payroll:2025-11",
+     "payroll:2025-12",
+     "payroll:2026-01",
+     "payroll:2026-02"
+    ]
+   },
+   {
+    "text": "In February the client opened several tickets, all closed. They covered the accounting program sync stopping, PIT-11 (the young-person relief and a correction after changed payroll lists), and carried-over leave showing zero days. The data does not show whether the client considers these fully fixed.",
+    "sources": [
+     "#82229",
+     "#82230",
+     "#82231",
+     "#82232"
+    ]
+   },
+   {
+    "text": "The renewal is on 2026-08-15 (152 days left), with a price list change of 9%. In December the previous lead asked when the change on length of service would be implemented. The data does not show an answer.",
+    "sources": [
+     "score",
+     "M08230"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M08231",
+    "quote": "Poprzedni specjalista ds. płac zmienił stanowisko, więc proszę kontaktować się teraz ze mną.",
+    "meaning": "The previous payroll specialist changed position, so please contact me now.",
+    "why_it_matters": "The new lead asked in writing to be the contact. The call should go to them and start their onboarding."
+   },
+   {
+    "source": "M08230",
+    "quote": "Kiedy zostanie wdrożona zmiana dotycząca stażu pracy?",
+    "meaning": "When will the change concerning length of service be implemented?",
+    "why_it_matters": "It is an open question from the previous lead. The data does not show an answer, so check it before the call."
+   },
+   {
+    "source": "#82229",
+    "quote": "Dekretacja list płac do programu księgowego przestała się przesyłać od 17. dnia miesiąca.",
+    "meaning": "The posting of payroll lists to the accounting program stopped transferring from the 17th day of the month.",
+    "why_it_matters": "It is a recent integration problem that touched the accounting side. Ask whether it still works."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which parts of the payroll setup have you taken over from your predecessor, and which are still unclear?",
+   "When would a 45-minute walkthrough of your payroll setup suit you, and who else should join it?",
+   "Who besides you should get release notes and law-change updates, and which law changes matter most for your next payroll runs?"
+  ],
+  "playbook_note": "A new HR and payroll lead (A1121-C3) started on 2026-03-09, inside the 120-day window for this playbook. The previous lead left the role on that date. Logins are also lower, so a walkthrough of their setup is the right first step.",
+  "avoid": [
+   "Do not open with the 9% price list change or the renewal. The new lead has been in the role for 7 days.",
+   "Do not give a reason for the drop in logins. The data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12882,
+  "output_tokens": 2054,
+  "cost_usd": 0.021832,
+  "latency_s": 14.619449707970489,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

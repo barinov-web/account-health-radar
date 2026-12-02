@@ -1,0 +1,227 @@
+{
+ "key": "A0361_2025-07-07",
+ "facts": {
+  "as_of": "2025-07-07",
+  "account": {
+   "id": "A0361",
+   "name": "Velilmon Clinic sp. z o.o.",
+   "segment": "small",
+   "sector": "healthcare",
+   "city": "Legnica",
+   "plan": "Start",
+   "licensed_users": 2,
+   "modules_paid": [
+    "portal"
+   ],
+   "customer_since": "2022-04-10",
+   "arr_pln": 5700,
+   "employees_on_payroll": 43,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 64.0,
+   "band": "At-risk",
+   "chance_of_notice_90d_pct": 12,
+   "reasons": [
+    {
+     "label": "Active users",
+     "points_lost": 36.0,
+     "fact": "2 logins a week in the last 4 weeks (the 12 weeks before: 10); 0.5 of 2 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-04-10",
+   "days_left": 277,
+   "price_change_pct": 9
+  },
+  "playbook": {
+   "id": "new_contact_onboarding",
+   "title": "New contact onboarding",
+   "when": "A new HR/payroll lead started and there is no hand-over or training on record.",
+   "steps": [
+    "Introduce yourself to the new lead and offer a 45-minute walkthrough of their payroll setup.",
+    "Send the setup summary: pay components, ZUS connection, modules they pay for.",
+    "Book a short check-in after their first payroll run.",
+    "Ask who else should get release notes and law-change updates."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "role": "hr_lead",
+    "since": "2026-04-12",
+    "until": null
+   },
+   {
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": "2026-04-12"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#54235",
+    "opened": "2025-04-16",
+    "closed": "2025-04-19",
+    "category": "zus",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA.",
+    "reminders": []
+   },
+   {
+    "id": "#54236",
+    "opened": "2025-05-31",
+    "closed": "2025-06-02",
+    "category": "import",
+    "escalated": false,
+    "text": "Import czasu pracy z pliku nie działa. Plik z ewidencją czasu pracy za maj wczytuje się, ale godziny nie pojawiają się u pracowników. Potrzebujemy pomocy z formatem.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M02602",
+    "date": "2025-03-19",
+    "kind": "nps",
+    "from": "hr_lead",
+    "topics": [],
+    "text": "",
+    "nps_score": 8
+   },
+   {
+    "id": "M02597",
+    "date": "2025-06-08",
+    "kind": "note",
+    "from": "csm",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Według rozmówcy wdrożenie przebiegło bez problemów."
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-02",
+    "period": "2025-02",
+    "run_date": "2025-03-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run_date": "2025-04-08",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run_date": "2025-05-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run_date": "2025-06-07",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": []
+ },
+ "raw": {
+  "headline": "Velilmon Clinic is At-risk (health 64.0), mainly because few people log in: 2 logins a week in the last 4 weeks, and a new HR lead started on 2026-04-12.",
+  "situation": [
+   {
+    "text": "Health score is 64.0 (At-risk), with a 12% chance of notice in 90 days. The only reason listed is active users: 2 logins a week in the last 4 weeks (the 12 weeks before: 10), and 0.5 of 2 licensed users active per week. The data does not show why usage fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The HR lead role changed: a new hr_lead started on 2026-04-12, and the previous hr_lead's record ends on 2026-04-12. The owner contact is unchanged. The data has no hand-over or training item for the new lead.",
+    "sources": [
+     "contacts"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2025-02 to 2025-05 were all on time, with 0 corrections and ZUS accepted.",
+    "sources": [
+     "payroll:2025-02",
+     "payroll:2025-03",
+     "payroll:2025-04",
+     "payroll:2025-05"
+    ]
+   },
+   {
+    "text": "Two tickets were opened and closed in 2025: #54235 (e-ZLA sick leave not arriving, opened 2025-04-16, closed 2025-04-19) and #54236 (working-time file import, opened 2025-05-31, closed 2025-06-02). Neither was escalated.",
+    "sources": [
+     "#54235",
+     "#54236"
+    ]
+   },
+   {
+    "text": "The last NPS answer from an hr_lead was 8 (2025-03-19). A CSM note dated 2025-06-08 says that, according to the contact, the rollout went without problems. The data does not show which person gave these answers. Renewal is 2026-04-10 with a 9 price change pct.",
+    "sources": [
+     "M02602",
+     "M02597"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#54235",
+    "quote": "Zwolnienia lekarskie pracowników nie pojawiają się w systemie",
+    "meaning": "Employees' sick leave does not appear in the system.",
+    "why_it_matters": "It is a past ZUS issue (e-ZLA), closed 2025-04-19. The new lead may not know how it was solved or how e-ZLA is set up."
+   },
+   {
+    "source": "#54236",
+    "quote": "Plik z ewidencją czasu pracy za maj wczytuje się, ale godziny nie pojawiają się u pracowników",
+    "meaning": "The May working-time file loads, but the hours do not show up for employees.",
+    "why_it_matters": "The client asked for help with the import format. The ticket was closed 2025-06-02. Ask whether the new lead uses this import."
+   },
+   {
+    "source": "M02597",
+    "quote": "Według rozmówcy wdrożenie przebiegło bez problemów.",
+    "meaning": "According to the contact, the rollout went without problems.",
+    "why_it_matters": "This is a CSM note, not the client's own words. It is the only recorded view of the rollout, and it predates the new HR lead."
+   }
+  ],
+  "questions_for_the_call": [
+   "How does payroll run for you now, and which parts of the system do you use each month?",
+   "Who in the team logs in to the system besides you, and who handles which tasks?",
+   "Which parts of the setup (pay components, ZUS connection, the portal) would you like to go through together?"
+  ],
+  "playbook_note": "New contact onboarding fits because the hr_lead changed on 2026-04-12 and the data has no hand-over or training item for the new lead. The playbook's walkthrough and setup summary also address the one score reason, low active users.",
+  "avoid": [
+   "Do not assume the new HR lead knows the 2025 tickets or the NPS answer, or that they wrote them. The data does not show who did.",
+   "Do not open with the renewal or the 9 price change pct. Do not offer a cause for the low logins, because the data does not show one."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10776,
+  "output_tokens": 2619,
+  "cost_usd": 0.06313189999999999,
+  "latency_s": 19.651866167027038,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

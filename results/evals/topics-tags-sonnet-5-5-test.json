@@ -1,0 +1,140 @@
+{
+ "messages": 2839,
+ "micro_precision": 0.978,
+ "micro_recall": 0.991,
+ "micro_f1": 0.984,
+ "macro_f1_risk_topics": 0.937,
+ "exact_match": 0.972,
+ "trap_messages": 300,
+ "traps_tagged_with_a_risk_topic": 13,
+ "per_topic": {
+  "price": {
+   "tp": 69,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "recall": 0.972,
+   "f1": 0.986
+  },
+  "competitor": {
+   "tp": 51,
+   "fp": 0,
+   "fn": 1,
+   "precision": 1.0,
+   "recall": 0.981,
+   "f1": 0.99
+  },
+  "export": {
+   "tp": 18,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "cancellation": {
+   "tp": 34,
+   "fp": 0,
+   "fn": 4,
+   "precision": 1.0,
+   "recall": 0.895,
+   "f1": 0.944
+  },
+  "payroll_error": {
+   "tp": 50,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "zus_rejected": {
+   "tp": 3,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "law_change": {
+   "tp": 221,
+   "fp": 18,
+   "fn": 0,
+   "precision": 0.925,
+   "recall": 1.0,
+   "f1": 0.961
+  },
+  "support_delay": {
+   "tp": 44,
+   "fp": 3,
+   "fn": 0,
+   "precision": 0.936,
+   "recall": 1.0,
+   "f1": 0.967
+  },
+  "contact_change": {
+   "tp": 48,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "downsizing": {
+   "tp": 15,
+   "fp": 2,
+   "fn": 0,
+   "precision": 0.882,
+   "recall": 1.0,
+   "f1": 0.938
+  },
+  "outsourcing": {
+   "tp": 9,
+   "fp": 19,
+   "fn": 0,
+   "precision": 0.321,
+   "recall": 1.0,
+   "f1": 0.486
+  },
+  "ownership_change": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "expansion": {
+   "tp": 427,
+   "fp": 15,
+   "fn": 0,
+   "precision": 0.966,
+   "recall": 1.0,
+   "f1": 0.983
+  },
+  "praise": {
+   "tp": 693,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.989,
+   "f1": 0.994
+  },
+  "training": {
+   "tp": 543,
+   "fp": 0,
+   "fn": 8,
+   "precision": 1.0,
+   "recall": 0.985,
+   "f1": 0.993
+  },
+  "billing": {
+   "tp": 295,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ }
+}

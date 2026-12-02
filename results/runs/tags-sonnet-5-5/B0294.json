@@ -1,0 +1,187 @@
+{
+ "batch": "B0294",
+ "ids": [
+  "M08053",
+  "M08049",
+  "M08054",
+  "M08056",
+  "M08057",
+  "M08062",
+  "M08058",
+  "M08059",
+  "M08060",
+  "M08061",
+  "M08067",
+  "M08068",
+  "M08063",
+  "M08069",
+  "M08064",
+  "M08070",
+  "M08071",
+  "M08065",
+  "M08072",
+  "M08066",
+  "M08088",
+  "M08077",
+  "M08078",
+  "M08075",
+  "M08079"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M08053",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08049",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08054",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08056",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M08057",
+    "topics": []
+   },
+   {
+    "id": "M08062",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08058",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08059",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08060",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08061",
+    "topics": []
+   },
+   {
+    "id": "M08067",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08068",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M08063",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08069",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08064",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08070",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08071",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08065",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08072",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08066",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08088",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M08077",
+    "topics": []
+   },
+   {
+    "id": "M08078",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M08075",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08079",
+    "topics": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11133,
+  "output_tokens": 499,
+  "cost_usd": 0.0421392,
+  "latency_s": 3.9440325000323355,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

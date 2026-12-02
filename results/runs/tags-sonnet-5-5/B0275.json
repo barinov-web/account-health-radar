@@ -1,0 +1,193 @@
+{
+ "batch": "B0275",
+ "ids": [
+  "M07516",
+  "M07523",
+  "M07524",
+  "M07522",
+  "M07525",
+  "M07526",
+  "M07527",
+  "M07538",
+  "M07531",
+  "M07532",
+  "M07533",
+  "M07534",
+  "M07535",
+  "M07539",
+  "M07540",
+  "M07536",
+  "M07537",
+  "M07543",
+  "M07541",
+  "M07544",
+  "M07545",
+  "M07542",
+  "M07547",
+  "M07548",
+  "M07549"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M07516",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M07523",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07524",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07522",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M07525",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M07526",
+    "topics": []
+   },
+   {
+    "id": "M07527",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07538",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07531",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M07532",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M07533",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M07534",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07535",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07539",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M07540",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M07536",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M07537",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07543",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M07541",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M07544",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M07545",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M07542",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M07547",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M07548",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M07549",
+    "topics": [
+     "outsourcing"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 10988,
+  "output_tokens": 507,
+  "cost_usd": 0.0416392,
+  "latency_s": 3.891192624985706,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

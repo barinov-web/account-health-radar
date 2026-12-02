@@ -1,0 +1,335 @@
+{
+ "key": "A0922_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0922",
+   "name": "Dororpol IT sp. z o.o.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Kraków",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2021-04-13",
+   "ARR, PLN": 20300,
+   "employees on payroll": 246,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 60.7,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 15,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points lost": 18.0,
+     "fact": "1 escalated in the last 60 days; 2 reminders from the client in the last 60 days.",
+     "sources": [
+      "#74754"
+     ]
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 10.9,
+     "fact": "7 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.7.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-09-16.",
+     "sources": [
+      "M06759"
+     ]
+    },
+    {
+     "label": "ZUS and imports",
+     "points lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-13",
+   "days left": 134,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0922-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0922-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#74738",
+    "opened": "2026-08-02",
+    "closed": "2026-08-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Odrzucone zgłoszenie zmiany danych płatnika. Dokument zmieniający dane płatnika nie został przyjęty przez ZUS z powodu błędu w polu adresowym. Czy możemy go poprawić w programie?",
+    "reminders": []
+   },
+   {
+    "id": "#74739",
+    "opened": "2026-08-16",
+    "closed": "2026-08-17",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop dodatkowy dla osób z orzeczeniem. Nie mamy w module miejsca na dodatkowe dni dla osób z orzeczeniem o niepełnosprawności. Jak je uwzględnić w limicie?",
+    "reminders": []
+   },
+   {
+    "id": "#74740",
+    "opened": "2026-08-24",
+    "closed": "2026-08-27",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#74741",
+    "opened": "2026-08-27",
+    "closed": "2026-08-29",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Potrącenie komornicze policzone błędnie. Kwota potrącenia z wynagrodzenia pracownika jest wyższa niż dopuszcza kwota wolna od potrąceń. Prosimy o korektę przed przelewem.",
+    "reminders": []
+   },
+   {
+    "id": "#74742",
+    "opened": "2026-08-30",
+    "closed": "2026-09-04",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#74743",
+    "opened": "2026-09-09",
+    "closed": "2026-09-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#74744",
+    "opened": "2026-09-22",
+    "closed": "2026-09-28",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": [
+     {
+      "date": "2026-09-25",
+      "text": "Prosimy o odpowiedź na zgłoszenie #74744 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#74745",
+    "opened": "2026-09-25",
+    "closed": "2026-09-26",
+    "category": "integration",
+    "escalated": false,
+    "text": "Interfejs API zwraca błąd 500. Nasza aplikacja pobierająca listy płac przez interfejs od rana dostaje błąd serwera. Zapytania wyglądają poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#74746",
+    "opened": "2026-09-27",
+    "closed": "2026-10-03",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Brak e-ZLA w kartotece pracownika. Pracownik przedstawił e-ZLA, ale w kartotece nie ma o nim żadnej informacji i nie można naliczyć zasiłku. Prosimy o ręczne pobranie.",
+    "reminders": [
+     {
+      "date": "2026-10-01",
+      "text": "Dodajemy kolejny komentarz do zgłoszenia #74746: nadal czekamy na pierwszą reakcję zespołu wsparcia."
+     }
+    ]
+   },
+   {
+    "id": "#74747",
+    "opened": "2026-10-02",
+    "closed": "2026-10-04",
+    "category": "data import",
+    "escalated": false,
+    "text": "Wczytanie godzin z rejestratora nie kończy się. Import dziennych godzin z rejestratora wejść trwa kilkanaście minut i potem przerywa się bez komunikatu. Dotyczy 245 osób.",
+    "reminders": []
+   },
+   {
+    "id": "#74752",
+    "opened": "2026-11-20",
+    "closed": "2026-11-24",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop wypoczynkowy po zmianie stażu. Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni, a według świadectw powinien być wyższy.",
+    "reminders": [
+     {
+      "date": "2026-11-23",
+      "text": "Zgłosiliśmy ten problem kilka dni temu i dotąd nikt się nie odezwał. Prosimy o przekazanie sprawy osobie decyzyjnej."
+     }
+    ]
+   },
+   {
+    "id": "#74754",
+    "opened": "2026-11-26",
+    "closed": null,
+    "category": "payroll calculation",
+    "escalated": true,
+    "text": "Zła kwota wypłaty po zmianie stawki. Od początku miesiąca podnieśliśmy stawki o 9% dla grupy pracowników, ale w liście płac zostały stare kwoty. Potrzebujemy przeliczenia całej listy.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06759",
+    "date": "2026-09-16",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Czy możemy się umówić, żebyście pokazali, jak poprawnie przeprowadzić zamknięcie roku?",
+    "NPS score (0-10)": 5
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Dororpol IT is At-risk (health 60.7): an escalated payroll ticket about wrong payout amounts after a 9% rate change is still open, and the client has chased answers before.",
+  "situation": [
+   {
+    "text": "Ticket #74754 is open and escalated. It was opened on 2026-11-26. The client raised rates by 9% for a group of employees from the start of the month, but the payroll list kept the old amounts. They ask for the whole list to be recalculated. The data does not show who owns it or when it will be fixed.",
+    "sources": [
+     "#74754"
+    ]
+   },
+   {
+    "text": "The client has chased support more than once. On 2026-11-23, on #74752 (leave entitlement after a seniority change), they asked to pass the case to a decision-maker. #74752 was closed on 2026-11-24. Earlier, on 2026-09-25 they asked for an answer on #74744 (payslip e-mails not sent) and on 2026-10-01 they wrote that they were still waiting for a first reaction on #74746 (missing e-ZLA).",
+    "sources": [
+     "#74752",
+     "#74744",
+     "#74746"
+    ]
+   },
+   {
+    "text": "The score is 60.7 (At-risk), with a 15% chance of notice in the next 90 days. The biggest loss is slow tickets (18.0 points): 1 escalated and 2 reminders from the client in the last 60 days. There were also 7 tickets on payroll days (25th to 5th) in the last 60 days, against a normal 2.7 for this client.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-08, 2026-09 and 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. The pressure comes from support and calculation tickets, not from late runs.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The last NPS answer was 5 out of 10 on 2026-09-16. In it the HR and payroll lead asked for a session on year-end closing. The renewal date is 2027-04-13 (134 days left), with a 9% price list change. The data does not show whether this training request was answered.",
+    "sources": [
+     "M06759",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#74754",
+    "quote": "ale w liście płac zostały stare kwoty",
+    "meaning": "but the payroll list still has the old amounts",
+    "why_it_matters": "This is the open escalated problem. The client needs a status and a date for the recalculation."
+   },
+   {
+    "source": "#74752",
+    "quote": "Prosimy o przekazanie sprawy osobie decyzyjnej.",
+    "meaning": "Please pass the case to a decision-maker.",
+    "why_it_matters": "The client asked to escalate when nobody had replied. This sets the standard for how quickly #74754 needs an owner."
+   },
+   {
+    "source": "M06759",
+    "quote": "Czy możemy się umówić, żebyście pokazali, jak poprawnie przeprowadzić zamknięcie roku?",
+    "meaning": "Can we set up a session where you show how to do the year-end closing correctly?",
+    "why_it_matters": "This is an open request for training. It can be answered with a concrete plan once the ticket has an owner."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on your side is working on the payroll list for the 9% rate change right now, and what is the deadline for a corrected list?",
+   "Which of the open or recent cases (#74754, #74752, #74746, #74744) still affect your payroll work, and what is the order of priority?",
+   "Who should be your single contact for support, and who needs to approve the year-end closing session you asked about in September?"
+  ],
+  "playbook_note": "Support recovery fits because the account has an open escalated ticket (#74754), the client has chased answers several times, and slow tickets cost the most health points (18.0). Payroll runs themselves were on time. The first step is a status and an owner for every open ticket.",
+  "avoid": [
+   "Do not promise a fix date for #74754 before the support lead has confirmed a status and an owner.",
+   "Do not bring up the renewal or the 9% price list change as the main topic. The open payroll problem comes first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12915,
+  "output_tokens": 2461,
+  "cost_usd": 0.0694449,
+  "latency_s": 17.577779625018593,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

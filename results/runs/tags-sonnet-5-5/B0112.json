@@ -1,0 +1,193 @@
+{
+ "batch": "B0112",
+ "ids": [
+  "M03068",
+  "M03058",
+  "M03059",
+  "M03065",
+  "M03060",
+  "M03066",
+  "M03061",
+  "M03067",
+  "M03062",
+  "M03063",
+  "M03069",
+  "M03072",
+  "M03073",
+  "M03070",
+  "M03074",
+  "M03071",
+  "M03075",
+  "M03079",
+  "M03076",
+  "M03077",
+  "M03078",
+  "M03081",
+  "M03082",
+  "M03083",
+  "M03084"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M03068",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03058",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03059",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03065",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03060",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03066",
+    "topics": []
+   },
+   {
+    "id": "M03061",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03067",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03062",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03063",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03069",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03072",
+    "topics": [
+     "billing",
+     "praise"
+    ]
+   },
+   {
+    "id": "M03073",
+    "topics": []
+   },
+   {
+    "id": "M03070",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03074",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03071",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03075",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03079",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03076",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M03077",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M03078",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M03081",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M03082",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03083",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03084",
+    "topics": [
+     "payroll_error",
+     "support_delay"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11167,
+  "output_tokens": 519,
+  "cost_usd": 0.0424752,
+  "latency_s": 5.498451958002988,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

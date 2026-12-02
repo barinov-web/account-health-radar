@@ -1,0 +1,302 @@
+{
+ "key": "A0045_2026-06-15",
+ "facts": {
+  "date of the call": "2026-06-15",
+  "account": {
+   "id": "A0045",
+   "name": "Praista Bud sp. z o.o.",
+   "size": "mid",
+   "sector": "Construction",
+   "city": "Olsztyn",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2024-08-13",
+   "ARR, PLN": 14300,
+   "employees on payroll": 239,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 100.0,
+   "status": "Healthy",
+   "chance of a notice in the next 90 days, %": 1,
+   "reasons": [
+    {
+     "label": "Growth",
+     "points lost": -11.1,
+     "fact": "Growth: employees +19% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-08-13",
+   "days left": 59,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Check-in call",
+   "when to use": "Several small signals, none dominant.",
+   "steps": [
+    "Call the main contact: how did the last payroll go, anything changing in the company?",
+    "Note what you heard in the CRM so the next score has it."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0045-C3",
+    "role": "HR and payroll lead",
+    "since": "2025-09-17",
+    "until": null
+   },
+   {
+    "id": "A0045-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0045-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": "2025-09-17"
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#41984",
+    "opened": "2026-02-21",
+    "closed": "2026-02-23",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#41985",
+    "opened": "2026-03-16",
+    "closed": "2026-03-19",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Pracownik na część etatu poniżej minimalnej. Pracownik zatrudniony na pół etatu dostał wypłatę niższą niż proporcjonalna część 4806 zł. Prosimy o sprawdzenie, jak system liczy najniższą krajową dla niepełnego wymiaru.",
+    "reminders": []
+   },
+   {
+    "id": "#41986",
+    "opened": "2026-03-26",
+    "closed": "2026-03-27",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Nie dochodzą zwolnienia e-ZLA. Zwolnienia lekarskie pracowników nie pojawiają się w systemie, mimo że są wystawione elektronicznie. Prosimy o sprawdzenie pobierania e-ZLA. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#41987",
+    "opened": "2026-04-03",
+    "closed": "2026-04-04",
+    "category": "user access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem marca.",
+    "reminders": []
+   },
+   {
+    "id": "#41988",
+    "opened": "2026-04-05",
+    "closed": "2026-04-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import zmiennych składników wynagrodzenia. Chcemy wczytać premie i dodatki z arkusza kalkulacyjnego, ale program odrzuca plik z komunikatem o niepoprawnych znakach.",
+    "reminders": []
+   },
+   {
+    "id": "#41989",
+    "opened": "2026-04-06",
+    "closed": "2026-04-07",
+    "category": "data import",
+    "escalated": false,
+    "text": "Plik z kosztami zakładowymi się nie wczytuje. Zestawienie kosztów pracodawcy do importu zawiera 17 800 zł w jednej pozycji i program odrzuca całość z powodu formatu kwoty.",
+    "reminders": []
+   },
+   {
+    "id": "#41990",
+    "opened": "2026-04-08",
+    "closed": "2026-04-11",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Plik PIT-11 dla 213 osób nie otwiera się. Pobrany zbiorczy plik z formularzami nie otwiera się w czytniku. Potrzebujemy go, żeby przekazać go biuru rachunkowemu.",
+    "reminders": []
+   },
+   {
+    "id": "#41991",
+    "opened": "2026-05-02",
+    "closed": "2026-05-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   },
+   {
+    "id": "#41992",
+    "opened": "2026-05-04",
+    "closed": "2026-05-12",
+    "category": "user access",
+    "escalated": false,
+    "text": "Nie widzę zakładki z wynagrodzeniami. Mimo nadanej roli w menu nie ma sekcji płac. Konto założono w zeszłym tygodniu dla nowej osoby z działu księgowości.",
+    "reminders": [
+     {
+      "date": "2026-05-08",
+      "text": "Prosimy o odpowiedź na zgłoszenie #41992 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#41993",
+    "opened": "2026-06-07",
+    "closed": "2026-06-08",
+    "category": "user access",
+    "escalated": false,
+    "text": "Sesja wylogowuje po kilku minutach. W trakcie pracy z listą płac system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00338",
+    "date": "2026-05-14",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Według klienta przed sezonem PIT-11 zespół chce odświeżyć wiedzę o systemie."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-25",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Praista Bud is healthy (score 100, a 1% chance of notice in the next 90 days). Payroll runs are clean and the only flagged item is growth, so this is a routine check-in.",
+  "situation": [
+   {
+    "text": "Health score is 100 (Healthy), with a 1% chance of notice in the next 90 days. The only listed reason is growth: employees +19% in 13 weeks. The account has 239 employees on payroll and 5 licensed users.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs for 2026-02, 2026-03, 2026-04 and 2026-05 were all on time, with 0 corrections after the run and ZUS declarations accepted.",
+    "sources": [
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   },
+   {
+    "text": "Support tickets are all closed and none were escalated. The latest, #41993 (opened 2026-06-07, closed 2026-06-08), reports the session logging users out every few minutes during work on the payroll list, with unsaved changes lost. The data does not show the cause or whether it has come back. Earlier access tickets: #41987 (SMS login code not arriving, whole payroll department blocked) and #41992 (new accountant saw no payroll tab; opened 2026-05-04, closed 2026-05-12, with a reminder on 2026-05-08).",
+    "sources": [
+     "#41993",
+     "#41987",
+     "#41992"
+    ]
+   },
+   {
+    "text": "The client has asked how-to questions about changing the working-time settlement period (#41991) and adding a fixed allowance (#41984). They also had several import and file tickets in April, including a PIT-11 file for 213 people that would not open (#41990). The CSM's call note from 2026-05-14 says the team wants to refresh its system knowledge before the PIT-11 season.",
+    "sources": [
+     "M00338",
+     "#41991",
+     "#41984",
+     "#41988",
+     "#41989",
+     "#41990"
+    ]
+   },
+   {
+    "text": "The main contact is the HR and payroll lead (A0045-C3, in the role since 2025-09-17). The chief accountant (A0045-C2) is also on file.",
+    "sources": [
+     "A0045-C3",
+     "A0045-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00338",
+    "quote": "Według klienta przed sezonem PIT-11 zespół chce odświeżyć wiedzę o systemie.",
+    "meaning": "According to the client, before the PIT-11 season the team wants to refresh its knowledge of the system.",
+    "why_it_matters": "It is a concrete request the CSM can follow up on: training before PIT-11. The data does not show whether it was scheduled."
+   },
+   {
+    "source": "#41993",
+    "quote": "system co kilka minut wylogowuje użytkownika i traci się niezapisane zmiany",
+    "meaning": "The system logs the user out every few minutes and unsaved changes are lost.",
+    "why_it_matters": "It is the most recent ticket and affects day-to-day work on the payroll list. The call can confirm it is fixed."
+   },
+   {
+    "source": "#41992",
+    "quote": "Mimo nadanej roli w menu nie ma sekcji płac.",
+    "meaning": "Despite the assigned role, the menu has no payroll section.",
+    "why_it_matters": "This ticket took from 2026-05-04 to 2026-05-12 to close and had a reminder from the client on 2026-05-08. It matters if more users are added as the company grows."
+   }
+  ],
+  "questions_for_the_call": [
+   "How did the last payroll go, and is the session logout problem from early June still happening?",
+   "What is planned for the PIT-11 season, and when would the team like the system refresher?",
+   "Are headcount or team changes planned, such as more hires or more people working in the system, and how would they affect who needs access?"
+  ],
+  "playbook_note": "The Check-in call fits because the account is healthy and payroll runs are clean. The signals are small and none dominates: growth in headcount, a few access and import tickets, and a training request. The renewal is on 2026-08-13 (59 days left), so notes from this call will feed the next score.",
+  "avoid": [
+   "Do not lead with the 9% price list change or with a sales offer. The data shows no client request for either.",
+   "Do not treat the score of 100 as a reason to skip the access and logout tickets. Ask about them directly and note the answers in the CRM."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12263,
+  "output_tokens": 3009,
+  "cost_usd": 0.0313201,
+  "latency_s": 22.468234042054974,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

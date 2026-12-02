@@ -1,0 +1,374 @@
+{
+ "key": "A1015_2025-07-07",
+ "facts": {
+  "as_of": "2025-07-07",
+  "account": {
+   "id": "A1015",
+   "name": "Maronex Edukacja S.A.",
+   "segment": "large",
+   "sector": "education",
+   "city": "Opole",
+   "plan": "Enterprise",
+   "licensed_users": 4,
+   "modules_paid": [
+    "ppk",
+    "leave",
+    "e_files",
+    "portal"
+   ],
+   "customer_since": "2023-07-26",
+   "arr_pln": 21400,
+   "employees_on_payroll": 289,
+   "channel": "direct"
+  },
+  "score": {
+   "id": "score",
+   "health": 55.4,
+   "band": "At-risk",
+   "horizon_days": 90,
+   "chance_of_notice_90d_pct": 22,
+   "reasons": [
+    {
+     "label": "Slow tickets",
+     "points_lost": 24.0,
+     "fact": "0 tickets open for more than 5 days, 1 escalated and 3 reminders from the client in the last 60 days.",
+     "sources": [
+      "#78074"
+     ]
+    },
+    {
+     "label": "Active users",
+     "points_lost": 8.6,
+     "fact": "10 logins a week in the last 4 weeks (the 12 weeks before: 17); 1.5 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "ZUS and imports",
+     "points_lost": 3.1,
+     "fact": "0 ZUS declarations rejected in the last 90 days; 2 tickets about imports in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points_lost": 8.9,
+     "fact": "Renewal on 2025-07-26, in 19 days.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-07-26",
+   "days_left": 19,
+   "price_change_pct": 0
+  },
+  "playbook": {
+   "id": "support_recovery",
+   "title": "Support recovery",
+   "when": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "urgent_decision_maker_call": false
+  },
+  "contacts": [
+   {
+    "id": "A1015-C1",
+    "role": "hr_lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1015-C2",
+    "role": "finance",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#78065",
+    "opened": "2025-03-11",
+    "closed": "2025-03-14",
+    "category": "access",
+    "escalated": false,
+    "text": "Nowy użytkownik z uprawnieniami do płac. Do zespołu dołącza nowa specjalistka ds. płac. Prosimy o założenie konta z dostępem do list płac, bez dostępu do ustawień firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#78066",
+    "opened": "2025-04-04",
+    "closed": "2025-04-07",
+    "category": "integration",
+    "escalated": false,
+    "text": "Połączenie z systemem rejestracji czasu pracy. Chcemy automatycznie przesyłać godziny z systemu kontroli wejść. Czy jest gotowe połączenie, czy potrzebny jest import plików?",
+    "reminders": []
+   },
+   {
+    "id": "#78067",
+    "opened": "2025-04-04",
+    "closed": "2025-04-06",
+    "category": "access",
+    "escalated": false,
+    "text": "Brak kodu weryfikacyjnego przy logowaniu. SMS z kodem do drugiego etapu logowania nie dociera od rana. Cały dział płac jest zablokowany przed zamknięciem marca.",
+    "reminders": []
+   },
+   {
+    "id": "#78068",
+    "opened": "2025-04-26",
+    "closed": "2025-04-28",
+    "category": "leave",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#78069",
+    "opened": "2025-04-26",
+    "closed": "2025-04-28",
+    "category": "ppk",
+    "escalated": false,
+    "text": "Błędna składka PPK w liście płac. Składka pracownika do PPK wynosi 8% zamiast ustalonej w deklaracji. Prosimy o korektę ustawień i przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#78070",
+    "opened": "2025-04-28",
+    "closed": "2025-04-29",
+    "category": "how_to",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": []
+   },
+   {
+    "id": "#78071",
+    "opened": "2025-05-13",
+    "closed": "2025-05-16",
+    "category": "how_to",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#78072",
+    "opened": "2025-05-17",
+    "closed": "2025-05-20",
+    "category": "import",
+    "escalated": false,
+    "text": "Zdublowane osoby po imporcie. Po wczytaniu pliku kadrowego kilku pracowników pojawiło się dwa razy. Jak bezpiecznie usunąć duplikaty bez utraty historii?",
+    "reminders": []
+   },
+   {
+    "id": "#78073",
+    "opened": "2025-05-18",
+    "closed": "2025-05-22",
+    "category": "zus",
+    "escalated": false,
+    "text": "Korekta deklaracji ZUS nie wysyła się. Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje. Termin korekty jest bliski.",
+    "reminders": [
+     {
+      "date": "2025-05-21",
+      "text": "Zgłoszenie #78073 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#78074",
+    "opened": "2025-06-07",
+    "closed": "2025-06-15",
+    "category": "import",
+    "escalated": true,
+    "text": "Import czasu pracy z pliku nie działa. Plik z ewidencją czasu pracy za maj wczytuje się, ale godziny nie pojawiają się u pracowników. Potrzebujemy pomocy z formatem.",
+    "reminders": [
+     {
+      "date": "2025-06-10",
+      "text": "Zgłoszenie #78074 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#78075",
+    "opened": "2025-06-07",
+    "closed": "2025-06-12",
+    "category": "leave",
+    "escalated": false,
+    "text": "Urlop zaległy nie przeniósł się na nowy rok. Na początku roku nie przeszły dni z poprzedniego okresu. Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "reminders": []
+   },
+   {
+    "id": "#78076",
+    "opened": "2025-06-20",
+    "closed": "2025-06-25",
+    "category": "leave",
+    "escalated": false,
+    "text": "Ekwiwalent za niewykorzystany urlop. Przy rozwiązaniu umowy ekwiwalent policzył się za inną liczbę dni niż wynika z karty urlopowej. Chcemy poznać sposób wyliczenia.",
+    "reminders": [
+     {
+      "date": "2025-06-23",
+      "text": "Czekamy na odpowiedź od kilku dni. Prosimy o kontakt jeszcze dziś, bo termin wypłat jest bliski."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M07434",
+    "date": "2025-03-19",
+    "kind": "nps",
+    "from": "hr_lead",
+    "topics": [],
+    "text": "",
+    "nps_score": 10
+   },
+   {
+    "id": "M07424",
+    "date": "2025-05-22",
+    "kind": "note",
+    "from": "csm",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Według rozmówcy wdrożenie przebiegło bez problemów."
+   },
+   {
+    "id": "M07430",
+    "date": "2025-06-15",
+    "kind": "email",
+    "from": "hr_lead",
+    "topics": [],
+    "text": "Zastanawiamy się nad prezentami świątecznymi dla pracowników; czy cena upominku ma wpływ na składki?"
+   }
+  ],
+  "payroll_runs": [
+   {
+    "id": "payroll:2025-02",
+    "period": "2025-02",
+    "run_date": "2025-03-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run_date": "2025-04-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run_date": "2025-05-08",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run_date": "2025-06-09",
+    "status": "on_time",
+    "corrections": 0,
+    "zus": "accepted"
+   }
+  ],
+  "late_invoices": [
+   {
+    "id": "FV/021573",
+    "due": "2025-06-15",
+    "paid": "2025-06-19",
+    "amount_pln": 1716.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Maronex Edukacja is At-risk (health 55.4) with renewal on 2025-07-26, mainly because tickets drew reminders and one escalation, while payroll runs themselves stayed on time.",
+  "situation": [
+   {
+    "text": "Health score is 55.4 (At-risk). Chance of notice in 90 days is 22 pct. Renewal is on 2025-07-26, 19 days left, with price change 0. The largest loss is Slow tickets (24.0 points).",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Ticket #78074 (import of working-time file, opened 2025-06-07, closed 2025-06-15) was escalated and had a client reminder on 2025-06-10. Earlier, #78073 (ZUS correction not sending) had a reminder on 2025-05-21. Later, #78076 (leave payout calculation) had a reminder on 2025-06-23. All tickets in the data are closed.",
+    "sources": [
+     "#78074",
+     "#78073",
+     "#78076",
+     "score"
+    ]
+   },
+   {
+    "text": "Problems repeat in two areas: imports (#78072, #78074) and leave balances (#78068, #78075, #78076). The data does not show why they keep coming back.",
+    "sources": [
+     "#78072",
+     "#78074",
+     "#78068",
+     "#78075",
+     "#78076"
+    ]
+   },
+   {
+    "text": "Usage fell: 10 logins a week in the last 4 weeks (the 12 weeks before: 17), and 1.5 of 4 licensed users active per week.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll runs from 2025-02 to 2025-05 were on time with 0 corrections and ZUS accepted. Invoice FV/021573 (due 2025-06-15) was paid on 2025-06-19. NPS was 10 on 2025-03-19. The data has no client message about the renewal.",
+    "sources": [
+     "payroll:2025-02",
+     "payroll:2025-03",
+     "payroll:2025-04",
+     "payroll:2025-05",
+     "FV/021573",
+     "M07434"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#78074",
+    "quote": "Plik z ewidencją czasu pracy za maj wczytuje się, ale godziny nie pojawiają się u pracowników.",
+    "meaning": "The May working-time file loads, but the hours do not appear for employees.",
+    "why_it_matters": "This is the escalated ticket and the latest import problem, so it is the likeliest topic if the client raises support."
+   },
+   {
+    "source": "#78073",
+    "quote": "Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje.",
+    "meaning": "We prepared the May declaration correction, but nothing happens after clicking send.",
+    "why_it_matters": "The ticket said the correction deadline was close and a reminder followed on 2025-05-21, so it shows how a ZUS issue was handled."
+   },
+   {
+    "source": "#78076",
+    "quote": "Przy rozwiązaniu umowy ekwiwalent policzył się za inną liczbę dni niż wynika z karty urlopowej.",
+    "meaning": "On contract termination, the payout was calculated for a different number of days than the leave card shows.",
+    "why_it_matters": "It is the most recent ticket in the data and had a reminder on 2025-06-23, with payout dates close."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the recent issues (imports, leave balances, ZUS correction) are fully resolved on your side, and which still need work?",
+   "How is the working-time import running now, and who in your team uses it before each payroll run?",
+   "What needs to be decided or prepared on your side before the renewal on 2025-07-26?"
+  ],
+  "playbook_note": "Support recovery fits because the client sent reminders on three tickets (#78073, #78074, #78076), one ticket (#78074) was escalated, and the Slow tickets reason is the largest score loss at 24.0 points. The data shows no ticket open more than 5 days now, so the focus is confirming status and one owner before renewal.",
+  "avoid": [
+   "Do not promise fix dates or outcomes before the support lead confirms the status and owner of each ticket.",
+   "Do not treat the NPS of 10 or the on-time payroll runs as proof the account is safe; the score is At-risk."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12967,
+  "output_tokens": 2378,
+  "cost_usd": 0.0693455,
+  "latency_s": 16.444189292029478,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

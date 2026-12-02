@@ -1,0 +1,324 @@
+{
+ "key": "A1283_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A1283",
+   "name": "Lumillis Sklepy sp. k.",
+   "size": "large",
+   "sector": "Retail",
+   "city": "Tarnów",
+   "plan": "Enterprise",
+   "licensed users": 10,
+   "modules paid for": [
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-08-26",
+   "ARR, PLN": 32900,
+   "employees on payroll": 498,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 66.3,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 10,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 18.7,
+     "fact": "7 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 2.",
+     "sources": []
+    },
+    {
+     "label": "Payroll runs",
+     "points lost": 15.0,
+     "fact": "1 of the last 3 payroll runs had problems (2026-10: 6 corrections).",
+     "sources": [
+      "payroll:2026-10"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-08-26",
+   "days left": 269,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1283-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1283-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88017",
+    "opened": "2026-08-07",
+    "closed": "2026-08-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#88018",
+    "opened": "2026-08-13",
+    "closed": "2026-08-16",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 541 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": []
+   },
+   {
+    "id": "#88019",
+    "opened": "2026-09-08",
+    "closed": "2026-09-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#88020",
+    "opened": "2026-09-10",
+    "closed": "2026-09-13",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#88021",
+    "opened": "2026-09-18",
+    "closed": "2026-09-20",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Raport urlopów niewykorzystanych w firmie. Zestawienie niewykorzystanych dni dla 529 osób pokazuje wartości ujemne. Prosimy o sprawdzenie raportu przed rozmową z zarządem.",
+    "reminders": []
+   },
+   {
+    "id": "#88022",
+    "opened": "2026-10-01",
+    "closed": "2026-10-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Zdublowane zapisy w programie finansowym. Po ponownym zatwierdzeniu listy płac w programie finansowym pojawiły się podwójne dokumenty na kwotę 34 500 zł.",
+    "reminders": []
+   },
+   {
+    "id": "#88023",
+    "opened": "2026-10-05",
+    "closed": "2026-10-10",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   },
+   {
+    "id": "#88024",
+    "opened": "2026-10-30",
+    "closed": "2026-10-31",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#88025",
+    "opened": "2026-10-31",
+    "closed": "2026-11-01",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#88026",
+    "opened": "2026-11-01",
+    "closed": "2026-11-02",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Dodatek za pracę w niedzielę nie naliczony. Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków. Prosimy o poprawę naliczeń za październik. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   },
+   {
+    "id": "#88027",
+    "opened": "2026-11-03",
+    "closed": "2026-11-06",
+    "category": "bug",
+    "escalated": false,
+    "text": "Powiadomienia e-mail nie wychodzą. System nie wysyła pracownikom e-maili z paskami wynagrodzenia, mimo że wysyłka jest włączona. Dotyczy list za ostatnie dwa miesiące.",
+    "reminders": []
+   },
+   {
+    "id": "#88028",
+    "opened": "2026-11-09",
+    "closed": "2026-11-11",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Zaokrąglenie składki PPK. Suma składek PPK w zestawieniu różni się o 33 300 zł od sumy z pasków. Wygląda na problem z zaokrąglaniem.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09371",
+    "date": "2026-08-29",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Klient poprosił o potwierdzenie, że przelew na kwotę 35 400 zł został zaksięgowany."
+   },
+   {
+    "id": "M09372",
+    "date": "2026-11-16",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Właścicielka powiedziała, że audytor pochwalił porządek w ich dokumentacji kadrowej."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 6,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Lumillis Sklepy is At-risk (health 66.3): payroll-day tickets are well above this client's normal, and the October run needed 6 corrections.",
+  "situation": [
+   {
+    "text": "Health score is 66.3, status At-risk, with a 10% chance of notice in the next 90 days. The two biggest losses: 7 tickets on payroll days (25th to 5th) in the last 60 days, where normal for this client is 2; and 1 of the last 3 payroll runs had problems.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The October payroll ran on time and the ZUS declaration was accepted, but there were 6 corrections after the run. The August and September runs had 0 corrections.",
+    "sources": [
+     "payroll:2026-10",
+     "payroll:2026-09",
+     "payroll:2026-08"
+    ]
+   },
+   {
+    "text": "Around the October run the client opened three payroll calculation tickets: overtime hours for shift and part-time staff missing from the payroll (#88024 on 2026-10-30, repeated as #88025 on 2026-10-31), and Sunday supplements not calculated for October (#88026, opened 2026-11-01). All were closed within a day. The data does not show whether these are the 6 corrections.",
+    "sources": [
+     "#88024",
+     "#88025",
+     "#88026",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Problems repeat. The e-mail payslip notification bug was reported in September (#88020) and again in November (#88027). The labour-cost-by-department report question came twice (#88019, #88023). In November a PPK ticket (#88028) reported a 33 300 zł difference between the PPK total and the payslips. In October the client reported duplicate finance-system documents worth 34 500 zł (#88022). All tickets are closed and none was escalated. The data does not show the root causes.",
+    "sources": [
+     "#88020",
+     "#88027",
+     "#88019",
+     "#88023",
+     "#88028",
+     "#88022"
+    ]
+   },
+   {
+    "text": "Positive and commercial context: on 2026-11-16 the owner said an auditor praised the order of their HR documentation. There are no late invoices. Renewal is 2027-08-26 (269 days left), with a 9% price list change. The HR and payroll lead and the chief accountant are both active contacts.",
+    "sources": [
+     "M09372",
+     "renewal",
+     "A1283-C1",
+     "A1283-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#88026",
+    "quote": "Pracownicy sklepu, którzy pracowali w niedziele, mają na paskach tylko podstawę bez dodatków.",
+    "meaning": "Store employees who worked on Sundays have only base pay on their payslips, with no supplements.",
+    "why_it_matters": "It is a payroll calculation error for October that reached employee payslips. Ask what was corrected and whether it is fixed for the next run."
+   },
+   {
+    "source": "#88028",
+    "quote": "Suma składek PPK w zestawieniu różni się o 33 300 zł od sumy z pasków.",
+    "meaning": "The PPK contribution total in the report differs by 33 300 zł from the total on the payslips.",
+    "why_it_matters": "It is the latest ticket (2026-11-09). Confirm that the difference is resolved before the next payroll."
+   },
+   {
+    "source": "M09372",
+    "quote": "Właścicielka powiedziała, że audytor pochwalił porządek w ich dokumentacji kadrowej.",
+    "meaning": "The owner said the auditor praised the order in their HR documentation.",
+    "why_it_matters": "It shows the client values the documentation side of the service. You can use it as a base for the payroll conversation."
+   }
+  ],
+  "questions_for_the_call": [
+   "What went wrong in the October payroll, which of the 6 corrections are done, and is anything still open?",
+   "Who on your side should we call on payroll days, and which dates is the next payroll planned for?",
+   "The e-mail payslip notifications and the labour-cost report came up more than once. Are they working now, and what do you still need from us?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the October run needed 6 corrections and tickets on payroll days were 7 against a normal of 2. The playbook is built for this: review the last runs, agree who to call on payroll days, and offer a checked test run before the next payroll.",
+  "avoid": [
+   "Do not raise the 9% price list change or the renewal on this call. The topic is payroll stability.",
+   "Do not name a cause for the October corrections or the PPK difference. The data does not show one; ask the client and the payroll specialist."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12670,
+  "output_tokens": 2521,
+  "cost_usd": 0.0690649,
+  "latency_s": 17.705281167000066,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

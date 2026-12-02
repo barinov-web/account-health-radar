@@ -1,0 +1,246 @@
+{
+ "key": "A0114_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0114",
+   "name": "Velorpol Partners sp. z o.o.",
+   "size": "small",
+   "sector": "Professional services",
+   "city": "Gdańsk",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2023-04-08",
+   "ARR, PLN": 3300,
+   "employees on payroll": 22,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 73.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 6,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 0 tickets about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-08"
+     ]
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-09-12.",
+     "sources": [
+      "M00842"
+     ]
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-04-08",
+   "days left": 129,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0114-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0114-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#44423",
+    "opened": "2026-09-06",
+    "closed": "2026-09-09",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": []
+   },
+   {
+    "id": "#44424",
+    "opened": "2026-09-08",
+    "closed": "2026-09-22",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Niezgodność składek w deklaracji. Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 12% w części składki chorobowej. Prosimy o analizę.",
+    "reminders": []
+   },
+   {
+    "id": "#44425",
+    "opened": "2026-09-30",
+    "closed": "2026-10-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00842",
+    "date": "2026-09-12",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 5
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/002454",
+    "due": "2026-08-15",
+    "paid": "2026-08-21",
+    "amount, PLN": 288.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Velorpol Partners is At-risk (health 73.6), mainly because of a rejected ZUS declaration in the 2026-08 payroll, a 5 out of 10 NPS answer and no meetings in the last 12 months.",
+  "situation": [
+   {
+    "text": "Health score is 73.6, status At-risk, with a 6% chance of notice in the next 90 days. The biggest loss of points (14.7) is ZUS and imports, then NPS (7.2), then meetings (4.5). Renewal is 2027-04-08, 129 days left, and the price list changes by 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-08 payroll (run 2026-09-08) was on time with 0 corrections, but its ZUS declaration was rejected. Ticket #44424 (opened 2026-09-08, closed 2026-09-22) reported that the contribution summary in the program differed from what ZUS accepted by 12% in the sickness contribution part. The data does not show why the declaration was rejected or how the ticket was fixed.",
+    "sources": [
+     "payroll:2026-08",
+     "#44424"
+    ]
+   },
+   {
+    "text": "Since then, the 2026-09 and 2026-10 payrolls were on time, with 0 corrections and accepted ZUS declarations.",
+    "sources": [
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead gave an NPS of 5 out of 10 on 2026-09-12, with no comment text. The data does not show why.",
+    "sources": [
+     "M00842",
+     "A0114-C1"
+    ]
+   },
+   {
+    "text": "Two other tickets were closed in September and October. #44423 (2026-09-06 to 2026-09-09) asked to limit what department managers see to their own team's leave and working time. #44425 (2026-09-30 to 2026-10-02) asked where to set a settlement period longer than a month and what happens to existing schedules. The score shows no meetings in the last 12 months. Invoice FV/002454 (288.0 PLN) was due 2026-08-15 and paid 2026-08-21.",
+    "sources": [
+     "#44423",
+     "#44425",
+     "score",
+     "FV/002454"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#44424",
+    "quote": "Zestawienie składek w programie nie zgadza się z tym, co przyjął ZUS, o 12% w części składki chorobowej.",
+    "meaning": "The contribution summary in the program does not match what ZUS accepted, by 12% in the sickness contribution part.",
+    "why_it_matters": "This is the client's own description of the ZUS problem. Check that it is fully resolved, since the two later declarations were accepted."
+   },
+   {
+    "source": "#44425",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than a month.",
+    "why_it_matters": "It is a planned change in how the client runs working time. It could affect upcoming payroll runs."
+   },
+   {
+    "source": "#44423",
+    "quote": "Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu.",
+    "meaning": "Department managers should see only the leave and working time of their own team.",
+    "why_it_matters": "It shows an access need the client raised. Confirm it was settled."
+   }
+  ],
+  "questions_for_the_call": [
+   "What was done on the client's side and ours after the rejected ZUS declaration for 2026-08, and is anything about the sickness contribution still open?",
+   "Has the longer settlement period for working time been introduced yet, and when will the first payroll run under it be?",
+   "Who should we call on payroll days, and what would you want from us before the next payroll?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because the 2026-08 ZUS declaration was rejected and ticket #44424 on a contribution mismatch followed. The playbook applies to rejected ZUS filings. The later runs were clean, so the focus is to confirm the fix and agree on a checked test run before the next payroll.",
+  "avoid": [
+   "Do not state or guess why the ZUS declaration was rejected or why the NPS was 5 out of 10. The data does not show either.",
+   "Do not lead with the renewal or the 9% price list change. The playbook goal is payroll stability first."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11231,
+  "output_tokens": 2336,
+  "cost_usd": 0.0614589,
+  "latency_s": 15.864072625001427,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

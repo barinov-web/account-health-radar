@@ -1,0 +1,193 @@
+{
+ "batch": "B0314",
+ "ids": [
+  "M08602",
+  "M08604",
+  "M08603",
+  "M08605",
+  "M08606",
+  "M08615",
+  "M08607",
+  "M08610",
+  "M08611",
+  "M08616",
+  "M08608",
+  "M08609",
+  "M08612",
+  "M08613",
+  "M08614",
+  "M08617",
+  "M08621",
+  "M08618",
+  "M08622",
+  "M08623",
+  "M08619",
+  "M08624",
+  "M08625",
+  "M08626",
+  "M08627"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M08602",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08604",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08603",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08605",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M08606",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08615",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08607",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08610",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08611",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M08616",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M08608",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M08609",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08612",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M08613",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08614",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08617",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M08621",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08618",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M08622",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08623",
+    "topics": []
+   },
+   {
+    "id": "M08619",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M08624",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08625",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M08626",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M08627",
+    "topics": [
+     "billing"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11115,
+  "output_tokens": 1834,
+  "cost_usd": 0.00278032,
+  "latency_s": 9.103044707968365,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

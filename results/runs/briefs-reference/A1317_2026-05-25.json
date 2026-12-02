@@ -1,0 +1,289 @@
+{
+ "key": "A1317_2026-05-25",
+ "facts": {
+  "date of the call": "2026-05-25",
+  "account": {
+   "id": "A1317",
+   "name": "Velarlia IT sp. k.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Bydgoszcz",
+   "plan": "Pro",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-11-10",
+   "ARR, PLN": 15000,
+   "employees on payroll": 175,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 29.5,
+     "fact": "3 logins a week in the last 4 weeks (the 12 weeks before: 9); 0.8 of 2 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-11-10",
+   "days left": 169,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1317-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1317-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88709",
+    "opened": "2026-01-31",
+    "closed": "2026-02-02",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Ulga dla młodych w PIT-11. Dla pracowników poniżej 26 lat w PIT-11 nie widać zwolnienia z podatku. Nie wiemy, czy trzeba coś ustawić w kartotece.",
+    "reminders": []
+   },
+   {
+    "id": "#88710",
+    "opened": "2026-02-27",
+    "closed": "2026-02-28",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Korekta PIT-11 po zmianie list płac. Po poprawieniu listy płac za luty trzeba skorygować już wysłany PIT-11. Jak wygenerować korektę?",
+    "reminders": []
+   },
+   {
+    "id": "#88711",
+    "opened": "2026-03-06",
+    "closed": "2026-03-08",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zamknąć miesiąc rozliczeniowy. Pierwszy raz zamykamy listę płac samodzielnie. Jakie kroki trzeba wykonać przed zatwierdzeniem i w jakiej kolejności?",
+    "reminders": []
+   },
+   {
+    "id": "#88712",
+    "opened": "2026-03-13",
+    "closed": "2026-03-15",
+    "category": "user access",
+    "escalated": false,
+    "text": "Blokada konta nieaktywnego użytkownika. Konto stażysty, którego umowa wygasła, nadal jest aktywne. Prosimy o instrukcję, jak je zablokować bez utraty historii działań.",
+    "reminders": []
+   },
+   {
+    "id": "#88713",
+    "opened": "2026-03-24",
+    "closed": "2026-03-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Naliczenie urlopu dla nowo zatrudnionych. Dla osób zatrudnionych od 13. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego. Prosimy o sprawdzenie reguł.",
+    "reminders": []
+   },
+   {
+    "id": "#88714",
+    "opened": "2026-04-05",
+    "closed": "2026-04-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Filtr w zestawieniu pracowników nie działa. Filtrowanie listy pracowników po dziale zwraca wszystkie osoby bez względu na wybór. Wczoraj działało poprawnie.",
+    "reminders": []
+   },
+   {
+    "id": "#88715",
+    "opened": "2026-05-16",
+    "closed": "2026-05-17",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09515",
+    "date": "2026-01-25",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "training"
+    ],
+    "text": "Klient poprosił o spotkanie online, na którym zostanie pokazany moduł PPK."
+   },
+   {
+    "id": "M09517",
+    "date": "2026-03-18",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę.",
+    "NPS score (0-10)": 10
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-27",
+    "status": "on time",
+    "corrections after the run": 1,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/027495",
+    "due": "2026-03-15",
+    "paid": "2026-03-21",
+    "amount, PLN": 1310.0
+   },
+   {
+    "id": "FV/027497",
+    "due": "2026-05-15",
+    "paid": "2026-05-24",
+    "amount, PLN": 1317.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Velarlia IT is At-risk with a health score of 70.5, mainly because logins fell: 3 logins a week in the last 4 weeks against 9 in the 12 weeks before.",
+  "situation": [
+   {
+    "text": "Health score is 70.5 (At-risk), with a 7% chance of notice in the next 90 days. The only listed reason is logins: 29.5 points lost. 3 logins a week in the last 4 weeks (the 12 weeks before: 9), and 0.8 of 2 licensed users active per week. The data does not show why logins dropped.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client pays for PPK, leave, e-files and the employee portal, for 175 employees on payroll with 2 licensed users. On 2026-01-25 the client asked for an online meeting to show the PPK module. The data does not show whether it took place or how the modules are used.",
+    "sources": [
+     "M09515"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well: the January to April runs were all on time and all ZUS declarations were accepted. One correction was made after the February run. On 2026-03-18 the HR and payroll lead gave an NPS of 10 and wrote that payroll preparation became much shorter.",
+    "sources": [
+     "payroll:2026-01",
+     "payroll:2026-02",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "M09517"
+    ]
+   },
+   {
+    "text": "All tickets are closed and none was escalated. Several are how-to or setup questions: closing the payroll month on their own for the first time (#88711), blocking an inactive user account (#88712), and leave accrual for new hires (#88713). The latest, #88715, opened 2026-05-16 and closed 2026-05-17: an absence file import changed nothing in employee calendars and gave no error message. The data does not show whether the absences are now in the calendars.",
+    "sources": [
+     "#88711",
+     "#88712",
+     "#88713",
+     "#88715"
+    ]
+   },
+   {
+    "text": "Two invoices were paid late: FV/027495 (due 2026-03-15, paid 2026-03-21, 1310.0 PLN) and FV/027497 (due 2026-05-15, paid 2026-05-24, 1317.0 PLN). Renewal is on 2026-11-10, 169 days away, with a 9% price list change.",
+    "sources": [
+     "FV/027495",
+     "FV/027497",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M09517",
+    "quote": "Dzięki Wam przygotowanie list płac skróciło się u nas o połowę.",
+    "meaning": "Thanks to you, preparing payroll lists now takes us half as long.",
+    "why_it_matters": "The client sees clear value in payroll. Build the adoption talk on that value and extend it to the modules they pay for but may not use."
+   },
+   {
+    "source": "M09515",
+    "quote": "Klient poprosił o spotkanie online, na którym zostanie pokazany moduł PPK.",
+    "meaning": "The client asked for an online meeting where the PPK module would be shown.",
+    "why_it_matters": "This is a call note, not the client's own words. It shows a PPK demo was requested. Check whether it happened and whether PPK is in use."
+   },
+   {
+    "source": "#88715",
+    "quote": "Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło.",
+    "meaning": "We loaded the absence file and nothing changed in the employees' calendars.",
+    "why_it_matters": "This is the most recent issue, from 2026-05-16, and it touches the leave and absence area. Confirm it is really solved."
+   }
+  ],
+  "questions_for_the_call": [
+   "Who on your side uses the system day to day now, and has that changed in recent weeks?",
+   "Which of the modules you pay for (PPK, leave, e-files, employee portal) do you use today, and which are not yet set up?",
+   "After the absence file import on 2026-05-16, are the absences now correct in the employee calendars, and what is still open from onboarding?"
+  ],
+  "playbook_note": "Adoption plan fits because activity is low: 0.8 of 2 licensed users are active per week and logins fell, while the client pays for PPK, leave, e-files and the employee portal. The PPK demo request and the leave and import tickets show these areas are not settled. The data does not show how each module is used, so the call should find that out first.",
+  "avoid": [
+   "Do not say why logins dropped or which modules are unused as if it were known. The data does not show it, so ask.",
+   "Do not open with the renewal or the 9% price list change, and do not raise the late invoices as the main topic. The call is about adoption."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11900,
+  "output_tokens": 2497,
+  "cost_usd": 0.0261638,
+  "latency_s": 18.80734083300922,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

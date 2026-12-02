@@ -1,0 +1,195 @@
+{
+ "batch": "B0004",
+ "ids": [
+  "M02996",
+  "M03008",
+  "M03082",
+  "M03119",
+  "M03206",
+  "M03244",
+  "M03245",
+  "M03306",
+  "M03313",
+  "M03391",
+  "M03408",
+  "M03418",
+  "M03427",
+  "M03426",
+  "M03504",
+  "M03506",
+  "M03523",
+  "M03536",
+  "M03541",
+  "M03569",
+  "M03609",
+  "M03637",
+  "M03639",
+  "M03653",
+  "M03704"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M02996",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03008",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03082",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03119",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M03206",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M03244",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M03245",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M03306",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03313",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03391",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03408",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M03418",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M03427",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M03426",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M03504",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M03506",
+    "topics": [
+     "cancellation"
+    ]
+   },
+   {
+    "id": "M03523",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03536",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M03541",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M03569",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M03609",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M03637",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M03639",
+    "topics": [
+     "contact_change"
+    ]
+   },
+   {
+    "id": "M03653",
+    "topics": [
+     "price"
+    ]
+   },
+   {
+    "id": "M03704",
+    "topics": [
+     "cancellation"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11147,
+  "output_tokens": 1702,
+  "cost_usd": 0.0027207200000000003,
+  "latency_s": 8.565377874998376,
+  "extra": {
+   "models": [
+    "claude-haiku-5-5"
+   ]
+  }
+ }
+}

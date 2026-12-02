@@ -1,0 +1,1973 @@
+{
+ "name": "final",
+ "rules": "rules-v2",
+ "tags": "tags-haiku-5-5",
+ "model": "final",
+ "bands": {
+  "at_risk_below": 73.7,
+  "healthy_from": 86.3
+ },
+ "period": [
+  "2026-04-06",
+  "2026-08-31"
+ ],
+ "events_period": [
+  "2026-04-06",
+  "2026-11-29"
+ ],
+ "account_weeks": 26232,
+ "positives": 683,
+ "alerts_per_week": 83.5,
+ "accounts_per_week": 1192.4,
+ "methods": {
+  "rules": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.22,
+    "recall": 0.592
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 6.55,
+    "recall_top20": 0.77,
+    "precision_top20": 0.1
+   },
+   "events": {
+    "notices": 80,
+    "detected": 64,
+    "detected_share": 0.8,
+    "ever_flagged_120d_share": 0.912,
+    "detected_30d_share": 0.65,
+    "detected_share_excl_silent": 0.87,
+    "detected_30d_share_excl_silent": 0.725,
+    "median_lead_days": 65,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 507500,
+    "playbook_matches_cause": "51/60",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 12,
+      "median_lead_days": 92
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 9,
+      "median_lead_days": 66
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 9,
+      "median_lead_days": 114
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 11,
+      "median_lead_days": 32
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 80
+     },
+     "price": {
+      "notices": 10,
+      "detected": 4,
+      "median_lead_days": 38
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 4,
+      "median_lead_days": 28
+     },
+     "support": {
+      "notices": 6,
+      "detected": 5,
+      "median_lead_days": 86
+     }
+    }
+   },
+   "probability": {
+    "ece": 0.0034,
+    "brier": 0.01896,
+    "brier_base_rate": 0.02536,
+    "bins": [
+     {
+      "predicted": 0.0064,
+      "observed": 0.0103,
+      "n": 2624
+     },
+     {
+      "predicted": 0.0064,
+      "observed": 0.0095,
+      "n": 2624
+     },
+     {
+      "predicted": 0.0064,
+      "observed": 0.0057,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0064,
+      "observed": 0.0053,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0064,
+      "observed": 0.005,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0082,
+      "observed": 0.008,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0107,
+      "observed": 0.0027,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0155,
+      "observed": 0.0133,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0274,
+      "observed": 0.0301,
+      "n": 2623
+     },
+     {
+      "predicted": 0.1602,
+      "observed": 0.1704,
+      "n": 2623
+     }
+    ]
+   },
+   "false_alarms": {
+    "flags_without_notice_180d": 1354,
+    "share_of_flags": 0.737,
+    "accounts": 357,
+    "why": {
+     "no episode (noise)": 511,
+     "one_off_error": 309,
+     "late_payment": 144,
+     "contact_handover": 115,
+     "support_spike": 84,
+     "price_question": 64,
+     "competitor_stay": 51,
+     "leaves later (notice after the data ends)": 34,
+     "downsize_stay": 28,
+     "gives notice 6+ months later": 14
+    }
+   },
+   "event_list": [
+    {
+     "account_id": "A0026",
+     "notice": "2026-05-07",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 9700,
+     "detected": true,
+     "first_flag": "2026-02-02",
+     "lead_days": 94,
+     "reasons_at_flag": [
+      "usage",
+      "payday_tickets",
+      "contact_change"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0033",
+     "notice": "2026-04-28",
+     "story": "price",
+     "weeks_scored": 18,
+     "ever_flagged_120d": false,
+     "arr_pln": 39800,
+     "detected": false
+    },
+    {
+     "account_id": "A0087",
+     "notice": "2026-09-28",
+     "story": "price",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 5000,
+     "detected": true,
+     "first_flag": "2026-08-24",
+     "lead_days": 35,
+     "reasons_at_flag": [
+      "risk_topics",
+      "nps",
+      "contact_change"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0088",
+     "notice": "2026-10-26",
+     "story": "support",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 2700,
+     "detected": true,
+     "first_flag": "2026-10-26",
+     "lead_days": 0,
+     "reasons_at_flag": [
+      "risk_topics",
+      "meetings"
+     ],
+     "playbook_at_flag": "check_in",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0113",
+     "notice": "2026-06-12",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3000,
+     "detected": true,
+     "first_flag": "2026-05-11",
+     "lead_days": 32,
+     "reasons_at_flag": [
+      "risk_topics",
+      "bureau"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0138",
+     "notice": "2026-11-26",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 5400,
+     "detected": true,
+     "first_flag": "2026-08-31",
+     "lead_days": 87,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "risk_topics",
+      "usage"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0150",
+     "notice": "2026-06-25",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4400,
+     "detected": false
+    },
+    {
+     "account_id": "A0155",
+     "notice": "2026-08-27",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 10200,
+     "detected": true,
+     "first_flag": "2026-08-03",
+     "lead_days": 24,
+     "reasons_at_flag": [
+      "risk_topics",
+      "nps"
+     ],
+     "playbook_at_flag": "value_review",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0158",
+     "notice": "2026-08-01",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3200,
+     "detected": true,
+     "first_flag": "2026-06-22",
+     "lead_days": 40,
+     "reasons_at_flag": [
+      "employees",
+      "meetings",
+      "nps"
+     ],
+     "playbook_at_flag": "right_size",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0194",
+     "notice": "2026-07-29",
+     "story": "support",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 22100,
+     "detected": true,
+     "first_flag": "2026-04-27",
+     "lead_days": 93,
+     "reasons_at_flag": [
+      "open_tickets",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "support_recovery",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0203",
+     "notice": "2026-07-08",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 10000,
+     "detected": true,
+     "first_flag": "2026-04-06",
+     "lead_days": 93,
+     "reasons_at_flag": [
+      "payday_tickets",
+      "payroll_quality",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0218",
+     "notice": "2026-10-07",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6500,
+     "detected": true,
+     "first_flag": "2026-08-17",
+     "lead_days": 51,
+     "reasons_at_flag": [
+      "employees",
+      "meetings",
+      "nps"
+     ],
+     "playbook_at_flag": "right_size",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0231",
+     "notice": "2026-07-16",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 20300,
+     "detected": true,
+     "first_flag": "2026-07-13",
+     "lead_days": 3,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics",
+      "zus_import"
+     ],
+     "playbook_at_flag": "check_in",
+     "playbook_right": null
+    },
+    {
+     "account_id": "A0243",
+     "notice": "2026-10-30",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 9400,
+     "detected": true,
+     "first_flag": "2026-09-14",
+     "lead_days": 46,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "open_tickets"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": null
+    },
+    {
+     "account_id": "A0250",
+     "notice": "2026-07-08",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4200,
+     "detected": true,
+     "first_flag": "2026-05-04",
+     "lead_days": 65,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": null
+    },
+    {
+     "account_id": "A0308",
+     "notice": "2026-11-27",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 34100,
+     "detected": true,
+     "first_flag": "2026-11-16",
+     "lead_days": 11,
+     "reasons_at_flag": [
+      "risk_topics",
+      "open_tickets",
+      "nps"
+     ],
+     "playbook_at_flag": "support_recovery",
+     "playbook_right": null
+    },
+    {
+     "account_id": "A0376",
+     "notice": "2026-10-04",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4600,
+     "detected": true,
+     "first_flag": "2026-08-17",
+     "lead_days": 48,
+     "reasons_at_flag": [
+      "risk_topics",
+      "bureau"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0387",
+     "notice": "2026-06-23",
+     "story": "downsizing",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 3000,
+     "detected": true,
+     "first_flag": "2026-03-23",
+     "lead_days": 92,
+     "reasons_at_flag": [
+      "risk_topics",
+      "usage",
+      "bureau"
+     ],
+     "playbook_at_flag": "right_size",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0413",
+     "notice": "2026-04-18",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 22600,
+     "detected": true,
+     "first_flag": "2025-12-22",
+     "lead_days": 117,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "risk_topics",
+      "usage"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0416",
+     "notice": "2026-06-23",
+     "story": "contact_change",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 3600,
+     "detected": true,
+     "first_flag": "2026-02-23",
+     "lead_days": 120,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change",
+      "modules"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0446",
+     "notice": "2026-09-24",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 5900,
+     "detected": true,
+     "first_flag": "2026-07-20",
+     "lead_days": 66,
+     "reasons_at_flag": [
+      "zus_import",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0452",
+     "notice": "2026-04-08",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 2600,
+     "detected": true,
+     "first_flag": "2026-03-02",
+     "lead_days": 37,
+     "reasons_at_flag": [
+      "risk_topics",
+      "usage"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0509",
+     "notice": "2026-05-07",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6200,
+     "detected": true,
+     "first_flag": "2026-02-09",
+     "lead_days": 87,
+     "reasons_at_flag": [
+      "contact_change",
+      "usage",
+      "bureau"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0553",
+     "notice": "2026-05-24",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 22500,
+     "detected": false
+    },
+    {
+     "account_id": "A0557",
+     "notice": "2026-10-17",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6500,
+     "detected": true,
+     "first_flag": "2026-08-31",
+     "lead_days": 47,
+     "reasons_at_flag": [
+      "payday_tickets",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0588",
+     "notice": "2026-05-31",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": false,
+     "arr_pln": 42600,
+     "detected": false
+    },
+    {
+     "account_id": "A0590",
+     "notice": "2026-10-08",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3700,
+     "detected": true,
+     "first_flag": "2026-09-07",
+     "lead_days": 31,
+     "reasons_at_flag": [
+      "usage",
+      "zus_import"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0617",
+     "notice": "2026-07-13",
+     "story": "price",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 4600,
+     "detected": true,
+     "first_flag": "2026-06-01",
+     "lead_days": 42,
+     "reasons_at_flag": [
+      "risk_topics",
+      "meetings"
+     ],
+     "playbook_at_flag": "value_review",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0624",
+     "notice": "2026-05-02",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 17700,
+     "detected": true,
+     "first_flag": "2026-02-09",
+     "lead_days": 82,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "zus_import",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0633",
+     "notice": "2026-10-28",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": false,
+     "arr_pln": 13200,
+     "detected": false
+    },
+    {
+     "account_id": "A0666",
+     "notice": "2026-05-11",
+     "story": "downsizing",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 3100,
+     "detected": true,
+     "first_flag": "2026-04-13",
+     "lead_days": 28,
+     "reasons_at_flag": [
+      "employees",
+      "usage",
+      "overdue"
+     ],
+     "playbook_at_flag": "value_review",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0678",
+     "notice": "2026-05-08",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 5400,
+     "detected": false
+    },
+    {
+     "account_id": "A0690",
+     "notice": "2026-06-04",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 17100,
+     "detected": true,
+     "first_flag": "2026-03-16",
+     "lead_days": 80,
+     "reasons_at_flag": [
+      "nps",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0709",
+     "notice": "2026-04-25",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3200,
+     "detected": true,
+     "first_flag": "2025-12-29",
+     "lead_days": 117,
+     "reasons_at_flag": [
+      "usage",
+      "modules",
+      "contact_change"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0750",
+     "notice": "2026-10-18",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6800,
+     "detected": false
+    },
+    {
+     "account_id": "A0754",
+     "notice": "2026-06-26",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 7900,
+     "detected": true,
+     "first_flag": "2026-05-04",
+     "lead_days": 53,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics",
+      "nps"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0782",
+     "notice": "2026-06-11",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": false,
+     "arr_pln": 3200,
+     "detected": false
+    },
+    {
+     "account_id": "A0785",
+     "notice": "2026-07-20",
+     "story": "outsourcing",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 4800,
+     "detected": true,
+     "first_flag": "2026-06-29",
+     "lead_days": 21,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics",
+      "modules"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0796",
+     "notice": "2026-07-27",
+     "story": "contact_change",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 3500,
+     "detected": true,
+     "first_flag": "2026-04-27",
+     "lead_days": 91,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0798",
+     "notice": "2026-06-24",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 8000,
+     "detected": true,
+     "first_flag": "2026-06-08",
+     "lead_days": 16,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0807",
+     "notice": "2026-05-28",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6400,
+     "detected": true,
+     "first_flag": "2026-05-04",
+     "lead_days": 24,
+     "reasons_at_flag": [
+      "risk_topics",
+      "modules",
+      "meetings"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A0884",
+     "notice": "2026-05-09",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 12300,
+     "detected": false
+    },
+    {
+     "account_id": "A0885",
+     "notice": "2026-04-11",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4800,
+     "detected": true,
+     "first_flag": "2026-02-23",
+     "lead_days": 47,
+     "reasons_at_flag": [
+      "risk_topics",
+      "usage",
+      "open_tickets"
+     ],
+     "playbook_at_flag": "value_review",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0912",
+     "notice": "2026-10-09",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 7800,
+     "detected": true,
+     "first_flag": "2026-08-31",
+     "lead_days": 39,
+     "reasons_at_flag": [
+      "risk_topics"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0915",
+     "notice": "2026-10-27",
+     "story": "silent",
+     "weeks_scored": 18,
+     "ever_flagged_120d": false,
+     "arr_pln": 2400,
+     "detected": false
+    },
+    {
+     "account_id": "A0929",
+     "notice": "2026-07-24",
+     "story": "support",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 2900,
+     "detected": true,
+     "first_flag": "2026-07-06",
+     "lead_days": 18,
+     "reasons_at_flag": [
+      "risk_topics",
+      "open_tickets"
+     ],
+     "playbook_at_flag": "support_recovery",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0944",
+     "notice": "2026-08-27",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 10800,
+     "detected": true,
+     "first_flag": "2026-06-08",
+     "lead_days": 80,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0949",
+     "notice": "2026-08-30",
+     "story": "support",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3200,
+     "detected": false
+    },
+    {
+     "account_id": "A0965",
+     "notice": "2026-05-10",
+     "story": "price",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 5600,
+     "detected": false
+    },
+    {
+     "account_id": "A0967",
+     "notice": "2026-05-05",
+     "story": "outsourcing",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 2900,
+     "detected": true,
+     "first_flag": "2026-04-27",
+     "lead_days": 8,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A0973",
+     "notice": "2026-07-27",
+     "story": "silent",
+     "weeks_scored": 18,
+     "ever_flagged_120d": false,
+     "arr_pln": 3500,
+     "detected": false
+    },
+    {
+     "account_id": "A0995",
+     "notice": "2026-07-16",
+     "story": "support",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6500,
+     "detected": true,
+     "first_flag": "2026-04-06",
+     "lead_days": 101,
+     "reasons_at_flag": [
+      "open_tickets",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "support_recovery",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1008",
+     "notice": "2026-07-20",
+     "story": "contact_change",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 2600,
+     "detected": true,
+     "first_flag": "2026-04-27",
+     "lead_days": 84,
+     "reasons_at_flag": [
+      "contact_change",
+      "usage",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1010",
+     "notice": "2026-04-15",
+     "story": "support",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 6700,
+     "detected": true,
+     "first_flag": "2026-01-19",
+     "lead_days": 86,
+     "reasons_at_flag": [
+      "open_tickets",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "support_recovery",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1038",
+     "notice": "2026-05-20",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3900,
+     "detected": true,
+     "first_flag": "2026-03-30",
+     "lead_days": 51,
+     "reasons_at_flag": [
+      "risk_topics",
+      "usage"
+     ],
+     "playbook_at_flag": "office_partnership",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1051",
+     "notice": "2026-05-23",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3200,
+     "detected": true,
+     "first_flag": "2026-02-09",
+     "lead_days": 103,
+     "reasons_at_flag": [
+      "usage",
+      "risk_topics",
+      "employees"
+     ],
+     "playbook_at_flag": "right_size",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1060",
+     "notice": "2026-06-14",
+     "story": "silent",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4600,
+     "detected": false
+    },
+    {
+     "account_id": "A1104",
+     "notice": "2026-07-15",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 5400,
+     "detected": true,
+     "first_flag": "2026-06-15",
+     "lead_days": 30,
+     "reasons_at_flag": [
+      "risk_topics",
+      "payroll_quality"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1115",
+     "notice": "2026-07-13",
+     "story": "silent",
+     "weeks_scored": 18,
+     "ever_flagged_120d": false,
+     "arr_pln": 6600,
+     "detected": false
+    },
+    {
+     "account_id": "A1121",
+     "notice": "2026-07-09",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 12900,
+     "detected": true,
+     "first_flag": "2026-03-16",
+     "lead_days": 115,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1126",
+     "notice": "2026-08-06",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3200,
+     "detected": true,
+     "first_flag": "2026-04-20",
+     "lead_days": 108,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1132",
+     "notice": "2026-07-01",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4200,
+     "detected": true,
+     "first_flag": "2026-04-13",
+     "lead_days": 79,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "risk_topics",
+      "meetings"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1152",
+     "notice": "2026-05-09",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 9800,
+     "detected": true,
+     "first_flag": "2026-02-09",
+     "lead_days": 89,
+     "reasons_at_flag": [
+      "zus_import",
+      "risk_topics",
+      "nps"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1184",
+     "notice": "2026-10-14",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3500,
+     "detected": true,
+     "first_flag": "2026-09-07",
+     "lead_days": 37,
+     "reasons_at_flag": [
+      "payday_tickets",
+      "risk_topics",
+      "employees"
+     ],
+     "playbook_at_flag": "right_size",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1196",
+     "notice": "2026-11-06",
+     "story": "payroll_errors",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 2600,
+     "detected": true,
+     "first_flag": "2026-08-17",
+     "lead_days": 81,
+     "reasons_at_flag": [
+      "payroll_quality",
+      "zus_import",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1206",
+     "notice": "2026-10-16",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 37600,
+     "detected": false
+    },
+    {
+     "account_id": "A1264",
+     "notice": "2026-05-24",
+     "story": "downsizing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 10300,
+     "detected": true,
+     "first_flag": "2026-03-02",
+     "lead_days": 83,
+     "reasons_at_flag": [
+      "employees",
+      "risk_topics",
+      "usage"
+     ],
+     "playbook_at_flag": "value_review",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A1274",
+     "notice": "2026-05-09",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 10600,
+     "detected": true,
+     "first_flag": "2026-01-12",
+     "lead_days": 117,
+     "reasons_at_flag": [
+      "usage",
+      "payday_tickets",
+      "modules"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1278",
+     "notice": "2026-05-13",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3500,
+     "detected": true,
+     "first_flag": "2026-05-04",
+     "lead_days": 9,
+     "reasons_at_flag": [
+      "risk_topics",
+      "onboarding",
+      "modules"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1281",
+     "notice": "2026-06-17",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3300,
+     "detected": true,
+     "first_flag": "2026-02-23",
+     "lead_days": 114,
+     "reasons_at_flag": [
+      "usage",
+      "open_tickets",
+      "onboarding"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1282",
+     "notice": "2026-06-29",
+     "story": "payroll_errors",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 12600,
+     "detected": true,
+     "first_flag": "2026-06-01",
+     "lead_days": 28,
+     "reasons_at_flag": [
+      "risk_topics",
+      "payroll_quality",
+      "onboarding"
+     ],
+     "playbook_at_flag": "payroll_stabilisation",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1290",
+     "notice": "2026-05-20",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4300,
+     "detected": true,
+     "first_flag": "2026-01-26",
+     "lead_days": 114,
+     "reasons_at_flag": [
+      "modules",
+      "usage",
+      "onboarding"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1300",
+     "notice": "2026-06-28",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 4000,
+     "detected": true,
+     "first_flag": "2026-04-27",
+     "lead_days": 62,
+     "reasons_at_flag": [
+      "risk_topics",
+      "onboarding",
+      "meetings"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1302",
+     "notice": "2026-08-07",
+     "story": "contact_change",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 3300,
+     "detected": true,
+     "first_flag": "2026-06-29",
+     "lead_days": 39,
+     "reasons_at_flag": [
+      "contact_change",
+      "usage",
+      "onboarding"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1306",
+     "notice": "2026-08-24",
+     "story": "contact_change",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 7600,
+     "detected": true,
+     "first_flag": "2026-05-04",
+     "lead_days": 112,
+     "reasons_at_flag": [
+      "usage",
+      "contact_change",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "new_contact_onboarding",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1308",
+     "notice": "2026-07-31",
+     "story": "outsourcing",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 2900,
+     "detected": true,
+     "first_flag": "2026-06-29",
+     "lead_days": 32,
+     "reasons_at_flag": [
+      "usage",
+      "modules",
+      "risk_topics"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": false
+    },
+    {
+     "account_id": "A1326",
+     "notice": "2026-10-12",
+     "story": "low_adoption",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 133200,
+     "detected": true,
+     "first_flag": "2026-06-15",
+     "lead_days": 119,
+     "reasons_at_flag": [
+      "usage",
+      "modules",
+      "onboarding"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1328",
+     "notice": "2026-09-16",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 32400,
+     "detected": true,
+     "first_flag": "2026-05-25",
+     "lead_days": 114,
+     "reasons_at_flag": [
+      "onboarding",
+      "modules",
+      "meetings"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1330",
+     "notice": "2026-11-03",
+     "story": "low_adoption",
+     "weeks_scored": 18,
+     "ever_flagged_120d": true,
+     "arr_pln": 3300,
+     "detected": true,
+     "first_flag": "2026-07-06",
+     "lead_days": 120,
+     "reasons_at_flag": [
+      "modules",
+      "onboarding",
+      "meetings"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    },
+    {
+     "account_id": "A1333",
+     "notice": "2026-11-06",
+     "story": "low_adoption",
+     "weeks_scored": 17,
+     "ever_flagged_120d": true,
+     "arr_pln": 13200,
+     "detected": true,
+     "first_flag": "2026-07-13",
+     "lead_days": 116,
+     "reasons_at_flag": [
+      "modules",
+      "meetings",
+      "usage"
+     ],
+     "playbook_at_flag": "adoption_plan",
+     "playbook_right": true
+    }
+   ]
+  },
+  "baseline": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.089,
+    "recall": 0.239
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 2.88,
+    "recall_top20": 0.417,
+    "precision_top20": 0.054
+   },
+   "events": {
+    "notices": 80,
+    "detected": 25,
+    "detected_share": 0.312,
+    "ever_flagged_120d_share": 0.825,
+    "detected_30d_share": 0.113,
+    "detected_share_excl_silent": 0.348,
+    "detected_30d_share_excl_silent": 0.13,
+    "median_lead_days": 21,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 67400,
+    "playbook_matches_cause": "19/24",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 3,
+      "median_lead_days": 1
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 0,
+      "median_lead_days": null
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 3,
+      "median_lead_days": 21
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 12,
+      "median_lead_days": 29
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 2,
+      "median_lead_days": 8
+     },
+     "price": {
+      "notices": 10,
+      "detected": 1,
+      "median_lead_days": 5
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 1,
+      "median_lead_days": 10
+     },
+     "support": {
+      "notices": 6,
+      "detected": 3,
+      "median_lead_days": 4
+     }
+    }
+   }
+  },
+  "baseline_rule_as_is": {
+   "at_budget": {
+    "flagged": 1151,
+    "precision": 0.081,
+    "recall": 0.136
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 2.88,
+    "recall_top20": 0.417,
+    "precision_top20": 0.054
+   },
+   "events": {
+    "notices": 80,
+    "detected": 10,
+    "detected_share": 0.125,
+    "ever_flagged_120d_share": 0.7,
+    "detected_30d_share": 0.025,
+    "detected_share_excl_silent": 0.13,
+    "detected_30d_share_excl_silent": 0.029,
+    "median_lead_days": 8,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 25000,
+    "playbook_matches_cause": "6/9",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 1,
+      "median_lead_days": 0
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 0,
+      "median_lead_days": null
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 1,
+      "median_lead_days": 4
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 3,
+      "median_lead_days": 11
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 2,
+      "median_lead_days": 8
+     },
+     "price": {
+      "notices": 10,
+      "detected": 1,
+      "median_lead_days": 5
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 1,
+      "median_lead_days": 10
+     },
+     "support": {
+      "notices": 6,
+      "detected": 1,
+      "median_lead_days": 30
+     }
+    }
+   }
+  },
+  "random_list": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.028,
+    "recall": 0.075
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 1.1,
+    "recall_top20": 0.22,
+    "precision_top20": 0.029
+   },
+   "events": {
+    "notices": 80,
+    "detected": 12,
+    "detected_share": 0.15,
+    "ever_flagged_120d_share": 0.762,
+    "detected_30d_share": 0.0,
+    "detected_share_excl_silent": 0.145,
+    "detected_30d_share_excl_silent": 0.0,
+    "median_lead_days": 6,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 0,
+    "playbook_matches_cause": "9/10",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 0,
+      "median_lead_days": null
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 3,
+      "median_lead_days": 11
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 1,
+      "median_lead_days": 2
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 3,
+      "median_lead_days": 2
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 2,
+      "median_lead_days": 3
+     },
+     "price": {
+      "notices": 10,
+      "detected": 0,
+      "median_lead_days": null
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 2,
+      "median_lead_days": 6
+     },
+     "support": {
+      "notices": 6,
+      "detected": 1,
+      "median_lead_days": 16
+     }
+    }
+   }
+  },
+  "logistic": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.26,
+    "recall": 0.7
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 7.53,
+    "recall_top20": 0.813,
+    "precision_top20": 0.106
+   },
+   "events": {
+    "notices": 80,
+    "detected": 72,
+    "detected_share": 0.9,
+    "ever_flagged_120d_share": 0.95,
+    "detected_30d_share": 0.762,
+    "detected_share_excl_silent": 0.942,
+    "detected_30d_share_excl_silent": 0.855,
+    "median_lead_days": 71,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 643900,
+    "playbook_matches_cause": "58/65",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 12,
+      "median_lead_days": 113
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 78
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 7,
+      "median_lead_days": 9
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 12,
+      "median_lead_days": 67
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 84
+     },
+     "price": {
+      "notices": 10,
+      "detected": 8,
+      "median_lead_days": 45
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 7,
+      "median_lead_days": 14
+     },
+     "support": {
+      "notices": 6,
+      "detected": 6,
+      "median_lead_days": 89
+     }
+    }
+   },
+   "probability": {
+    "ece": 0.0051,
+    "brier": 0.0162,
+    "brier_base_rate": 0.02536,
+    "bins": [
+     {
+      "predicted": 0.0046,
+      "observed": 0.0107,
+      "n": 2624
+     },
+     {
+      "predicted": 0.0054,
+      "observed": 0.0034,
+      "n": 2624
+     },
+     {
+      "predicted": 0.006,
+      "observed": 0.0046,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0066,
+      "observed": 0.0114,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0071,
+      "observed": 0.0084,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0073,
+      "observed": 0.0034,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0076,
+      "observed": 0.0057,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0092,
+      "observed": 0.0011,
+      "n": 2623
+     },
+     {
+      "predicted": 0.0172,
+      "observed": 0.0156,
+      "n": 2623
+     },
+     {
+      "predicted": 0.1762,
+      "observed": 0.196,
+      "n": 2623
+     }
+    ]
+   }
+  },
+  "rules_tags_keywords": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.187,
+    "recall": 0.502
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 5.46,
+    "recall_top20": 0.681,
+    "precision_top20": 0.089
+   },
+   "events": {
+    "notices": 80,
+    "detected": 61,
+    "detected_share": 0.762,
+    "ever_flagged_120d_share": 0.838,
+    "detected_30d_share": 0.562,
+    "detected_share_excl_silent": 0.855,
+    "detected_30d_share_excl_silent": 0.623,
+    "median_lead_days": 51,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 481200,
+    "playbook_matches_cause": "45/59",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 11,
+      "median_lead_days": 108
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 67
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 9,
+      "median_lead_days": 100
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 11,
+      "median_lead_days": 32
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 73
+     },
+     "price": {
+      "notices": 10,
+      "detected": 4,
+      "median_lead_days": 41
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 2,
+      "median_lead_days": 52
+     },
+     "support": {
+      "notices": 6,
+      "detected": 4,
+      "median_lead_days": 20
+     }
+    }
+   }
+  },
+  "rules_tags_tags-sonnet-5-5": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.219,
+    "recall": 0.589
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 6.66,
+    "recall_top20": 0.77,
+    "precision_top20": 0.1
+   },
+   "events": {
+    "notices": 80,
+    "detected": 64,
+    "detected_share": 0.8,
+    "ever_flagged_120d_share": 0.912,
+    "detected_30d_share": 0.65,
+    "detected_share_excl_silent": 0.87,
+    "detected_30d_share_excl_silent": 0.725,
+    "median_lead_days": 63,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 507500,
+    "playbook_matches_cause": "52/60",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 12,
+      "median_lead_days": 92
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 9,
+      "median_lead_days": 59
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 9,
+      "median_lead_days": 114
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 11,
+      "median_lead_days": 32
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 80
+     },
+     "price": {
+      "notices": 10,
+      "detected": 4,
+      "median_lead_days": 38
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 4,
+      "median_lead_days": 28
+     },
+     "support": {
+      "notices": 6,
+      "detected": 5,
+      "median_lead_days": 86
+     }
+    }
+   }
+  },
+  "rules_tags_none": {
+   "at_budget": {
+    "flagged": 1838,
+    "precision": 0.169,
+    "recall": 0.454
+   },
+   "ranking": {
+    "base_rate": 0.026,
+    "lift_top10": 5.07,
+    "recall_top20": 0.641,
+    "precision_top20": 0.083
+   },
+   "events": {
+    "notices": 80,
+    "detected": 53,
+    "detected_share": 0.662,
+    "ever_flagged_120d_share": 0.812,
+    "detected_30d_share": 0.5,
+    "detected_share_excl_silent": 0.739,
+    "detected_30d_share_excl_silent": 0.565,
+    "median_lead_days": 59,
+    "arr_noticed_pln": 832700,
+    "arr_detected_30d_pln": 437700,
+    "playbook_matches_cause": "33/51",
+    "by_story": {
+     "contact_change": {
+      "notices": 12,
+      "detected": 10,
+      "median_lead_days": 108
+     },
+     "downsizing": {
+      "notices": 10,
+      "detected": 9,
+      "median_lead_days": 59
+     },
+     "low_adoption": {
+      "notices": 9,
+      "detected": 7,
+      "median_lead_days": 116
+     },
+     "outsourcing": {
+      "notices": 12,
+      "detected": 11,
+      "median_lead_days": 27
+     },
+     "payroll_errors": {
+      "notices": 10,
+      "detected": 10,
+      "median_lead_days": 76
+     },
+     "price": {
+      "notices": 10,
+      "detected": 2,
+      "median_lead_days": 44
+     },
+     "silent": {
+      "notices": 11,
+      "detected": 2,
+      "median_lead_days": 24
+     },
+     "support": {
+      "notices": 6,
+      "detected": 2,
+      "median_lead_days": 51
+     }
+    }
+   }
+  }
+ }
+}

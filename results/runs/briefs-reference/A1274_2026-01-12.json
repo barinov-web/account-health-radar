@@ -1,0 +1,261 @@
+{
+ "key": "A1274_2026-01-12",
+ "facts": {
+  "date of the call": "2026-01-12",
+  "account": {
+   "id": "A1274",
+   "name": "Neranris Produkcja sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Łódź",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2025-07-05",
+   "ARR, PLN": 10600,
+   "employees on payroll": 117,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 0.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 97,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 35.0,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 14); 1 of 4 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.",
+     "sources": []
+    },
+    {
+     "label": "Modules in use",
+     "points lost": 21.0,
+     "fact": "0 of 3 paid modules used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 12.0,
+     "fact": "2 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 9.0,
+     "fact": "1 meeting held in the last 12 months; 3 declined in the last 6 months.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-07-05",
+   "days left": 174,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1274-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1274-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#87797",
+    "opened": "2025-10-17",
+    "closed": "2025-10-19",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Wniosek urlopowy nie trafia do przełożonego. Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "reminders": []
+   },
+   {
+    "id": "#87798",
+    "opened": "2025-11-25",
+    "closed": "2025-11-26",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zaniżony dodatek za pracę w nocy. Dodatek nocny dla 116 osób na zmianach liczy się według stawki sprzed zmiany płacy minimalnej do 4806 zł. Prosimy o zmianę parametrów i przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#87799",
+    "opened": "2025-12-29",
+    "closed": "2026-01-04",
+    "category": "data import",
+    "escalated": false,
+    "text": "Złe kodowanie polskich znaków w pliku. Imiona i nazwiska z polskimi literami po imporcie mają krzaczki. Plik zapisujemy z naszego systemu ewidencji.",
+    "reminders": []
+   },
+   {
+    "id": "#87800",
+    "opened": "2026-01-05",
+    "closed": "2026-01-06",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M09317",
+    "date": "2025-12-09",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "invoices"
+    ],
+    "text": "Nasza księgowa nie może znaleźć w poczcie ostatniej faktury; mogliby Państwo wysłać ją ponownie?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-09",
+    "period": "2025-09",
+    "run date": "2025-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-10",
+    "period": "2025-10",
+    "run date": "2025-10-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-11",
+    "period": "2025-11",
+    "run date": "2025-11-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Neranris Produkcja is at-risk (health score 0.0, a 97% chance of notice in the next 90 days) mainly because usage is low: 1 of 4 licensed users is active and none of the 3 paid modules is used.",
+  "situation": [
+   {
+    "text": "Health score is 0.0, status At-risk, with a 97% chance of notice in the next 90 days. ARR is 10600 PLN. Renewal is 2026-07-05 (174 days left), and the price list change is 9%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Usage has dropped: 4 logins a week in the last 4 weeks (14 in the 12 weeks before), and 1 of 4 licensed users is active per week. 0 of 3 paid modules (PPK, e-files, employee portal) were used in the last 4 weeks. 2 of 8 onboarding steps are finished. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll itself runs well: the runs for 2025-09, 2025-10, 2025-11 and 2025-12 were on time, with 0 corrections after the run and ZUS declarations accepted. The problem is adoption, not payroll accuracy.",
+    "sources": [
+     "payroll:2025-09",
+     "payroll:2025-10",
+     "payroll:2025-11",
+     "payroll:2025-12"
+    ]
+   },
+   {
+    "text": "There are 3 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0. They cover the night allowance rate for 116 people (#87798, closed 2025-11-26), Polish characters broken after a data import (#87799, closed 2026-01-04), and a how-to question on a work certificate (#87800, opened 2026-01-05, closed 2026-01-06). None was escalated.",
+    "sources": [
+     "score",
+     "#87798",
+     "#87799",
+     "#87800"
+    ]
+   },
+   {
+    "text": "Contact with the client is thin: 1 meeting held in the last 12 months and 3 declined in the last 6 months. The HR and payroll lead (A1274-C1) and the chief accountant (A1274-C2) are the known contacts. The latest message, on 2025-12-09, asked us to resend the last invoice.",
+    "sources": [
+     "score",
+     "A1274-C1",
+     "A1274-C2",
+     "M09317"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#87798",
+    "quote": "Dodatek nocny dla 116 osób na zmianach liczy się według stawki sprzed zmiany płacy minimalnej do 4806 zł.",
+    "meaning": "The night allowance for 116 people on shifts is calculated at the rate from before the minimum wage change to 4806 zł.",
+    "why_it_matters": "Most of the 117 employees on payroll work shifts. The client relies on payroll settings being correct, and the ticket was closed within a day."
+   },
+   {
+    "source": "#87799",
+    "quote": "Plik zapisujemy z naszego systemu ewidencji.",
+    "meaning": "We save the file from our own time-recording system.",
+    "why_it_matters": "Employee data comes in through an import from an outside system. This is a real workflow to build on when you ask about setup and the open onboarding steps."
+   },
+   {
+    "source": "#87797",
+    "quote": "Pracownicy składają wnioski w module urlopów, ale kierownik nie dostaje powiadomienia ani nie widzi wniosku do akceptacji.",
+    "meaning": "Employees submit requests in the leave module, but the manager gets no notification and cannot see the request to approve.",
+    "why_it_matters": "It shows an earlier problem with a self-service feature (opened 2025-10-17). The data does not show whether it affects current use."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the 8 onboarding steps are still open, and what has stopped the team from finishing them?",
+   "Who on your side would use PPK, e-files and the employee portal, and what would need to happen for that to start?",
+   "How do you want to handle the import from your time-recording system, and what would you need from us to make it work without errors?"
+  ],
+  "playbook_note": "Adoption plan fits because only 2 of 8 onboarding steps are finished, only 1 of 4 licensed users is active, and 0 of 3 paid modules are used. Payroll runs are on time, so the gap is in setup and use, not in the core service.",
+  "avoid": [
+   "Do not open with the renewal date or the 9% price list change. Start with setup and usage.",
+   "Do not treat payroll quality as the problem. All 4 recent runs were on time with 0 corrections, and the data does not show why usage fell."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11477,
+  "output_tokens": 3073,
+  "cost_usd": 0.0698129,
+  "latency_s": 20.692130500043277,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

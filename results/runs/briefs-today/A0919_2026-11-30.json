@@ -1,0 +1,288 @@
+{
+ "key": "A0919_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0919",
+   "name": "Nerillia Fabryka sp. k.",
+   "size": "small",
+   "sector": "Manufacturing",
+   "city": "Opole",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "employee portal"
+   ],
+   "client since": "2019-12-27",
+   "ARR, PLN": 3100,
+   "employees on payroll": 19,
+   "how the client is served": "served through an accounting office"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 58.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 18,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 17.7,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 10); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M06737"
+     ]
+    },
+    {
+     "label": "Through an accounting office",
+     "points lost": 6.0,
+     "fact": "The client is served through an accounting office.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 8.3,
+     "fact": "Renewal on 2026-12-27, in 27 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-27",
+   "days left": 27,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0919-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0919-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#74661",
+    "opened": "2026-08-28",
+    "closed": "2026-09-11",
+    "category": "how-to question",
+    "escalated": true,
+    "text": "Wprowadzanie zasiłku opiekuńczego. Pracownica poprosiła o zasiłek opiekuńczy na dziecko. Jak wprowadzić nieobecność, żeby wypłata liczyła się poprawnie?",
+    "reminders": []
+   },
+   {
+    "id": "#74662",
+    "opened": "2026-09-04",
+    "closed": "2026-09-06",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Lista płac policzona inaczej niż poprzednio. Po zamknięciu sierpnia sumy w zestawieniu płac różnią się o 2 100 zł od naszych własnych wyliczeń. Nie wiemy, która pozycja jest błędna.",
+    "reminders": []
+   },
+   {
+    "id": "#74663",
+    "opened": "2026-09-15",
+    "closed": "2026-09-23",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak wydrukować paski dla całej firmy. Chcemy w jednym kroku pobrać paski wynagrodzeń wszystkich 19 osób w pliku. Gdzie jest taka opcja?",
+    "reminders": [
+     {
+      "date": "2026-09-18",
+      "text": "Prosimy o odpowiedź na zgłoszenie #74663 do końca dnia. W przeciwnym razie będziemy musieli przesunąć wypłatę."
+     }
+    ]
+   },
+   {
+    "id": "#74664",
+    "opened": "2026-09-28",
+    "closed": "2026-10-01",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": []
+   },
+   {
+    "id": "#74665",
+    "opened": "2026-10-09",
+    "closed": "2026-10-16",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Ponowny zapis do PPK po czterech latach. Mamy osoby, które zrezygnowały w poprzednim cyklu i teraz trzeba je ponownie zapisać. Jak oznaczyć je w module?",
+    "reminders": []
+   },
+   {
+    "id": "#74666",
+    "opened": "2026-10-26",
+    "closed": "2026-10-28",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#74667",
+    "opened": "2026-11-10",
+    "closed": "2026-11-12",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 do pobrania przez pracowników. Pracownicy nie widzą swoich rocznych informacji podatkowych w portalu, choć zostały wysłane do urzędu. Chcemy je udostępnić jak najszybciej.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06737",
+    "date": "2026-09-08",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Proszę o pilne zajęcie się zgłoszeniem #40001, które nie ma odpowiedzi."
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Nerillia Fabryka is At-risk (health 58.4, an 18% chance of notice in the next 90 days). Logins have dropped and the renewal on 2026-12-27 comes with a 9% price list change, after a run of slow support tickets.",
+  "situation": [
+   {
+    "text": "Logins are down: 4 a week in the last 4 weeks, against 10 a week in the 12 weeks before. On average 1.2 of the 2 licensed users are active per week. This is the biggest loss of points in the score. The data does not show why.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Renewal is on 2026-12-27, 27 days away, with a 9% price list change. The plan is Start, ARR is 3100 PLN, and the client pays for PPK and the employee portal.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Support was slow in autumn. Ticket #74661 (a how-to question on care allowance) was escalated. On #74663 (printing payslips for all 19 people) the client sent a reminder on 2026-09-18 and said the payroll payment might have to be moved if there was no answer. The HR and payroll lead's e-mail of 2026-09-08 asked for urgent action on a ticket with no reply.",
+    "sources": [
+     "#74661",
+     "#74663",
+     "M06737"
+    ]
+   },
+   {
+    "text": "The ticket numbered #40001 in that e-mail is not among the client's tickets in the data, so the data does not show which ticket it meant. All 7 tickets from 2026-08-28 to 2026-11-10 are closed. The latest, #74667 (PIT-11 not visible to employees in the portal), closed on 2026-11-12.",
+    "sources": [
+     "M06737",
+     "#74667"
+    ]
+   },
+   {
+    "text": "Payroll itself is stable. The four runs from 2026-07 to 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The client is served through an accounting office. The contacts are the HR and payroll lead and the owner.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score",
+     "A0919-C1",
+     "A0919-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06737",
+    "quote": "Proszę o pilne zajęcie się zgłoszeniem #40001, które nie ma odpowiedzi.",
+    "meaning": "Please urgently handle ticket #40001, which has no answer.",
+    "why_it_matters": "It is the only client message in the data and the only source of the slow support topic. The ticket number does not match any ticket in the data, so ask which request the client meant."
+   },
+   {
+    "source": "#74662",
+    "quote": "Po zamknięciu sierpnia sumy w zestawieniu płac różnią się o 2 100 zł od naszych własnych wyliczeń.",
+    "meaning": "After closing August, the totals in the payroll summary differ by 2 100 zł from the client's own calculations.",
+    "why_it_matters": "It is a payroll calculation issue. The ticket closed on 2026-09-06. Check that the client considers it settled."
+   },
+   {
+    "source": "#74667",
+    "quote": "Chcemy je udostępnić jak najszybciej.",
+    "meaning": "We want to make them available as soon as possible.",
+    "why_it_matters": "It is the most recent ticket (PIT-11 in the employee portal). It shows the client uses the portal module they pay for. The ticket closed on 2026-11-12."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which request did the e-mail of 2026-09-08 refer to when it mentioned ticket #40001, and has it been answered?",
+   "Who uses the system now for payroll and HR tasks, and has anything changed in how the 2 licensed users or the accounting office work in it?",
+   "What do you need to decide before the renewal on 2026-12-27, and who takes part in that decision?"
+  ],
+  "playbook_note": "Support recovery fits because the main signals are slow support: an escalated ticket, a reminder on #74663 and the e-mail about an unanswered ticket. All tickets are now closed, so the first step is to confirm with the support lead that nothing is open. Then give the client one direct contact and check again after the next payroll run.",
+  "avoid": [
+   "Do not say the account is fine because payroll runs are on time. Logins are down and the renewal is close.",
+   "Do not treat #40001 as a known open ticket. Ask the client what it is."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11951,
+  "output_tokens": 2294,
+  "cost_usd": 0.0639189,
+  "latency_s": 16.87632133299485,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "key": "A0097_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0097",
+   "name": "Kelendex Produkcja sp. z o.o.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Tarnów",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2020-01-07",
+   "ARR, PLN": 11100,
+   "employees on payroll": 127,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.5,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-13.",
+     "sources": [
+      "M00726"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 9.6,
+     "fact": "Topics in the last 90 days of messages: slow support (1).",
+     "sources": [
+      "M00726"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 5.5,
+     "fact": "Renewal on 2027-01-07, in 38 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-07",
+   "days left": 38,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0097-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0097-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#43936",
+    "opened": "2026-08-25",
+    "closed": "2026-08-26",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#43937",
+    "opened": "2026-08-30",
+    "closed": "2026-08-31",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zwolnienie podatkowe rodziców w formularzu. Dla pracowników z ulgą dla rodzin z wieloma dziećmi PIT-11 nie ma odpowiedniej adnotacji. Prosimy o weryfikację.",
+    "reminders": []
+   },
+   {
+    "id": "#43938",
+    "opened": "2026-09-12",
+    "closed": "2026-09-15",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#43939",
+    "opened": "2026-09-12",
+    "closed": "2026-09-13",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Zmiana adresu pracownika w PIT-11. Pracownik zmienił adres zamieszkania w sierpniu, a w PIT-11 widnieje stary. Czy da się poprawić przed wysyłką?",
+    "reminders": []
+   },
+   {
+    "id": "#43940",
+    "opened": "2026-10-21",
+    "closed": "2026-10-23",
+    "category": "user access",
+    "escalated": false,
+    "text": "Konto zablokowane po kilku próbach. Po trzech nieudanych próbach wpisania hasła konto jest zablokowane, a dziś musimy zatwierdzić listę płac. Prosimy o odblokowanie.",
+    "reminders": []
+   },
+   {
+    "id": "#43941",
+    "opened": "2026-11-11",
+    "closed": "2026-11-12",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Brak deklaracji PPK w kartotece. W karcie pracownika nie ma pola na datę podpisania umowy o prowadzenie PPK. Gdzie ją wpisać?",
+    "reminders": []
+   },
+   {
+    "id": "#43942",
+    "opened": "2026-11-17",
+    "closed": "2026-11-22",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak naliczyć dodatek stażowy. Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia, żeby dodatek za wieloletnią pracę liczył się prawidłowo.",
+    "reminders": [
+     {
+      "date": "2026-11-20",
+      "text": "Wracamy do zgłoszenia #43942, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#43943",
+    "opened": "2026-11-25",
+    "closed": "2026-11-26",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Anulowanie zatwierdzonego urlopu. Pracownik odwołany z urlopu nie odzyskał dni w saldzie po anulowaniu wniosku. Czy trzeba je dopisać ręcznie?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00726",
+    "date": "2026-09-13",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "slow support"
+    ],
+    "text": "Odpowiedź na zgłoszenie #40001 przyszła dopiero po kilkunastu dniach.",
+    "NPS score (0-10)": 3
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kelendex Produkcja is At-risk (health 70.5), mainly because of a low NPS answer about slow support. Renewal is on 2027-01-07 with a 9% price list change.",
+  "situation": [
+   {
+    "text": "Health score is 70.5, status At-risk, with a 7% chance of notice in the next 90 days. The biggest loss is NPS: the HR and payroll lead answered 3 out of 10 on 2026-09-13.",
+    "sources": [
+     "score",
+     "M00726"
+    ]
+   },
+   {
+    "text": "In the NPS answer the HR and payroll lead wrote that a reply to ticket #40001 came only after more than ten days. This is the only support topic in the last 90 days of messages. Ticket #40001 is not in the data, so the details are unknown.",
+    "sources": [
+     "M00726",
+     "score"
+    ]
+   },
+   {
+    "text": "The latest ticket, #43942 (how to calculate the seniority allowance), was opened on 2026-11-17 and closed on 2026-11-22. A reminder on 2026-11-20 says the ticket was still open and asks for a first response. The data does not show why the answer took that long.",
+    "sources": [
+     "#43942"
+    ]
+   },
+   {
+    "text": "The other tickets since 2026-08-25 were closed between 1 and 3 days after opening, and none was escalated. They cover PIT-11, user access, PPK, the leave module and a menu bug. In #43940 the client needed to approve payroll on the day they opened it, and it was closed on 2026-10-23.",
+    "sources": [
+     "#43936",
+     "#43937",
+     "#43938",
+     "#43939",
+     "#43940",
+     "#43941",
+     "#43943"
+    ]
+   },
+   {
+    "text": "Payroll is stable. The runs for 2026-07 to 2026-10 were on time, with 0 corrections after the run and ZUS declarations accepted. There are no late invoices. The renewal on 2027-01-07 is in 38 days and comes with a 9% price list change.",
+    "sources": [
+     "payroll:2026-07",
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00726",
+    "quote": "Odpowiedź na zgłoszenie #40001 przyszła dopiero po kilkunastu dniach.",
+    "meaning": "The reply to ticket #40001 came only after more than ten days.",
+    "why_it_matters": "This is the client's own reason behind the NPS answer of 3 out of 10. It is the main topic to address before the renewal."
+   },
+   {
+    "source": "#43942",
+    "quote": "Nie wiemy, gdzie wpisać okresy wcześniejszego zatrudnienia",
+    "meaning": "We don't know where to enter earlier employment periods.",
+    "why_it_matters": "This is the open question behind the most recent slow ticket. Check whether the client now has a working answer."
+   },
+   {
+    "source": "#43940",
+    "quote": "a dziś musimy zatwierdzić listę płac",
+    "meaning": "And today we must approve the payroll list.",
+    "why_it_matters": "It shows that access problems can block a payroll deadline on the same day."
+   }
+  ],
+  "questions_for_the_call": [
+   "Is the question from ticket #43942 about the seniority allowance fully solved in your payroll now, or is anything still open?",
+   "Besides ticket #40001, which other requests to support took longer than you needed, and what did you do while waiting?",
+   "What do you need to decide before the renewal on 2027-01-07, and who takes part in that decision?"
+  ],
+  "playbook_note": "Support recovery fits because the only negative feedback is about slow support (NPS 3 out of 10, reply to #40001 after more than ten days). Ticket #43942 also had a reminder on 2026-11-20 asking for a first response. Payroll and invoices show no other problems.",
+  "avoid": [
+   "Do not bring up the 9% price list change before you have a clear status of ticket #43942 and a named owner for support requests.",
+   "Do not give support deadlines or promises on the call that the support lead has not confirmed."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12010,
+  "output_tokens": 2347,
+  "cost_usd": 0.071506,
+  "latency_s": 18.211407875001896,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

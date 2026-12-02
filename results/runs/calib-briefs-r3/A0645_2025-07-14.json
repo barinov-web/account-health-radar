@@ -1,0 +1,345 @@
+{
+ "key": "A0645_2025-07-14",
+ "facts": {
+  "date of the call": "2025-07-14",
+  "account": {
+   "id": "A0645",
+   "name": "Jasardex Spedycja sp. k.",
+   "size": "large",
+   "sector": "Transport & logistics",
+   "city": "Łódź",
+   "plan": "Enterprise",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2023-09-13",
+   "ARR, PLN": 26100,
+   "employees on payroll": 406,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 58.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 18,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "7 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 0.7.",
+     "sources": []
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "0 tickets open for more than 5 days, 1 escalated and 1 reminder from the client in the last 60 days.",
+     "sources": [
+      "#64746"
+     ]
+    },
+    {
+     "label": "Logins",
+     "points lost": 1.0,
+     "fact": "24 logins a week in the last 4 weeks (the 12 weeks before: 33); 4.0 of 5 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.1,
+     "fact": "Renewal on 2025-09-13, in 61 days.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -1.0,
+     "fact": "Growth: employees +6% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2025-09-13",
+   "days left": 61,
+   "price list change, %": 0
+  },
+  "playbook": {
+   "title": "Support recovery",
+   "when to use": "Tickets stay open for days, escalations, the client chases answers.",
+   "steps": [
+    "Ask the support lead for a status of every open ticket and an owner for each.",
+    "Tell the client what will be solved and by when; give one direct contact.",
+    "Check in after the next payroll run that nothing is open."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0645-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0645-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#64734",
+    "opened": "2025-03-16",
+    "closed": "2025-03-18",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Składka pracodawcy PPK nie wlicza się do kosztów. W zestawieniu kosztów pracodawcy brakuje wpłat do PPK. Potrzebujemy ich w raporcie dla księgowości.",
+    "reminders": []
+   },
+   {
+    "id": "#64735",
+    "opened": "2025-03-21",
+    "closed": "2025-03-23",
+    "category": "bug",
+    "escalated": false,
+    "text": "Przycisk zatwierdzenia listy nie reaguje. Po kliknięciu zatwierdzenia listy płac nic się nie dzieje i nie ma komunikatu. Próbowaliśmy w dwóch przeglądarkach.",
+    "reminders": []
+   },
+   {
+    "id": "#64736",
+    "opened": "2025-04-12",
+    "closed": "2025-04-15",
+    "category": "user access",
+    "escalated": false,
+    "text": "Dodanie drugiego administratora konta. Chcemy, żeby drugą osobą z rolą administratora była nasza zastępczyni. Prosimy o instrukcję, jak nadać tę rolę.",
+    "reminders": []
+   },
+   {
+    "id": "#64737",
+    "opened": "2025-04-23",
+    "closed": "2025-04-24",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#64738",
+    "opened": "2025-04-23",
+    "closed": "2025-04-25",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#64739",
+    "opened": "2025-05-25",
+    "closed": "2025-05-28",
+    "category": "user access",
+    "escalated": false,
+    "text": "Dodanie drugiego administratora konta. Chcemy, żeby drugą osobą z rolą administratora była nasza zastępczyni. Prosimy o instrukcję, jak nadać tę rolę.",
+    "reminders": []
+   },
+   {
+    "id": "#64740",
+    "opened": "2025-05-30",
+    "closed": "2025-05-31",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Korekta deklaracji ZUS nie wysyła się. Przygotowaliśmy korektę deklaracji za maj, ale po kliknięciu wysyłki nic się nie dzieje. Termin korekty jest bliski.",
+    "reminders": []
+   },
+   {
+    "id": "#64741",
+    "opened": "2025-05-30",
+    "closed": "2025-06-01",
+    "category": "integration",
+    "escalated": false,
+    "text": "Połączenie z systemem rejestracji czasu pracy. Chcemy automatycznie przesyłać godziny z systemu kontroli wejść. Czy jest gotowe połączenie, czy potrzebny jest import plików?",
+    "reminders": []
+   },
+   {
+    "id": "#64744",
+    "opened": "2025-06-17",
+    "closed": "2025-06-21",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": [
+     {
+      "date": "2025-06-20",
+      "text": "Zgłoszenie #64744 czeka już kilka dni bez odpowiedzi. Prosimy o informację, kto się nim zajmuje."
+     }
+    ]
+   },
+   {
+    "id": "#64746",
+    "opened": "2025-06-30",
+    "closed": "2025-07-04",
+    "category": "ZUS / eZUS",
+    "escalated": true,
+    "text": "Deklaracja rozliczeniowa odrzucona przez PUE. Deklaracja ZUS DRA za czerwiec została odrzucona po wysłaniu do PUE ZUS. Potrzebujemy informacji, jaki błąd wskazuje raport.",
+    "reminders": []
+   },
+   {
+    "id": "#64747",
+    "opened": "2025-07-01",
+    "closed": "2025-07-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Korekta deklaracji ZUS nie wysyła się. Przygotowaliśmy korektę deklaracji za czerwiec, ale po kliknięciu wysyłki nic się nie dzieje. Termin korekty jest bliski.",
+    "reminders": []
+   },
+   {
+    "id": "#64748",
+    "opened": "2025-07-01",
+    "closed": "2025-07-02",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Deklaracja rozliczeniowa odrzucona przez PUE. Deklaracja ZUS DRA za czerwiec została odrzucona po wysłaniu do PUE ZUS. Potrzebujemy informacji, jaki błąd wskazuje raport. Dotyczy pracownika o numerze PESEL [ID-NUMBER].",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M04648",
+    "date": "2025-06-21",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "Pracownik składa wniosek o zwolnienie lekarskie na dziecko; jak ująć tę nieobecność w systemie?"
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-03",
+    "period": "2025-03",
+    "run date": "2025-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-04",
+    "period": "2025-04",
+    "run date": "2025-04-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-05",
+    "period": "2025-05",
+    "run date": "2025-05-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2025-06",
+    "period": "2025-06",
+    "run date": "2025-06-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Jasardex Spedycja is At-risk (health 58.0, 18% chance of notice in the next 90 days), mainly because of 7 tickets on payroll days, most of them about ZUS declarations, with renewal on 2025-09-13.",
+  "situation": [
+   {
+    "text": "Payroll-day tickets are the biggest score loss (24.0 points): 7 tickets on payroll days (25th to 5th) in the last 60 days, against a normal 0.7 for this client. Most are ZUS / eZUS: #64746 (DRA for June rejected by PUE, escalated, closed 2025-07-04), #64747 (June correction does not send) and #64748 (DRA for June rejected by PUE), the last two closed 2025-07-02.",
+    "sources": [
+     "score",
+     "#64746",
+     "#64747",
+     "#64748"
+    ]
+   },
+   {
+    "text": "The same problems came back. The correction that does not send was raised for May in #64740 and again for June in #64747. The request to add a second administrator was filed in #64736 (2025-04-12) and again in #64739 (2025-05-25). The data does not show why they were repeated.",
+    "sources": [
+     "#64740",
+     "#64747",
+     "#64736",
+     "#64739"
+    ]
+   },
+   {
+    "text": "Support speed cost 12.0 points: 1 escalated ticket and 1 reminder from the client in the last 60 days, with 0 tickets open for more than 5 days. The reminder was on #64744 (PIT-11 missing leavers) on 2025-06-20. The ticket closed on 2025-06-21. All tickets in the data are now closed.",
+    "sources": [
+     "score",
+     "#64744",
+     "#64746"
+    ]
+   },
+   {
+    "text": "Payroll itself ran cleanly. Runs for 2025-03 to 2025-06 were on time, with 0 corrections after the run and the ZUS declaration marked accepted. The June run shows accepted, while #64746 and #64748 say the June DRA was rejected by PUE. The data does not show how the two fit together.",
+    "sources": [
+     "payroll:2025-03",
+     "payroll:2025-04",
+     "payroll:2025-05",
+     "payroll:2025-06",
+     "#64746",
+     "#64748"
+    ]
+   },
+   {
+    "text": "Renewal is on 2025-09-13, in 61 days, with a 0% price list change. Logins are 24 a week over the last 4 weeks (33 in the 12 weeks before), and 4.0 of 5 licensed users are active per week. Employees grew +6% in 13 weeks. The last message, on 2025-06-21 from the HR and payroll lead, is a how-to question about sick leave for a child.",
+    "sources": [
+     "score",
+     "M04648",
+     "A0645-C1"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#64746",
+    "quote": "Potrzebujemy informacji, jaki błąd wskazuje raport.",
+    "meaning": "We need to know what error the report shows.",
+    "why_it_matters": "The client asked for the reason for the rejected June ZUS DRA. Confirm they got it, and the same problem was raised again in #64748."
+   },
+   {
+    "source": "#64747",
+    "quote": "Przygotowaliśmy korektę deklaracji za czerwiec, ale po kliknięciu wysyłki nic się nie dzieje.",
+    "meaning": "We prepared the June declaration correction, but nothing happens when we click send.",
+    "why_it_matters": "The same fault was reported for May in #64740. This is a repeat on a ZUS deadline."
+   },
+   {
+    "source": "M04648",
+    "quote": "jak ująć tę nieobecność w systemie?",
+    "meaning": "How should this absence be recorded in the system?",
+    "why_it_matters": "This is the latest client message in the data (2025-06-21). It shows an open how-to need from the HR and payroll lead."
+   }
+  ],
+  "questions_for_the_call": [
+   "What happened with the June ZUS declaration and its correction on your side, and where are things now?",
+   "Which payroll-day tasks (ZUS sending, corrections, PIT-11, leave balances) need the most support before the next payroll run?",
+   "Who should be your single contact for urgent payroll-day issues, and what do you need from us before the renewal on 2025-09-13?"
+  ],
+  "playbook_note": "Support recovery fits because the account has 7 tickets on payroll days against a normal 0.7, one escalated ticket (#64746) and a client reminder on #64744. Its steps (status and owner for each ticket, one direct contact, a check after the next payroll run) match these facts.",
+  "avoid": [
+   "Do not start with the renewal or pricing. Start with the ZUS tickets and what the client needs before the next payroll run.",
+   "Do not promise a cause or a permanent fix for the ZUS sending problems. The data does not show why they repeat."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12890,
+  "output_tokens": 2543,
+  "cost_usd": 0.0267228,
+  "latency_s": 17.77160295797512,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

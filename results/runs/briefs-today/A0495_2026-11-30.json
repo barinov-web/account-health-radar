@@ -1,0 +1,217 @@
+{
+ "key": "A0495_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0495",
+   "name": "Korildex Logistyka sp. k.",
+   "size": "small",
+   "sector": "Transport & logistics",
+   "city": "Łódź",
+   "plan": "Start",
+   "licensed users": 2,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "employee portal"
+   ],
+   "client since": "2021-02-13",
+   "ARR, PLN": 2600,
+   "employees on payroll": 14,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 63.2,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 12,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 28.2,
+     "fact": "4 logins a week in the last 4 weeks (the 12 weeks before: 11); 1.2 of 2 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 4.5,
+     "fact": "No meetings held in the last 12 months.",
+     "sources": []
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 4.1,
+     "fact": "Renewal on 2027-02-13, in 75 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-02-13",
+   "days left": 75,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0495-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0495-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#58944",
+    "opened": "2026-08-29",
+    "closed": "2026-09-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": [
+     {
+      "date": "2026-09-01",
+      "text": "Wracamy do zgłoszenia #58944, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#58945",
+    "opened": "2026-10-19",
+    "closed": "2026-10-21",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import stawek godzinowych odrzucony. Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem. Jak go przygotować?",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M03558",
+    "date": "2026-09-09",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 10
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Korildex Logistyka is At-risk (health 63.2): logins fell to 4 a week from 11, while payroll runs stay on time and renewal is on 2027-02-13.",
+  "situation": [
+   {
+    "text": "Health score is 63.2, status At-risk, with a 12% chance of notice in the next 90 days. Logins cost the most points (28.2): 4 logins a week in the last 4 weeks, against 11 in the 12 weeks before. 1.2 of 2 licensed users are active per week. The data does not show why logins fell.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Payroll still runs normally. The August, September and October runs were on time, with 0 corrections after the run and ZUS declarations accepted. The 14 employees on payroll are being processed.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-02-13, in 75 days, with a 9% price list change. No meetings were held in the last 12 months.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Two how-to or setup tickets in the last months. #58944 (opened 2026-08-29, closed 2026-09-02) asked where to set a longer settlement period for working time and what happens to existing schedules. A reminder on 2026-09-01 said the ticket was still open and asked for a first reply. #58945 (opened 2026-10-19, closed 2026-10-21) was about a rejected import of hourly rates for seasonal workers.",
+    "sources": [
+     "#58944",
+     "#58945"
+    ]
+   },
+   {
+    "text": "The HR and payroll lead gave an NPS answer of 10 on 2026-09-09 with no comment. The account pays for PPK, leave and the employee portal on the Start plan with 2 licensed users. The data does not show which of these modules are in use.",
+    "sources": [
+     "M03558",
+     "A0495-C1",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#58944",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than one month.",
+    "why_it_matters": "The client is changing how it runs working time. This could affect how it uses schedules and leave in the product."
+   },
+   {
+    "source": "#58945",
+    "quote": "Arkusz ze stawkami godzinowymi dla pracowników sezonowych jest odrzucany z uwagi na format liczb z przecinkiem.",
+    "meaning": "The spreadsheet with hourly rates for seasonal workers is rejected because of the comma number format.",
+    "why_it_matters": "The client has seasonal workers paid by the hour and tried to load their rates in bulk. It shows what they are trying to set up."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which tasks does your team now do in the system each week, and which are done outside it?",
+   "After the change to a longer settlement period for working time, how are schedules and leave being handled now, and is anything still open?",
+   "Who will use the system over the next 30 days, and what would you like set up first among PPK, leave and the employee portal?"
+  ],
+  "playbook_note": "The Adoption plan fits because logins dropped to 4 a week from 11 and only 1.2 of 2 licensed users are active per week. The account also pays for PPK, leave and the employee portal. The data does not show which onboarding steps are open or which modules are used, so that is the first thing to find out.",
+  "avoid": [
+   "Do not assume why logins fell. The data does not show a reason, so ask.",
+   "Do not open with the 9% price list change or the renewal. Start with how they use the product, because payroll runs and the NPS answer of 10 show the service itself is working."
+  ]
+ },
+ "usage": {
+  "input_tokens": 10967,
+  "output_tokens": 2011,
+  "cost_usd": 0.057152900000000006,
+  "latency_s": 14.687449417018797,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

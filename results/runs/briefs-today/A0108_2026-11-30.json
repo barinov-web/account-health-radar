@@ -1,0 +1,232 @@
+{
+ "key": "A0108_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0108",
+   "name": "Ostoten Budownictwo S.A.",
+   "size": "small",
+   "sector": "Construction",
+   "city": "Rzeszów",
+   "plan": "Start",
+   "licensed users": 1,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2019-12-04",
+   "ARR, PLN": 3500,
+   "employees on payroll": 21,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 67.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "NPS",
+     "points lost": 14.4,
+     "fact": "Last NPS answer: 3 out of 10 on 2026-09-09.",
+     "sources": [
+      "M00807"
+     ]
+    },
+    {
+     "label": "Topics in messages",
+     "points lost": 12.0,
+     "fact": "Topics in the last 90 days of messages: price (1).",
+     "sources": [
+      "M00807"
+     ]
+    },
+    {
+     "label": "Renewal soon",
+     "points lost": 6.6,
+     "fact": "Renewal on 2026-12-04, in 4 days, with a 9% price list change.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2026-12-04",
+   "days left": 4,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Value review before renewal",
+   "when to use": "The client raises price or budget, or mentions another tool, close to renewal.",
+   "steps": [
+    "Prepare a one-page value summary from their own data: payroll runs, employees, modules used, tickets solved.",
+    "Book a call with the decision maker before the notice date.",
+    "Discuss options (term, modules, payment schedule); any discount needs approval, never promise one on the call.",
+    "Write down their decision criteria and the date they decide."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0108-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0108-C2",
+    "role": "owner",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#44326",
+    "opened": "2026-08-30",
+    "closed": "2026-08-31",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#44327",
+    "opened": "2026-09-06",
+    "closed": "2026-09-07",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Zmiana okresu rozliczeniowego czasu pracy. Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc. Prosimy o wskazanie, gdzie to ustawić i co się stanie z istniejącymi grafikami.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M00807",
+    "date": "2026-09-09",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "price"
+    ],
+    "text": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści.",
+    "NPS score (0-10)": 3
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-08-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-09-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-10-30",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": [
+   {
+    "id": "FV/002339",
+    "due": "2026-10-15",
+    "paid": "2026-10-24",
+    "amount, PLN": 306.0
+   }
+  ]
+ },
+ "raw": {
+  "headline": "Ostoten Budownictwo S.A. is At-risk (health 67.0) with renewal on 2026-12-04, 4 days away. The HR and payroll lead said the abonament no longer fits the reduced HR budget, and a 9% price list change applies at renewal.",
+  "situation": [
+   {
+    "text": "Renewal is on 2026-12-04, in 4 days, with a 9% price list change. The client is on the Start plan with ARR of 3500 PLN. The score gives a 9% chance of notice in the next 90 days.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "On 2026-09-09 the HR and payroll lead answered NPS with 3 out of 10. The stated reason is price: the HR department budget for this year was reduced and the abonament does not fit in it. This is the only price topic in the last 90 days of messages.",
+    "sources": [
+     "M00807",
+     "score"
+    ]
+   },
+   {
+    "text": "Product delivery looks stable. Payroll for 2026-08, 2026-09 and 2026-10 ran on time, with 0 corrections after each run and the ZUS declaration accepted each time. 21 employees are on payroll, and the client pays for the PPK and leave modules.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10"
+    ]
+   },
+   {
+    "text": "Two recent tickets were closed within a day and not escalated. #44326 (2026-08-30): overtime hours for shift and part-time staff did not reach the payroll list, although they showed correctly in the work time report. #44327 (2026-09-06): the client asked how to switch to a settlement period longer than a month and what happens to existing schedules. The data does not show the outcome of the change.",
+    "sources": [
+     "#44326",
+     "#44327"
+    ]
+   },
+   {
+    "text": "Invoice FV/002339 (306.0 PLN) was due 2026-10-15 and paid 2026-10-24. The data does not show why it was late. The contacts on file are the HR and payroll lead (who gave the NPS answer) and the owner. Nothing in the data shows whether the owner has seen the budget issue.",
+    "sources": [
+     "FV/002339",
+     "A0108-C1",
+     "A0108-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M00807",
+    "quote": "Tegoroczny budżet działu kadr został zmniejszony i abonament się w nim nie mieści.",
+    "meaning": "This year's HR department budget was reduced and the subscription does not fit in it.",
+    "why_it_matters": "The client gives a budget reason, not a product reason. It meets a 9% price list change at renewal, so the call has to cover options such as term, modules and payment schedule."
+   },
+   {
+    "source": "#44327",
+    "quote": "Przechodzimy na dłuższy okres rozliczeniowy niż miesiąc.",
+    "meaning": "We are moving to a settlement period longer than one month.",
+    "why_it_matters": "This is a change in how the client plans to use the product. It is a concrete topic for the value summary and for checking what the client needs."
+   },
+   {
+    "source": "#44326",
+    "quote": "Godziny ponadwymiarowe nie weszły na listę płac.",
+    "meaning": "Overtime hours did not get onto the payroll list.",
+    "why_it_matters": "This is the only calculation problem in the data. The ticket was closed on 2026-08-31, and the three payroll runs since then show 0 corrections."
+   }
+  ],
+  "questions_for_the_call": [
+   "How is the reduced HR budget set for next year, and what abonament level would fit in it?",
+   "Who decides on the renewal besides you, and when is that decision made?",
+   "Which modules and users do you plan to use after the move to a longer settlement period, and are any of them not needed?"
+  ],
+  "playbook_note": "The playbook is \"Value review before renewal\". The client raised price and budget in the NPS answer, and renewal is on 2026-12-04, 4 days away. Use their own data for a one-page value summary: payroll runs, 21 employees, the PPK and leave modules, and the solved tickets. Then discuss options and write down their decision criteria and decision date.",
+  "avoid": [
+   "Do not promise a discount or a changed price on the call. Any discount needs approval.",
+   "Do not present the late invoice or the old tickets as the cause of the budget concern. The data does not show a link."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11059,
+  "output_tokens": 2180,
+  "cost_usd": 0.0592109,
+  "latency_s": 15.327355624991469,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "key": "A0802_2026-11-30",
+ "facts": {
+  "date of the call": "2026-11-30",
+  "account": {
+   "id": "A0802",
+   "name": "Mirorbor Produkcja sp. k.",
+   "size": "mid",
+   "sector": "Manufacturing",
+   "city": "Lublin",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK",
+    "leave"
+   ],
+   "client since": "2023-05-21",
+   "ARR, PLN": 9400,
+   "employees on payroll": 106,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 67.4,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 9,
+   "reasons": [
+    {
+     "label": "ZUS and imports",
+     "points lost": 14.7,
+     "fact": "1 ZUS declaration rejected in the last 90 days; 1 ticket about imports in the last 60 days.",
+     "sources": [
+      "payroll:2026-08"
+     ]
+    },
+    {
+     "label": "Slow tickets",
+     "points lost": 12.0,
+     "fact": "3 reminders from the client in the last 60 days.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 5.9,
+     "fact": "11 logins a week in the last 4 weeks (the 12 weeks before: 17); 2.2 of 4 licensed users active per week.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-05-21",
+   "days left": 172,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0802-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0802-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#70518",
+    "opened": "2026-08-07",
+    "closed": "2026-08-08",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Godziny ponadwymiarowe nie weszły na listę płac. Godziny ponadwymiarowe pracowników zmianowych i zatrudnionych na część etatu nie trafiły na listę płac. W zestawieniu czasu pracy są poprawnie widoczne.",
+    "reminders": []
+   },
+   {
+    "id": "#70519",
+    "opened": "2026-08-08",
+    "closed": "2026-08-11",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Zasiłek chorobowy wyliczony za krótko. Pracownik był na zwolnieniu przez kilkanaście dni, a w wypłacie jest zasiłek za mniejszą liczbę dni. Prosimy o weryfikację okresu zasiłkowego.",
+    "reminders": []
+   },
+   {
+    "id": "#70520",
+    "opened": "2026-09-06",
+    "closed": "2026-09-08",
+    "category": "bug",
+    "escalated": false,
+    "text": "Nie zapisują się zmiany w danych kadrowych. Po edycji adresu i numeru rachunku pracownika komunikat potwierdza zapis, ale po odświeżeniu stare dane wracają.",
+    "reminders": []
+   },
+   {
+    "id": "#70521",
+    "opened": "2026-09-14",
+    "closed": "2026-09-16",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#70522",
+    "opened": "2026-09-18",
+    "closed": "2026-09-20",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import dokumentów kadrowych w paczce. Chcemy wgrać skany umów dla 105 osób jedną paczką, ale system przyjmuje tylko pojedyncze pliki. Czy da się to obejść?",
+    "reminders": []
+   },
+   {
+    "id": "#70523",
+    "opened": "2026-09-23",
+    "closed": "2026-09-29",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zakres widoczności danych dla kierowników. Kierownicy działów powinni widzieć tylko urlopy i czas pracy swojego zespołu. Teraz widzą dane całej firmy.",
+    "reminders": [
+     {
+      "date": "2026-09-27",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za wrzesień. Prosimy o pilną odpowiedź w sprawie #70523."
+     }
+    ]
+   },
+   {
+    "id": "#70524",
+    "opened": "2026-09-29",
+    "closed": "2026-10-03",
+    "category": "bug",
+    "escalated": false,
+    "text": "Wydruk umowy ma ucięty tekst. Szablon umowy o pracę ucina ostatnie akapity przy druku do PDF. Dotyczy tylko wersji z klauzulą o czasie pracy.",
+    "reminders": []
+   },
+   {
+    "id": "#70525",
+    "opened": "2026-09-30",
+    "closed": "2026-10-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku września. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#70526",
+    "opened": "2026-10-07",
+    "closed": "2026-10-14",
+    "category": "data import",
+    "escalated": false,
+    "text": "Dane o absencjach nie weszły z pliku. Wczytaliśmy plik z absencjami, a w kalendarzach pracowników nic się nie zmieniło. Nie ma żadnego komunikatu o błędzie.",
+    "reminders": [
+     {
+      "date": "2026-10-10",
+      "text": "Wracamy do zgłoszenia #70526, które nadal jest otwarte. Prosimy o pierwszą odpowiedź."
+     }
+    ]
+   },
+   {
+    "id": "#70527",
+    "opened": "2026-10-19",
+    "closed": "2026-10-24",
+    "category": "integration",
+    "escalated": false,
+    "text": "Synchronizacja struktury organizacyjnej. Nowe działy z naszego systemu kadrowego nie pojawiają się w module płac. Czy można włączyć codzienną synchronizację?",
+    "reminders": [
+     {
+      "date": "2026-10-22",
+      "text": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik. Prosimy o pilną odpowiedź w sprawie #70527."
+     }
+    ]
+   },
+   {
+    "id": "#70528",
+    "opened": "2026-10-30",
+    "closed": "2026-11-02",
+    "category": "integration",
+    "escalated": false,
+    "text": "Przesyłanie kosztów do biura rachunkowego. Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona. Prosimy o diagnozę.",
+    "reminders": []
+   },
+   {
+    "id": "#70529",
+    "opened": "2026-11-04",
+    "closed": "2026-11-09",
+    "category": "integration",
+    "escalated": false,
+    "text": "Mapowanie składników płacowych w księgowości. Dla 106 osób zmieniliśmy strukturę dodatków i trzeba zaktualizować mapowanie na konta. Prosimy o pomoc w konfiguracji.",
+    "reminders": [
+     {
+      "date": "2026-11-07",
+      "text": "Czy możemy prosić o status zgłoszenia #70529? Pytaliśmy już dwa razy, a lista płac musi być gotowa do 4. dnia miesiąca."
+     }
+    ]
+   }
+  ],
+  "messages": [
+   {
+    "id": "M05881",
+    "date": "2026-09-14",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback"
+    ],
+    "text": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej, a przecież prowadzimy ją u Was.",
+    "NPS score (0-10)": 9
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-07",
+    "period": "2026-07",
+    "run date": "2026-08-07",
+    "status": "on time",
+    "corrections after the run": 3,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-08",
+    "period": "2026-08",
+    "run date": "2026-09-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "rejected"
+   },
+   {
+    "id": "payroll:2026-09",
+    "period": "2026-09",
+    "run date": "2026-10-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-10",
+    "period": "2026-10",
+    "run date": "2026-11-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Mirorbor Produkcja is At-risk (health 67.4) mainly because of repeated reminders on slow tickets, one rejected ZUS declaration and fewer logins. Payroll runs have been on time and have needed no corrections since the 2026-07 run.",
+  "situation": [
+   {
+    "text": "Health score is 67.4, status At-risk, with a 9% chance of notice in the next 90 days. The biggest point losses are ZUS and imports (14.7), slow tickets (12.0) and logins (5.9). Renewal is 2027-05-21, with a 9% price list change.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client had to send reminders on several tickets: #70526 (2026-10-10, asking for a first response on an absence import that changed nothing in the calendars), #70527 (2026-10-22, org structure sync, said the missing answer blocks the October payroll) and #70529 (2026-11-07, accounting mapping, said they had already asked twice). The score counts 3 reminders in the last 60 days. Earlier, #70523 on manager data visibility also got a reminder on 2026-09-27.",
+    "sources": [
+     "#70526",
+     "#70527",
+     "#70529",
+     "#70523",
+     "score"
+    ]
+   },
+   {
+    "text": "The 2026-08 payroll run was on time with 0 corrections, but its ZUS declaration was rejected. The 2026-09 and 2026-10 runs were on time, with 0 corrections and ZUS accepted. The data does not show why the 2026-08 declaration was rejected. Separately, ticket #70521 (2026-09-14) reported an expired PUE ZUS certificate that blocked sending declarations.",
+    "sources": [
+     "payroll:2026-08",
+     "payroll:2026-09",
+     "payroll:2026-10",
+     "#70521",
+     "score"
+    ]
+   },
+   {
+    "text": "Recent tickets are mostly about integrations and imports: #70527 (org structure sync), #70528 (costs not reaching the accounting office, although the integration is on) and #70529 (mapping of pay components to accounts for 106 people). #70528 and #70529 are closed, and the data does not show whether the accounting export now works. Earlier in the summer, #70518 and #70519 were payroll calculation tickets (overtime hours missing from the payroll, sick pay too short).",
+    "sources": [
+     "#70527",
+     "#70528",
+     "#70529",
+     "#70518",
+     "#70519"
+    ]
+   },
+   {
+    "text": "Product use is lower: 11 logins a week in the last 4 weeks, against 17 in the 12 weeks before, with 2.2 of 4 licensed users active per week. The HR and payroll lead gave an NPS of 9 on 2026-09-14. The two contacts are the HR and payroll lead and the chief accountant.",
+    "sources": [
+     "score",
+     "M05881",
+     "A0802-C1",
+     "A0802-C2"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#70529",
+    "quote": "Pytaliśmy już dwa razy, a lista płac musi być gotowa do 4. dnia miesiąca.",
+    "meaning": "We have already asked twice, and the payroll must be ready by the 4th day of the month.",
+    "why_it_matters": "The client ties ticket response time directly to their payroll deadline, and they chased this ticket after two earlier asks."
+   },
+   {
+    "source": "#70527",
+    "quote": "Brak odpowiedzi blokuje nam prace nad rozliczeniem za październik.",
+    "meaning": "The lack of an answer is blocking our work on the October payroll.",
+    "why_it_matters": "It shows that waiting for support affected their payroll work, and the same wording appears in the earlier reminder on #70523."
+   },
+   {
+    "source": "M05881",
+    "quote": "Audytor zewnętrzny pochwalił porządek w naszej dokumentacji kadrowej",
+    "meaning": "An external auditor praised the order in our HR documentation.",
+    "why_it_matters": "It shows the client gets real value from keeping HR records in the product (NPS 9), so you can acknowledge it while you focus on payroll and support."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which open or recent items (the absence import, org structure sync, accounting mapping) still affect your payroll preparation, and what do you need resolved before the next pay date?",
+   "What changed in your ZUS filing steps after the rejected 2026-08 declaration, and who handles ZUS filings and the PUE certificate now?",
+   "When the accounting office export and the pay-component mapping were set up, how did you check that the entries reached the accounting side, and who should we call on payroll days?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because one ZUS declaration was rejected (2026-08) and tickets are piling up around payroll deadlines, with reminders on #70526, #70527 and #70529. The 2026-07 run needed 3 corrections, and the runs since have been clean, so the aim is to keep the next runs clean through a review and a checked test run.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. The open issues are payroll and support.",
+   "Do not name a cause for the rejected ZUS declaration or link it to the expired certificate ticket. The data does not show why it was rejected."
+  ]
+ },
+ "usage": {
+  "input_tokens": 12991,
+  "output_tokens": 2870,
+  "cost_usd": 0.0738389,
+  "latency_s": 20.688113041978795,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

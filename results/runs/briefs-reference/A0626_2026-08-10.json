@@ -1,0 +1,238 @@
+{
+ "key": "A0626_2026-08-10",
+ "facts": {
+  "date of the call": "2026-08-10",
+  "account": {
+   "id": "A0626",
+   "name": "Marenran IT S.A.",
+   "size": "mid",
+   "sector": "IT & business services",
+   "city": "Legnica",
+   "plan": "Pro",
+   "licensed users": 4,
+   "modules paid for": [
+    "PPK"
+   ],
+   "client since": "2022-03-06",
+   "ARR, PLN": 7200,
+   "employees on payroll": 77,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 76.0,
+   "status": "Neutral",
+   "chance of a notice in the next 90 days, %": 5,
+   "reasons": [
+    {
+     "label": "Tickets on payroll days",
+     "points lost": 24.0,
+     "fact": "5 tickets on payroll days (25th to 5th) in the last 60 days; normal for this client is 1.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-06",
+   "days left": 208,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Payroll stabilisation",
+   "when to use": "Payroll runs needed corrections, ZUS filings were rejected or tickets pile up on payroll days.",
+   "steps": [
+    "Ask a payroll specialist to review the last two runs and the open tickets before the next pay date.",
+    "Call the client's payroll lead: what went wrong, what was fixed, who to call on payroll days.",
+    "Offer a checked test run before the next payroll.",
+    "Follow up the day after the next pay date."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0626-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0626-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#64169",
+    "opened": "2026-05-30",
+    "closed": "2026-06-01",
+    "category": "user access",
+    "escalated": false,
+    "text": "Zaproszenie dla biura rachunkowego. Chcemy nadać biuru rachunkowemu dostęp tylko do odczytu list płac i deklaracji. Jak to ustawić?",
+    "reminders": []
+   },
+   {
+    "id": "#64170",
+    "opened": "2026-08-01",
+    "closed": "2026-08-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak ustawić nowy dział w strukturze. Tworzymy nowy dział i chcemy przenieść do niego część osób od początku lipca. Co zrobić, żeby koszty rozliczały się osobno?",
+    "reminders": []
+   },
+   {
+    "id": "#64171",
+    "opened": "2026-08-02",
+    "closed": "2026-08-04",
+    "category": "bug",
+    "escalated": false,
+    "text": "Strona zadań wyświetla się bez menu. Na ekranie zadań brakuje menu bocznego i przycisków akcji. Po odświeżeniu problem wraca po kilku sekundach.",
+    "reminders": []
+   },
+   {
+    "id": "#64172",
+    "opened": "2026-08-02",
+    "closed": "2026-08-03",
+    "category": "integration",
+    "escalated": false,
+    "text": "Przesyłanie kosztów do biura rachunkowego. Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona. Prosimy o diagnozę.",
+    "reminders": []
+   },
+   {
+    "id": "#64173",
+    "opened": "2026-08-04",
+    "closed": null,
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop wypoczynkowy po zmianie stażu. Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni, a według świadectw powinien być wyższy.",
+    "reminders": []
+   },
+   {
+    "id": "#64174",
+    "opened": "2026-08-05",
+    "closed": "2026-08-07",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Raport kosztów pracy według działów. Potrzebujemy zestawienia kosztów wynagrodzeń w podziale na działy. Czy jest gotowy raport, czy trzeba go złożyć samemu?",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-05-07",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-06-09",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-07-08",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Marenran IT is Neutral (health 76.0, 5% chance of notice in the next 90 days). The main reason is 5 tickets on payroll days in the last 60 days, where 1 is normal. The last three payroll runs were clean.",
+  "situation": [
+   {
+    "text": "Health is 76.0 (Neutral), with a 5% chance of notice in the next 90 days. The only listed reason is the ticket load on payroll days: 5 tickets in the last 60 days, where normal for this client is 1.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Tickets were opened between 2026-08-01 and 2026-08-05: setting up a new department (#64170), the tasks page showing without the menu (#64171), accounting-office integration not delivering payroll entries (#64172), leave entitlement (#64173) and a labour-cost report by department (#64174). All are closed except #64173. None was escalated.",
+    "sources": [
+     "#64170",
+     "#64171",
+     "#64172",
+     "#64173",
+     "#64174"
+    ]
+   },
+   {
+    "text": "Ticket #64173 is still open since 2026-08-04. After the client added earlier employment periods, one employee's leave entitlement still shows 20 days. The client says the certificates support a higher figure. The ticket has no reminders. The data does not show why the entitlement did not change.",
+    "sources": [
+     "#64173"
+    ]
+   },
+   {
+    "text": "Payroll itself is clean. The runs for 2026-04, 2026-05 and 2026-06 were on time, with 0 corrections after the run and the ZUS declaration accepted each time. The pressure comes from support tickets, not from payroll errors.",
+    "sources": [
+     "payroll:2026-04",
+     "payroll:2026-05",
+     "payroll:2026-06"
+    ]
+   },
+   {
+    "text": "Several tickets are about the accounting office and department structure: read-only access for the accounting office (#64169, closed 2026-06-01), the integration (#64172), the new department (#64170) and the cost report by department (#64174). Contacts on file are the HR and payroll lead (A0626-C1) and the chief accountant (A0626-C2). Renewal is 2027-03-06 on the Pro plan with the PPK module, ARR 7200 PLN, and a 9% price list change.",
+    "sources": [
+     "#64169",
+     "#64170",
+     "#64172",
+     "#64174",
+     "A0626-C1",
+     "A0626-C2",
+     "A0626"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#64173",
+    "quote": "Po uzupełnieniu okresów wcześniejszego zatrudnienia wymiar urlopu pracownika nadal wynosi 20 dni",
+    "meaning": "After the earlier employment periods were added, the employee's leave entitlement is still 20 days.",
+    "why_it_matters": "This is the only open ticket. It is a concrete item to check before the next pay date."
+   },
+   {
+    "source": "#64172",
+    "quote": "Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona.",
+    "meaning": "The accounting office does not automatically receive payroll entries, although the integration is switched on.",
+    "why_it_matters": "It affects the client's work with its accounting office. The ticket is closed, so ask whether the entries now arrive."
+   },
+   {
+    "source": "#64170",
+    "quote": "Tworzymy nowy dział i chcemy przenieść do niego część osób od początku lipca.",
+    "meaning": "The client is creating a new department and wants to move some people into it from the start of July.",
+    "why_it_matters": "A structure change from July may affect the next payroll runs and cost reports."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the August tickets still affect your payroll preparation, and what is the status of the leave entitlement case (#64173)?",
+   "How did the department change from the start of July go, and who on your side uses the cost report by department?",
+   "Who should we call on payroll days, and what do you need from us before the next pay date?"
+  ],
+  "playbook_note": "Payroll stabilisation fits because tickets are piling up on payroll days: 5 in the last 60 days against a normal 1. One ticket (#64173) is still open. The playbook starts with a specialist review of the open tickets and the recent runs, then a call with the payroll lead. That matches this account, even though the last three runs had no corrections.",
+  "avoid": [
+   "Do not say or suggest that payroll runs had errors. The last three runs were on time, with no corrections and accepted ZUS declarations.",
+   "Do not promise a fix or a date for the leave entitlement case (#64173), and do not guess why it did not change. The data does not show the cause."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11278,
+  "output_tokens": 2664,
+  "cost_usd": 0.06492690000000001,
+  "latency_s": 19.640563249995466,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

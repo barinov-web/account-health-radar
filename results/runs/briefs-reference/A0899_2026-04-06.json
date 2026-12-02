@@ -1,0 +1,353 @@
+{
+ "key": "A0899_2026-04-06",
+ "facts": {
+  "date of the call": "2026-04-06",
+  "account": {
+   "id": "A0899",
+   "name": "Linulia Spedycja sp.j.",
+   "size": "large",
+   "sector": "Transport & logistics",
+   "city": "Tarnów",
+   "plan": "Enterprise",
+   "licensed users": 6,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2019-03-20",
+   "ARR, PLN": 26400,
+   "employees on payroll": 398,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 70.0,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 7,
+   "reasons": [
+    {
+     "label": "Logins",
+     "points lost": 36.0,
+     "fact": "9 logins a week in the last 4 weeks (the 12 weeks before: 31); 1.5 of 6 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -6.0,
+     "fact": "Growth: employees +5% in 13 weeks; 1 message about adding people or modules.",
+     "sources": [
+      "M06570"
+     ]
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-03-20",
+   "days left": 348,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A0899-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A0899-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#73864",
+    "opened": "2025-12-17",
+    "closed": "2025-12-18",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Zły stan urlopu pracownika. Po zmianie wymiaru etatu saldo urlopu jednego pracownika jest niższe o kilka dni niż powinno. Prosimy o przeliczenie.",
+    "reminders": []
+   },
+   {
+    "id": "#73865",
+    "opened": "2025-12-22",
+    "closed": "2025-12-24",
+    "category": "data import",
+    "escalated": false,
+    "text": "Błąd przy imporcie nowych pracowników. Wgrywamy arkusz z 380 osobami po przejęciu załogi i system zatrzymuje się na pierwszych rekordach. Która kolumna jest niepoprawna?",
+    "reminders": []
+   },
+   {
+    "id": "#73866",
+    "opened": "2025-12-28",
+    "closed": "2025-12-31",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Urlop zaległy nie przeniósł się na nowy rok. Na początku roku nie przeszły dni z poprzedniego okresu. Pracownicy mają zero dni zaległych, a powinni mieć po kilka.",
+    "reminders": []
+   },
+   {
+    "id": "#73867",
+    "opened": "2026-01-01",
+    "closed": "2026-01-03",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku grudnia. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#73868",
+    "opened": "2026-01-07",
+    "closed": "2026-01-08",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "Błędne kwoty w PIT-11 pracownika. Przychód w PIT-11 jednej osoby jest niższy o 25 000 zł niż suma z miesięcznych list płac. Prosimy o wyjaśnienie różnicy.",
+    "reminders": []
+   },
+   {
+    "id": "#73869",
+    "opened": "2026-02-05",
+    "closed": "2026-02-06",
+    "category": "payroll calculation",
+    "escalated": false,
+    "text": "Nadgodziny bez dodatku w wypłacie. Dodatek za nadgodziny w dni robocze nie został doliczony części pracowników produkcji. Potrzebujemy korekty przed wysłaniem przelewów.",
+    "reminders": []
+   },
+   {
+    "id": "#73870",
+    "opened": "2026-02-14",
+    "closed": "2026-02-17",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak przygotować świadectwo pracy. Pracownik odchodzi z końcem miesiąca. Gdzie można wygenerować świadectwo pracy i czy dane o stażu uzupełnią się same?",
+    "reminders": []
+   },
+   {
+    "id": "#73871",
+    "opened": "2026-02-21",
+    "closed": "2026-02-25",
+    "category": "PIT forms",
+    "escalated": false,
+    "text": "PIT-11 nie generuje się dla wszystkich. Przy tworzeniu PIT-11 za ubiegły rok brakuje kilku pracowników, którzy odeszli w trakcie roku. Prosimy o sprawdzenie.",
+    "reminders": [
+     {
+      "date": "2026-02-24",
+      "text": "Od dnia zgłoszenia nie dostaliśmy żadnej wiadomości. Czy zgłoszenie #73871 zostało przypisane?"
+     }
+    ]
+   },
+   {
+    "id": "#73872",
+    "opened": "2026-03-17",
+    "closed": "2026-03-20",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Deklaracja rozliczeniowa odrzucona przez PUE. Deklaracja ZUS DRA za marzec została odrzucona po wysłaniu do PUE ZUS. Potrzebujemy informacji, jaki błąd wskazuje raport.",
+    "reminders": []
+   },
+   {
+    "id": "#73873",
+    "opened": "2026-03-20",
+    "closed": "2026-03-23",
+    "category": "leave module",
+    "escalated": false,
+    "text": "Naliczenie urlopu dla nowo zatrudnionych. Dla osób zatrudnionych od 13. dnia miesiąca system przyznał pełny wymiar urlopu zamiast proporcjonalnego. Prosimy o sprawdzenie reguł.",
+    "reminders": []
+   },
+   {
+    "id": "#73874",
+    "opened": "2026-03-29",
+    "closed": "2026-04-02",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak zmienić wymiar etatu od następnego miesiąca. Chcemy zmniejszyć etat jednej osobie od początku marca. Prosimy o instrukcję, jak to zapisać bez zmiany historii.",
+    "reminders": []
+   },
+   {
+    "id": "#73875",
+    "opened": "2026-04-03",
+    "closed": null,
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Wypowiedzenie umowy pracownika. Jak w kartotece zapisać rozwiązanie umowy za wypowiedzeniem i okres, za który należy się ekwiwalent? Potrzebujemy kroków w systemie.",
+    "reminders": []
+   }
+  ],
+  "messages": [
+   {
+    "id": "M06576",
+    "date": "2026-01-11",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "positive feedback",
+     "training"
+    ],
+    "text": "Proszę o umówienie rozmowy, na której pokażecie nam moduł portal pracownika. Piszę w sprawie zgłoszenia #40001: odpowiedź przyszła dziś rano i wszystko już działa, dziękuję."
+   },
+   {
+    "id": "M06570",
+    "date": "2026-02-02",
+    "kind": "call note",
+    "from": "our CSM (call note)",
+    "topics": [
+     "growth"
+    ],
+    "text": "Prezes wspomniał, że firma szybko rośnie i obecny pakiet może być za mały."
+   },
+   {
+    "id": "M06577",
+    "date": "2026-02-19",
+    "kind": "e-mail",
+    "from": "HR and payroll lead",
+    "topics": [
+     "training"
+    ],
+    "text": "Czy jest dostępne nagranie szkolenia z modułu urlopy?"
+   },
+   {
+    "id": "M06578",
+    "date": "2026-03-12",
+    "kind": "NPS answer",
+    "from": "HR and payroll lead",
+    "topics": [],
+    "text": "",
+    "NPS score (0-10)": 7
+   }
+  ],
+  "payroll runs": [
+   {
+    "id": "payroll:2025-12",
+    "period": "2025-12",
+    "run date": "2025-12-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-01",
+    "period": "2026-01",
+    "run date": "2026-01-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-02",
+    "period": "2026-02",
+    "run date": "2026-02-26",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Linulia Spedycja is At-risk with a health score of 70.0: product use is low (9 logins a week lately, against 31 in the 12 weeks before), while payroll runs are on time and the company is growing.",
+  "situation": [
+   {
+    "text": "Logins are the main reason for the score: 9 logins a week in the last 4 weeks (31 in the 12 weeks before), and 1.5 of 6 licensed users active per week. This cost 36.0 points. The data does not show why use fell. The chance of a notice in the next 90 days is 7%.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "The client pays for PPK, leave, e-files and the employee portal. The HR and payroll lead asked for a demo of the employee portal (2026-01-11) and for a recording of the leave module training (2026-02-19). The data does not show whether either happened.",
+    "sources": [
+     "M06576",
+     "M06577"
+    ]
+   },
+   {
+    "text": "The leave module and the employment-dimension change keep coming back in tickets. Leave: wrong balance, overdue leave not carried over, wrong leave for new hires (latest #73873, closed 2026-03-23). The same how-to question on changing the employment dimension was asked on 2026-01-01 and again on 2026-03-29. All are closed.",
+    "sources": [
+     "#73864",
+     "#73866",
+     "#73873",
+     "#73867",
+     "#73874"
+    ]
+   },
+   {
+    "text": "Ticket #73875 is open (opened 2026-04-03): how to record termination of a contract with notice and the period for the payout. On the earlier PIT-11 ticket #73871, the client sent a reminder on 2026-02-24 saying they had received no message since reporting it. The ticket was closed 2026-02-25.",
+    "sources": [
+     "#73875",
+     "#73871"
+    ]
+   },
+   {
+    "text": "Payroll runs from 2025-12 to 2026-03 were all on time with no corrections. The ZUS declaration for 2026-03 is shown as not sent yet, and ticket #73872 (closed 2026-03-20) was about a March DRA rejected by PUE. Check the current state. Growth: employees +5% in 13 weeks, and our call note of 2026-02-02 says the CEO mentioned that the current package may be too small. Renewal is 2027-03-20 and the price list changes by 9%.",
+    "sources": [
+     "payroll:2026-03",
+     "#73872",
+     "M06570",
+     "score"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "M06576",
+    "quote": "Proszę o umówienie rozmowy, na której pokażecie nam moduł portal pracownika.",
+    "meaning": "Please set up a call where you show us the employee portal module.",
+    "why_it_matters": "The client asked for a session on a module they pay for. This is a direct opening for the setup session in the playbook."
+   },
+   {
+    "source": "M06577",
+    "quote": "Czy jest dostępne nagranie szkolenia z modułu urlopy?",
+    "meaning": "Is a recording of the leave module training available?",
+    "why_it_matters": "It points to the leave module, where several tickets were opened. Find out whether they got the recording."
+   },
+   {
+    "source": "M06570",
+    "quote": "Prezes wspomniał, że firma szybko rośnie i obecny pakiet może być za mały.",
+    "meaning": "The CEO mentioned that the company is growing fast and the current package may be too small.",
+    "why_it_matters": "This is our own call note, not the client's own words. It shows a growth plan to check against low use of the current licences."
+   }
+  ],
+  "questions_for_the_call": [
+   "Which of the paid modules (PPK, leave, employee portal) do you use now, and which are not in use yet?",
+   "Who in your team should be working in the system each week, and what stops the other licensed users from logging in?",
+   "You wrote that the company is growing: what changes in headcount, teams or processes do you plan for the coming months, and what do you need from the system for them?"
+  ],
+  "playbook_note": "Adoption plan fits because few of the 6 licensed users are active (1.5 per week), logins are down, and the client pays for modules such as the employee portal and leave, where they asked for a demo and a training recording. The playbook's setup session and two 30-day goals answer this directly.",
+  "avoid": [
+   "Do not open with an upsell or the 9% price list change. The data shows low use of the current licences and modules.",
+   "Do not promise a fix date or an answer for open ticket #73875, and do not state the March ZUS status as fact until you have checked it."
+  ]
+ },
+ "usage": {
+  "input_tokens": 13007,
+  "output_tokens": 2413,
+  "cost_usd": 0.0693329,
+  "latency_s": 19.744559500017203,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

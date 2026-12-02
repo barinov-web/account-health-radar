@@ -1,0 +1,275 @@
+{
+ "key": "A1333_2026-07-13",
+ "facts": {
+  "date of the call": "2026-07-13",
+  "account": {
+   "id": "A1333",
+   "name": "Kalardex Transport sp. z o.o.",
+   "size": "mid",
+   "sector": "Transport & logistics",
+   "city": "Katowice",
+   "plan": "Pro",
+   "licensed users": 5,
+   "modules paid for": [
+    "PPK",
+    "leave",
+    "e-files",
+    "employee portal"
+   ],
+   "client since": "2026-01-03",
+   "ARR, PLN": 13200,
+   "employees on payroll": 160,
+   "how the client is served": "direct client"
+  },
+  "score": {
+   "id": "score",
+   "health (0-100)": 55.6,
+   "status": "At-risk",
+   "chance of a notice in the next 90 days, %": 21,
+   "reasons": [
+    {
+     "label": "Modules in use",
+     "points lost": 13.5,
+     "fact": "1 of 4 paid modules used in the last 4 weeks.",
+     "sources": []
+    },
+    {
+     "label": "Meetings",
+     "points lost": 9.0,
+     "fact": "1 meeting held in the last 12 months; 3 declined in the last 6 months.",
+     "sources": []
+    },
+    {
+     "label": "Logins",
+     "points lost": 8.8,
+     "fact": "8 logins a week in the last 4 weeks (the 12 weeks before: 13); 1.8 of 5 licensed users active per week.",
+     "sources": []
+    },
+    {
+     "label": "NPS",
+     "points lost": 7.2,
+     "fact": "Last NPS answer: 5 out of 10 on 2026-03-10.",
+     "sources": [
+      "M09586"
+     ]
+    },
+    {
+     "label": "Onboarding",
+     "points lost": 7.2,
+     "fact": "4 of 8 onboarding steps finished.",
+     "sources": []
+    },
+    {
+     "label": "Growth",
+     "points lost": -1.3,
+     "fact": "Growth: employees +7% in 13 weeks.",
+     "sources": []
+    }
+   ]
+  },
+  "renewal": {
+   "date": "2027-01-03",
+   "days left": 174,
+   "price list change, %": 9
+  },
+  "playbook": {
+   "title": "Adoption plan",
+   "when to use": "Onboarding steps unfinished, few active users or paid modules unused.",
+   "steps": [
+    "Find which onboarding steps are open and why.",
+    "Offer a setup session for the unused modules they pay for (PPK, leave, employee portal).",
+    "Agree on two goals for the next 30 days and check them in the product data."
+   ],
+   "add a call with the decision-maker": false
+  },
+  "contacts": [
+   {
+    "id": "A1333-C1",
+    "role": "HR and payroll lead",
+    "since": "before 2024-12",
+    "until": null
+   },
+   {
+    "id": "A1333-C2",
+    "role": "chief accountant",
+    "since": "before 2024-12",
+    "until": null
+   }
+  ],
+  "tickets": [
+   {
+    "id": "#88991",
+    "opened": "2026-03-28",
+    "closed": "2026-04-01",
+    "category": "data import",
+    "escalated": false,
+    "text": "Import zmiennych składników wynagrodzenia. Chcemy wczytać premie i dodatki z arkusza kalkulacyjnego, ale program odrzuca plik z komunikatem o niepoprawnych znakach.",
+    "reminders": []
+   },
+   {
+    "id": "#88992",
+    "opened": "2026-03-29",
+    "closed": "2026-03-31",
+    "category": "how-to question",
+    "escalated": false,
+    "text": "Jak dodać nowy składnik wynagrodzenia. Chcemy wprowadzić stały dodatek funkcyjny dla kilku osób. Prosimy o instrukcję, jak go dodać i przypisać pracownikom.",
+    "reminders": []
+   },
+   {
+    "id": "#88993",
+    "opened": "2026-06-04",
+    "closed": "2026-06-05",
+    "category": "ZUS / eZUS",
+    "escalated": false,
+    "text": "Certyfikat do PUE ZUS wygasł. System nie pozwala wysłać deklaracji, bo certyfikat do komunikacji z PUE ZUS jest nieważny. Jak go odnowić?",
+    "reminders": []
+   },
+   {
+    "id": "#88994",
+    "opened": "2026-06-17",
+    "closed": "2026-06-19",
+    "category": "integration",
+    "escalated": false,
+    "text": "Przesyłanie kosztów do biura rachunkowego. Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona. Prosimy o diagnozę.",
+    "reminders": []
+   },
+   {
+    "id": "#88995",
+    "opened": "2026-07-03",
+    "closed": "2026-07-05",
+    "category": "PPK",
+    "escalated": false,
+    "text": "Przelew na rachunek PPK wygenerowany źle. Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 12%. Prosimy o weryfikację przed 15. dniem miesiąca.",
+    "reminders": []
+   },
+   {
+    "id": "#88996",
+    "opened": "2026-07-10",
+    "closed": null,
+    "category": "integration",
+    "escalated": false,
+    "text": "Interfejs API zwraca błąd 500. Nasza aplikacja pobierająca listy płac przez interfejs od rana dostaje błąd serwera. Zapytania wyglądają poprawnie.",
+    "reminders": []
+   }
+  ],
+  "messages": [],
+  "payroll runs": [
+   {
+    "id": "payroll:2026-03",
+    "period": "2026-03",
+    "run date": "2026-03-28",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-04",
+    "period": "2026-04",
+    "run date": "2026-04-27",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-05",
+    "period": "2026-05",
+    "run date": "2026-05-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "accepted"
+   },
+   {
+    "id": "payroll:2026-06",
+    "period": "2026-06",
+    "run date": "2026-06-29",
+    "status": "on time",
+    "corrections after the run": 0,
+    "ZUS declaration": "not sent yet"
+   }
+  ],
+  "late invoices": []
+ },
+ "raw": {
+  "headline": "Kalardex Transport is At-risk (health 55.6) mainly because they use 1 of 4 paid modules, and an API error ticket has been open since 2026-07-10.",
+  "situation": [
+   {
+    "text": "Health score is 55.6, status At-risk, with a 21% chance of notice in the next 90 days. The biggest loss is modules: 1 of 4 paid modules used in the last 4 weeks. Onboarding is also unfinished: 4 of 8 steps finished.",
+    "sources": [
+     "score"
+    ]
+   },
+   {
+    "text": "Usage is thin and falling: 8 logins a week in the last 4 weeks (13 in the 12 weeks before), and 1.8 of 5 licensed users active per week. Meetings: 1 held in the last 12 months, 3 declined in the last 6 months. The last NPS answer was 5 out of 10 on 2026-03-10. Headcount is up 7% in 13 weeks.",
+    "sources": [
+     "score",
+     "M09586"
+    ]
+   },
+   {
+    "text": "Ticket #88996 (API returns error 500 for their payroll-fetching app) was opened on 2026-07-10 and is still open. It is the second integration ticket after #88994 (accounting office not receiving payroll entries), opened on 2026-06-17 and closed on 2026-06-19.",
+    "sources": [
+     "#88996",
+     "#88994"
+    ]
+   },
+   {
+    "text": "PPK, a paid module, had a problem: ticket #88995 says the PPK transfer was wrong by 12% and asked for a check before the 15th. It was closed on 2026-07-05. Earlier, ticket #88993 reported an expired PUE ZUS certificate and was closed on 2026-06-05. The 2026-06 payroll was run on 2026-06-29 on time, but its ZUS declaration shows \"not sent yet\". The data does not show why.",
+    "sources": [
+     "#88995",
+     "#88993",
+     "payroll:2026-06"
+    ]
+   },
+   {
+    "text": "Renewal is on 2027-01-03, 174 days left, with a 9% price list change. Payroll runs for 2026-03, 2026-04 and 2026-05 were on time with no corrections and ZUS accepted, so the core payroll process works. The data does not show which module is the one in use.",
+    "sources": [
+     "score",
+     "payroll:2026-03",
+     "payroll:2026-04",
+     "payroll:2026-05"
+    ]
+   }
+  ],
+  "client_words": [
+   {
+    "source": "#88996",
+    "quote": "Nasza aplikacja pobierająca listy płac przez interfejs od rana dostaje błąd serwera.",
+    "meaning": "Our application that fetches payroll lists through the API has been getting a server error since this morning.",
+    "why_it_matters": "It is the only open ticket. It shows they use an API integration, so the call should start with its status."
+   },
+   {
+    "source": "#88994",
+    "quote": "Biuro rachunkowe nie otrzymuje automatycznie zapisów z list płac, chociaż integracja jest włączona.",
+    "meaning": "The accounting office does not automatically receive entries from the payroll lists, although the integration is switched on.",
+    "why_it_matters": "This is a second integration problem in a short time. It may affect how much they rely on the product."
+   },
+   {
+    "source": "#88995",
+    "quote": "Kwota przelewu do instytucji PPK nie zgadza się z naliczeniami o 12%.",
+    "meaning": "The transfer amount to the PPK institution does not match the calculations by 12%.",
+    "why_it_matters": "PPK is one of the paid modules. Ask whether the issue is fully resolved before you talk about wider use."
+   }
+  ],
+  "questions_for_the_call": [
+   "What is the current state of the API error in ticket #88996, and what does it block in your payroll process this week?",
+   "Which of the paid modules (PPK, leave, e-files, employee portal) does your team use now, and which ones do you plan to start using?",
+   "Has the June ZUS declaration been sent, and who on your side handles ZUS submissions and the PUE certificate?"
+  ],
+  "playbook_note": "Adoption plan fits because only 1 of 4 paid modules is used, 4 of 8 onboarding steps are finished, and 1.8 of 5 licensed users are active per week. The playbook steps (find open onboarding steps, offer a setup session for PPK, leave and employee portal, agree on two goals for 30 days) target exactly these gaps.",
+  "avoid": [
+   "Do not open with the renewal or the 9% price list change. Settle the open API ticket first.",
+   "Do not state a cause for the API error, the unsent June ZUS declaration or the low usage. The data does not show why."
+  ]
+ },
+ "usage": {
+  "input_tokens": 11706,
+  "output_tokens": 2541,
+  "cost_usd": 0.026584399999999998,
+  "latency_s": 16.672186916985083,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

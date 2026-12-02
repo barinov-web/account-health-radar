@@ -1,0 +1,189 @@
+{
+ "batch": "B0166",
+ "ids": [
+  "M04535",
+  "M04536",
+  "M04537",
+  "M04538",
+  "M04539",
+  "M04540",
+  "M04541",
+  "M04545",
+  "M04542",
+  "M04546",
+  "M04547",
+  "M04543",
+  "M04548",
+  "M04544",
+  "M04553",
+  "M04549",
+  "M04551",
+  "M04554",
+  "M04550",
+  "M04552",
+  "M04556",
+  "M04555",
+  "M04559",
+  "M04557",
+  "M04558"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M04535",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04536",
+    "topics": [
+     "outsourcing"
+    ]
+   },
+   {
+    "id": "M04537",
+    "topics": []
+   },
+   {
+    "id": "M04538",
+    "topics": [
+     "export"
+    ]
+   },
+   {
+    "id": "M04539",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04540",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04541",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04545",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04542",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04546",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04547",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04543",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04548",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M04544",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M04553",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04549",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04551",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04554",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04550",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M04552",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M04556",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04555",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04559",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M04557",
+    "topics": []
+   },
+   {
+    "id": "M04558",
+    "topics": []
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11184,
+  "output_tokens": 852,
+  "cost_usd": 0.0458732,
+  "latency_s": 6.14683291700203,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}

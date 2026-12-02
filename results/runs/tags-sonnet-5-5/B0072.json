@@ -1,0 +1,192 @@
+{
+ "batch": "B0072",
+ "ids": [
+  "M01969",
+  "M01968",
+  "M01970",
+  "M01971",
+  "M01972",
+  "M01973",
+  "M01975",
+  "M01974",
+  "M01976",
+  "M01977",
+  "M01980",
+  "M01978",
+  "M01979",
+  "M01982",
+  "M01983",
+  "M01987",
+  "M01981",
+  "M01984",
+  "M01985",
+  "M01986",
+  "M01992",
+  "M01993",
+  "M01994",
+  "M01988",
+  "M01995"
+ ],
+ "raw": {
+  "items": [
+   {
+    "id": "M01969",
+    "topics": []
+   },
+   {
+    "id": "M01968",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01970",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01971",
+    "topics": [
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M01972",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01973",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01975",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01974",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01976",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01977",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01980",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M01978",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M01979",
+    "topics": [
+     "payroll_error",
+     "support_delay"
+    ]
+   },
+   {
+    "id": "M01982",
+    "topics": []
+   },
+   {
+    "id": "M01983",
+    "topics": [
+     "billing"
+    ]
+   },
+   {
+    "id": "M01987",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01981",
+    "topics": [
+     "expansion"
+    ]
+   },
+   {
+    "id": "M01984",
+    "topics": [
+     "payroll_error"
+    ]
+   },
+   {
+    "id": "M01985",
+    "topics": [
+     "competitor"
+    ]
+   },
+   {
+    "id": "M01986",
+    "topics": [
+     "praise"
+    ]
+   },
+   {
+    "id": "M01992",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01993",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01994",
+    "topics": [
+     "law_change"
+    ]
+   },
+   {
+    "id": "M01988",
+    "topics": [
+     "training"
+    ]
+   },
+   {
+    "id": "M01995",
+    "topics": [
+     "law_change"
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "input_tokens": 11162,
+  "output_tokens": 519,
+  "cost_usd": 0.0424552,
+  "latency_s": 4.06704441603506,
+  "extra": {
+   "models": [
+    "claude-sonnet-5-5"
+   ]
+  }
+ }
+}
