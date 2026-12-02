@@ -160,14 +160,15 @@ def _topic_sentences() -> dict:
     return out
 
 
-def _card(a, s: S.Score, tags, platt, scores_by_acc, brief=None, alert: bool = False, was=None) -> dict:
-    """`alert`: the weekly rule sends this account an alert today; `was`: its health a week ago."""
+def _card(a, s: S.Score, tags, platt, scores_by_acc, brief=None, alert: bool = False, was=None,
+          was4=None) -> dict:
+    """`alert`: the weekly rule sends this account an alert today; `was`, `was4`: its health 1 and 4 weeks ago."""
     pb = choose(s)
     book = catalog()["playbooks"][pb["main"]]
     chance = float(S.platt(platt, s.health))
     info = a.info
     batch = crm.hubspot_batch([s], {a.id: pb}, {a.id: chance})[0]["inputs"][0]
-    slack = crm.slack_message(s, info, pb, CSM_NAME[info["csm"]], was) if alert else None
+    slack = crm.slack_message(s, info, pb, CSM_NAME[info["csm"]], was, four_weeks_ago=was4) if alert else None
     return {
         "id": a.id, "name": info["name"], "segment": info["segment"], "sector": SECTOR_LABEL[info["sector"]],
         "city": info["city"], "plan": info["plan"], "seats": int(info["seats"]), "arr": int(info["arr_pln"]),
@@ -276,7 +277,8 @@ def _write_cards(c: _Context, alert_ids: set[str]) -> None:
             b = c.briefs_today.get(f"{aid}_{TODAY}")
             _j(c.out, f"accounts/{aid}",
                _card(c.accs[aid], s, c.tags, c.model["platt"], c.by_acc, b, alert=aid in alert_ids,
-                     was=c.week_ago[aid].health if aid in c.week_ago else None))
+                     was=c.week_ago[aid].health if aid in c.week_ago else None,
+                     was4=c.four[aid].health if aid in c.four else None))
 
 
 def _write_digest(c: _Context) -> None:

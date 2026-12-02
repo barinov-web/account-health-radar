@@ -48,3 +48,9 @@ def test_dashboard_lists_every_active_account_and_each_card_has_a_file(built):
 
 def test_the_default_output_folder_is_unchanged():
     assert site_build.OUT.parts[-2:] == ("site", "data")
+
+
+def test_an_alert_shows_the_four_week_drop_that_triggered_it(built):
+    # A0863 sat at 0 a week ago too; the alert fires on the 4-week drop, so the card must show it
+    card = json.loads((built / "accounts" / "A0863.json").read_text(encoding="utf-8"))
+    assert "4 weeks ago 58" in card["slack"]["blocks"][1]["fields"][0]["text"]

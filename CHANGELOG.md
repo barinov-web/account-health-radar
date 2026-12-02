@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.0] - 2026-12-02
+
+- **Walkthrough video** (under 2 minutes, subtitles, voice-over generated with ElevenLabs) in the README and on the demo's About page; the scripts that made it are in `video/`.
+- **Slack alert** shows the health a week ago and four weeks ago. The alert fires on either change, and the account at the top of the list showed only "was 0" although it had lost 58 points in four weeks.
+- Demo wording about how it was built matches the README.
+
 ## [1.0.0] - 2026-12-02
 
 First public version.

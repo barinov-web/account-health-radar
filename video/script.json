@@ -1,0 +1,44 @@
+[
+ {
+  "id": "s1",
+  "text": "This is Account Health Radar, a portfolio project by Dmytro Barinov. The company and its clients are invented, but every result you will see was measured.",
+  "tts": "This is Account Health Radar, a portfolio project by Dmytro Bareenov. The company and its clients are invented, but every result you will see was measured."
+ },
+ {
+  "id": "s2",
+  "text": "Eight account managers look after twelve hundred client companies. The signs that a client is about to leave are spread over five tools, and nobody reads them all every week."
+ },
+ {
+  "id": "s3",
+  "text": "Every Monday, the radar gives each account a health score from zero to one hundred. This week, eighty-seven accounts are at risk, each with its reasons and a suggested playbook."
+ },
+ {
+  "id": "s4",
+  "text": "Open an account. Every point it loses has a reason and a source: nobody logs in, a payroll run was missed, paid modules are unused."
+ },
+ {
+  "id": "s5",
+  "text": "Before the call, the AI writes a one-page brief. Here it found the owner's e-mail about moving payroll to an accounting office. Then code checks every number and every quote, word for word."
+ },
+ {
+  "id": "s6",
+  "text": "The score goes to HubSpot, and the account owner gets an alert in Slack. The radar never writes to a client: a person decides what to do."
+ },
+ {
+  "id": "s7",
+  "text": "The head of the team gets a weekly digest. It groups accounts by status and never ranks people."
+ },
+ {
+  "id": "s8",
+  "text": "Was it seen in advance? This client later left. The radar flagged it eighty-two days before the notice, and suggested the playbook for the real cause."
+ },
+ {
+  "id": "s9",
+  "text": "Tuned on 2025 and tested once on 2026, the radar had eighty percent of leavers at risk before their notice. A common rule, logins down and tickets up, caught thirty-one percent.",
+  "tts": "Tuned on twenty twenty-five and tested once on twenty twenty-six, the radar had eighty percent of leavers at risk before their notice. A common rule, logins down and tickets up, caught thirty-one percent."
+ },
+ {
+  "id": "s10",
+  "text": "The client base is synthetic, so these numbers are an upper bound. The next step is a pilot on a team's own history. The code and the live demo are on GitHub."
+ }
+]

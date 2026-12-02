@@ -57,7 +57,8 @@ def weekly(d: date, send: bool = False) -> dict:
     batches = crm.hubspot_batch(list(now.values()), pbs, chances)
     alert_ids = crm.alerts_due(now, before, four, settings()["alerts"]["drop_points"])
     slack = {a: crm.slack_message(now[a], accs[a].info, pbs[a], CSM_NAME[accs[a].info["csm"]],
-                                  before[a].health if a in before else None) for a in alert_ids}
+                                  before[a].health if a in before else None,
+                                  four_weeks_ago=four[a].health if a in four else None) for a in alert_ids}
     out_dir = crm.write_outputs(str(d), batches, slack)
     dg = digest.build(now, before, accs, pbs, tags)
     (out_dir / "digest.json").write_text(json.dumps(dg, indent=1, ensure_ascii=False))

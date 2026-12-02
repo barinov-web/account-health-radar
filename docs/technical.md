@@ -132,6 +132,7 @@ data/truth/      the hidden answer key (why each client left, the topics of each
 src/ahr/         generator, signals, score, playbooks, topics, briefs, qbr, crm, digest, evals, privacy, brain
 results/         every model run (raw outputs), topic tags, models, eval reports
 site/            static demo (GitHub Pages), built by `ahr build-site`
+video/           how the walkthrough video was made (narration, screen capture, assembly)
 docs/adr/        design decisions
 tests/           offline unit tests
 ```

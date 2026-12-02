@@ -70,10 +70,13 @@ def hubspot_batch(scores: list[Score], playbooks: dict, chances: dict) -> list[d
 
 
 def slack_message(s: Score, account: dict, playbook: dict, csm_name: str, previous: float | None,
-                  demo_url: str | None = None) -> dict:
+                  demo_url: str | None = None, four_weeks_ago: float | None = None) -> dict:
+    """`previous`: health a week ago; `four_weeks_ago`: health four weeks ago (the drop rule looks at it)."""
     reasons = [e for e in explain(s, 3, causes_only=True) if e["points"] > 0]
     title = catalog()["playbooks"][playbook["main"]]["title"]
-    change = f" (was {previous:.0f})" if previous is not None else ""
+    past = [f"{label} {v:.0f}" for label, v in (("a week ago", previous), ("4 weeks ago", four_weeks_ago))
+            if v is not None]
+    change = f" ({', '.join(past)})" if past else ""
     lines = "\n".join(f"• *{e['label']}* (−{e['points']:.0f}): {e['text']}" for e in reasons)
     renewal = f"Renewal in {s.days_to_renewal} days" if s.days_to_renewal is not None else "No renewal date"
     blocks = [
@@ -91,7 +94,7 @@ def slack_message(s: Score, account: dict, playbook: dict, csm_name: str, previo
     ]
     if demo_url:
         blocks.insert(4, {"type": "section", "text": {"type": "mrkdwn", "text": f"<{demo_url}|Open the brief>"}})
-    was = f", was {previous:.0f}" if previous is not None else ""
+    was = "".join(f", {p}" for p in past)
     return {"text": f"{s.band}: {account['name']} (health {s.health:.0f}{was})", "blocks": blocks}
 
 

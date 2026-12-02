@@ -7,6 +7,10 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776ab)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
+https://github.com/user-attachments/assets/aaa6fb95-cd65-4a02-b954-4371d3126c5d
+
+*A walkthrough of the demo (under 2 minutes), with subtitles. The voice-over is generated with ElevenLabs. If it does not play here, [open the video](https://barinov-web.github.io/account-health-radar/video/walkthrough.mp4).*
+
 ## In short
 
 - **Problem.** Eight CSMs look after 1,200 client companies. The signs that a client is about to leave are spread over five tools, and nobody reads them all every week. By the time a client gives notice, it is too late.

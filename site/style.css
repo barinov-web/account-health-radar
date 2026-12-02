@@ -222,3 +222,11 @@ details > summary { cursor: pointer; color: var(--accent); font-size: 13.5px; ma
   .brand span { display: none; }
   .tl li { grid-template-columns: 70px 22px minmax(0, 1fr); }
 }
+
+/* walkthrough video */
+.walk-link { margin-top: 10px; }
+.walk-link a { display: inline-block; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--accent); font-weight: 600; font-size: 14px; text-decoration: none; }
+.walk-link a:hover { background: var(--accent-soft); }
+.video-card { max-width: 820px; padding: 0; overflow: hidden; margin-bottom: 8px; }
+.video-card video { display: block; width: 100%; height: auto; background: #000; }
+.video-note { max-width: 820px; margin: 0 0 16px; }

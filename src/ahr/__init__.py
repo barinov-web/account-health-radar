@@ -17,4 +17,4 @@ START = date(2024, 12, 2)
 END = date(2026, 11, 29)
 TODAY = date(2026, 11, 30)            # "now" in the demo: the Monday after the last full week
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"

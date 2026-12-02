@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;background:#f6f6f9;color:#17161f;font-family:Inter,system-ui,sans-serif}
+.wrap{height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 110px;box-sizing:border-box}
+.logo{display:flex;gap:5px;align-items:center;height:46px;margin-bottom:28px}
+.logo svg{width:52px;height:52px}
+.k{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#4b3a9c;font-weight:600;margin-bottom:14px}
+h1{font-size:64px;line-height:1.05;margin:0 0 20px;font-weight:700;letter-spacing:-.02em}
+p{font-size:24px;line-height:1.45;color:#5d5b6b;margin:0;max-width:900px}
+.foot{position:absolute;left:110px;bottom:56px;font-size:16px;color:#8c8a99}
+.stats{display:flex;gap:22px;margin:34px 0 30px}
+.stat{background:#fff;border:1px solid #e3e2ea;border-radius:12px;padding:20px 24px;min-width:230px}
+.stat b{display:block;font-size:40px;color:#4b3a9c;letter-spacing:-.02em}
+.stat span{font-size:16px;color:#5d5b6b}
+.url{font-size:22px;font-weight:600;color:#4b3a9c;margin-top:6px}
+.wrap>*{opacity:0;transform:translateY(14px);transition:opacity .7s ease, transform .7s ease}
+body.go .wrap>*{opacity:1;transform:none}
+body.go .wrap>*:nth-child(2){transition-delay:.15s} body.go .wrap>*:nth-child(3){transition-delay:.3s}
+body.go .wrap>*:nth-child(4){transition-delay:.45s} body.go .wrap>*:nth-child(5){transition-delay:.6s} body.go .wrap>*:nth-child(6){transition-delay:.75s}
+</style></head><body><div class="wrap">
+<div class="k">Tuned on 2025, tested once on 2026 · synthetic data</div>
+<h1>Account Health Radar</h1>
+<div class="stats"><div class="stat"><b>80%</b><span>of leavers At-risk before their notice</span></div>
+<div class="stat"><b>65 days</b><span>median warning time</span></div>
+<div class="stat"><b>128 of 128</b><span>brief quotes found word for word</span></div></div>
+<div class="url">Live demo: barinov-web.github.io/account-health-radar</div>
+<div class="url" style="font-size:19px;margin-top:4px">Code: github.com/barinov-web/account-health-radar</div>
+<p style="font-size:18px;margin-top:10px">Synthetic client base, so the numbers are an upper bound. Next step: a pilot on a team's own history.</p>
+</div></body></html>

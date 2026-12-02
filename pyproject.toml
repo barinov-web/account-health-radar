@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "account-health-radar"
-version = "1.0.0"
+version = "1.1.0"
 description = "Early churn warnings with reasons for a B2B SaaS Customer Success team: transparent health score, time-split evaluation, pre-call briefs with checked quotes, QBR drafts, playbooks and HubSpot fields."
 readme = "README.md"
 license = "MIT"
